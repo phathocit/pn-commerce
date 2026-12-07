@@ -1,0 +1,3 @@
+export default function PcBuilderLoading() {
+  return <main aria-busy="true" aria-label="Đang tải trình xây dựng PC" className="min-h-screen bg-white"><div className="h-36 border-b border-[#e2e8df] bg-[#f8faf6] sm:h-44" /><div className="mx-auto grid w-full max-w-[1320px] gap-6 px-4 py-8 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:px-0"><div className="space-y-3">{Array.from({ length: 8 }, (_, index) => <div key={index} className="h-24 animate-pulse rounded-[4px] border border-[#e2e8df] bg-[#f1f4ee]" />)}</div><div className="h-[420px] animate-pulse rounded-[4px] border border-[#e2e8df] bg-[#f8faf6]" /></div></main>;
+}

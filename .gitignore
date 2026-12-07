@@ -1,0 +1,21 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/.next/
+/.fe-build-check-*/
+/app/
+/be/.pntech-run-tsconfig.json
+
+# Environment variables
+.env.staging
+**/.env.staging
+**/.env
+**/.env.local
+**/.env.*
+!**/.env.example
+
+# Local development server logs
+**/local-dev.stdout.log
+**/local-dev.stderr.log

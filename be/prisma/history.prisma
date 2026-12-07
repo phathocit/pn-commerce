@@ -1,0 +1,25 @@
+model CustomerRecentSearch {
+  id              String   @id @default(cuid())
+  userId          String   @map("user_id")
+  query           String   @db.VarChar(200)
+  normalizedQuery String   @map("normalized_query") @db.VarChar(200)
+  searchedAt      DateTime @default(now()) @map("searched_at") @db.Timestamptz(3)
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, normalizedQuery])
+  @@index([userId, searchedAt])
+  @@map("customer_recent_searches")
+}
+
+model CustomerRecentlyViewedProduct {
+  id        String   @id @default(cuid())
+  userId    String   @map("user_id")
+  productId String   @map("product_id")
+  viewedAt  DateTime @default(now()) @map("viewed_at") @db.Timestamptz(3)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+  @@index([userId, viewedAt])
+  @@map("customer_recently_viewed_products")
+}

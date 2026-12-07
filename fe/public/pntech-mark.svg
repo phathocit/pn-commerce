@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">PNTECH</title>
+  <rect width="96" height="96" rx="20" fill="#293c33"/>
+  <path d="M23 19h31c17 0 27 10 27 25S71 69 54 69H39v9H23V19Zm16 15v20h15c7 0 11-4 11-10s-4-10-11-10H39Z" fill="#a8e63b"/>
+</svg>

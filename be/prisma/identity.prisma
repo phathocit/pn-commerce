@@ -1,0 +1,155 @@
+model Role {
+  id String @id @default(cuid())
+
+  roleName    String  @unique @map("role_name")
+  description String?
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  users User[]
+
+  @@map("roles")
+}
+
+model User {
+  id String @id @default(cuid())
+
+  fullName String @map("full_name")
+
+  /// Email luôn normalize:
+  /// trim + lowercase
+  email String @unique
+
+  /// Có thể nullable.
+  phone String? @unique
+
+  /// Nullable vì user có thể chỉ đăng nhập bằng Google.
+  passwordHash String? @map("password_hash")
+
+  avatar           String?
+  avatarStorageKey String?   @map("avatar_storage_key")
+  dateOfBirth      DateTime? @map("date_of_birth") @db.Date
+  emailVerifiedAt  DateTime? @map("email_verified_at") @db.Timestamptz(3)
+  lastLoginAt      DateTime? @map("last_login_at") @db.Timestamptz(3)
+
+  passwordChangedAt DateTime? @map("password_changed_at") @db.Timestamptz(3)
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(3)
+
+  roleId String @map("role_id")
+  role   Role   @relation(fields: [roleId], references: [id], onDelete: Restrict)
+
+  status UserStatus @default(ACTIVE)
+
+  identities    UserIdentity[]
+  addresses     CustomerAddress[]
+  authoredPosts Post[]            @relation("PostAuthor")
+
+  stockMovements    StockMovement[]
+  couponUsages      CouponUsage[]
+  orders            Order[]
+  productReviews    ProductReview[]
+  wishlist          Wishlist[]
+  recentSearches    CustomerRecentSearch[]
+  recentlyViewed    CustomerRecentlyViewedProduct[]
+  chatConversations ChatConversation[]
+  assignedChatConversations ChatConversation[] @relation("ChatAssignedAdmin")
+  pendingChatTransfers ChatConversation[] @relation("ChatPendingAssignee")
+  chatMessages      ChatMessage[]          @relation("ChatMessageAuthor")
+  telegramChatLink  ChatTelegramAdminLink?
+  telegramLinkCodes ChatTelegramLinkCode[]
+
+  confirmedOrders    Order[]             @relation("OrderConfirmedBy")
+  completedOrders    Order[]             @relation("OrderCompletedBy")
+  cancelledOrders    Order[]             @relation("OrderCancelledBy")
+  orderEvents        OrderEvent[]        @relation("OrderEventActor")
+  adminNotifications AdminNotification[]
+
+  auditLogs AuditLog[]
+
+  @@index([roleId])
+  @@index([status])
+  @@index([createdAt])
+  @@map("users")
+}
+
+model AdminNotification {
+  id          String    @id @default(cuid())
+  recipientId String    @map("recipient_id")
+  recipient   User      @relation(fields: [recipientId], references: [id], onDelete: Cascade)
+  type        String    @db.VarChar(40)
+  title       String    @db.VarChar(180)
+  body        String    @db.VarChar(500)
+  href        String    @db.VarChar(500)
+  dedupeKey   String?   @map("dedupe_key") @db.VarChar(200)
+  createdAt   DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  readAt      DateTime? @map("read_at") @db.Timestamptz(3)
+
+  @@unique([recipientId, dedupeKey])
+  @@index([recipientId, readAt, createdAt])
+  @@map("admin_notifications")
+}
+
+model CustomerAddress {
+  id String @id @default(cuid())
+
+  label         String
+  receiverName  String  @map("receiver_name")
+  receiverPhone String  @map("receiver_phone")
+  addressFormat String  @default("CURRENT") @map("address_format") @db.VarChar(16)
+  provinceCode  String  @map("province_code")
+  provinceName  String  @map("province_name")
+  districtCode  String? @map("district_code")
+  districtName  String? @map("district_name")
+  wardCode      String  @map("ward_code")
+  wardName      String  @map("ward_name")
+  addressDetail String  @map("address_detail")
+  isDefault     Boolean @default(false) @map("is_default")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  userId String @map("user_id")
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, isDefault])
+  @@index([userId, updatedAt])
+  @@map("customer_addresses")
+}
+
+model UserIdentity {
+  id String @id @default(cuid())
+
+  userId String @map("user_id")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  provider AuthProvider
+
+  /// Với Google:
+  /// providerAccountId = Google "sub"
+  ///
+  /// Không dùng email làm identity chính.
+  providerAccountId String @map("provider_account_id")
+
+  /// Chỉ dùng audit/debug.
+  /// Không dùng field này để xác định account.
+  providerEmail String? @map("provider_email")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  /// Một Google account không được map sang nhiều User.
+  @@unique([provider, providerAccountId])
+  /// Hiện tại mỗi User chỉ link tối đa
+  /// một account cho mỗi provider.
+  @@unique([userId, provider])
+  @@index([userId])
+  @@map("user_identities")
+}

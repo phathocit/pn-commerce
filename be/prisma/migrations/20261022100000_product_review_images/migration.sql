@@ -1,0 +1,2 @@
+ALTER TABLE "product_reviews"
+ADD COLUMN "images" TEXT[] NOT NULL DEFAULT ARRAY[]::TEXT[];

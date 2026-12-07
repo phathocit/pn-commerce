@@ -1,0 +1,803 @@
+[
+  {
+    "wordpressId": 1659,
+    "sourcePath": "/ssd-nvme-la-gi-cac-uu-diem-cua-ssd-nvme/",
+    "canonicalUrl": "https://vnxtech.vn/ssd-nvme-la-gi-cac-uu-diem-cua-ssd-nvme/",
+    "sourceSlug": "ssd-nvme-la-gi-cac-uu-diem-cua-ssd-nvme",
+    "slug": "ssd-nvme-la-gi-cac-uu-diem-cua-ssd-nvme",
+    "status": "created",
+    "postId": "cmv14itgi00cof7o8ynydvhk3"
+  },
+  {
+    "wordpressId": 1811,
+    "sourcePath": "/top-cac-thuong-hieu-man-hinh-may-tinh-nam-2024/",
+    "canonicalUrl": "https://vnxtech.vn/top-cac-thuong-hieu-man-hinh-may-tinh-nam-2024/",
+    "sourceSlug": "top-cac-thuong-hieu-man-hinh-may-tinh-nam-2024",
+    "slug": "top-cac-thuong-hieu-man-hinh-may-tinh-nam-2024",
+    "status": "created",
+    "postId": "cmv14itey00cnf7o8qmz14w37"
+  },
+  {
+    "wordpressId": 1884,
+    "sourcePath": "/huong-dan-kiem-tra-card-man-hinh/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-kiem-tra-card-man-hinh/",
+    "sourceSlug": "huong-dan-kiem-tra-card-man-hinh",
+    "slug": "huong-dan-kiem-tra-card-man-hinh",
+    "status": "created",
+    "postId": "cmv14itd600cmf7o8blnh5jdr"
+  },
+  {
+    "wordpressId": 1946,
+    "sourcePath": "/huong-dan-tim-mua-may-in-phu-hop-nhu-cau/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-tim-mua-may-in-phu-hop-nhu-cau/",
+    "sourceSlug": "huong-dan-tim-mua-may-in-phu-hop-nhu-cau",
+    "slug": "huong-dan-tim-mua-may-in-phu-hop-nhu-cau",
+    "status": "created",
+    "postId": "cmv14itby00clf7o89v0dyfwo"
+  },
+  {
+    "wordpressId": 1978,
+    "sourcePath": "/tong-quan-cac-hang-may-in-pho-bien-tren-thi-truong-2024/",
+    "canonicalUrl": "https://vnxtech.vn/tong-quan-cac-hang-may-in-pho-bien-tren-thi-truong-2024/",
+    "sourceSlug": "tong-quan-cac-hang-may-in-pho-bien-tren-thi-truong-2024",
+    "slug": "tong-quan-cac-hang-may-in-pho-bien-tren-thi-truong-2024",
+    "status": "created",
+    "postId": "cmv14ita700ckf7o83qvmu028"
+  },
+  {
+    "wordpressId": 2039,
+    "sourcePath": "/huong-dan-chon-mua-may-tinh-phu-hop-voi-nhu-cau-cua-ban/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-chon-mua-may-tinh-phu-hop-voi-nhu-cau-cua-ban/",
+    "sourceSlug": "huong-dan-chon-mua-may-tinh-phu-hop-voi-nhu-cau-cua-ban",
+    "slug": "huong-dan-chon-mua-may-tinh-phu-hop-voi-nhu-cau-cua-ban",
+    "status": "created",
+    "postId": "cmv14it8q00cjf7o82cne3wxi"
+  },
+  {
+    "wordpressId": 2095,
+    "sourcePath": "/tim-hieu-ve-o-cung-ssd-m2/",
+    "canonicalUrl": "https://vnxtech.vn/tim-hieu-ve-o-cung-ssd-m2/",
+    "sourceSlug": "tim-hieu-ve-o-cung-ssd-m2",
+    "slug": "tim-hieu-ve-o-cung-ssd-m2",
+    "status": "created",
+    "postId": "cmv14it5u00cif7o8513917go"
+  },
+  {
+    "wordpressId": 2153,
+    "sourcePath": "/huong-dan-tim-dung-luong-o-cung-phu-hop-nhu-cau/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-tim-dung-luong-o-cung-phu-hop-nhu-cau/",
+    "sourceSlug": "huong-dan-tim-dung-luong-o-cung-phu-hop-nhu-cau",
+    "slug": "huong-dan-tim-dung-luong-o-cung-phu-hop-nhu-cau",
+    "status": "created",
+    "postId": "cmv14it2d00cff7o8j41b15r4"
+  },
+  {
+    "wordpressId": 2177,
+    "sourcePath": "/huong-dan-chi-tiet-free-aws-tier-1-nam/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-chi-tiet-free-aws-tier-1-nam/",
+    "sourceSlug": "huong-dan-chi-tiet-free-aws-tier-1-nam",
+    "slug": "huong-dan-chi-tiet-free-aws-tier-1-nam",
+    "status": "created",
+    "postId": "cmv14it4c00chf7o8zwvzj6na"
+  },
+  {
+    "wordpressId": 2190,
+    "sourcePath": "/dich-vu-newrelic-la-gi-huong-dan-dich-vu-newrelic/",
+    "canonicalUrl": "https://vnxtech.vn/dich-vu-newrelic-la-gi-huong-dan-dich-vu-newrelic/",
+    "sourceSlug": "dich-vu-newrelic-la-gi-huong-dan-dich-vu-newrelic",
+    "slug": "dich-vu-newrelic-la-gi-huong-dan-dich-vu-newrelic",
+    "status": "created",
+    "postId": "cmv14it3200cgf7o8gvuzrzcz"
+  },
+  {
+    "wordpressId": 2312,
+    "sourcePath": "/huong-dan-lua-chon-mainboard-cho-nguoi-moi/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-lua-chon-mainboard-cho-nguoi-moi/",
+    "sourceSlug": "huong-dan-lua-chon-mainboard-cho-nguoi-moi",
+    "slug": "huong-dan-lua-chon-mainboard-cho-nguoi-moi",
+    "status": "created",
+    "postId": "cmv14it1200cef7o804pkfe90"
+  },
+  {
+    "wordpressId": 2434,
+    "sourcePath": "/microsoft-office-la-gi/",
+    "canonicalUrl": "https://vnxtech.vn/microsoft-office-la-gi/",
+    "sourceSlug": "microsoft-office-la-gi",
+    "slug": "microsoft-office-la-gi",
+    "status": "created",
+    "postId": "cmv14isz700cdf7o8irr9la21"
+  },
+  {
+    "wordpressId": 2492,
+    "sourcePath": "/case-may-tinh-la-gi-cach-chon-case-cho-nguoi-moi/",
+    "canonicalUrl": "https://vnxtech.vn/case-may-tinh-la-gi-cach-chon-case-cho-nguoi-moi/",
+    "sourceSlug": "case-may-tinh-la-gi-cach-chon-case-cho-nguoi-moi",
+    "slug": "case-may-tinh-la-gi-cach-chon-case-cho-nguoi-moi",
+    "status": "created",
+    "postId": "cmv14isy600ccf7o8up4sulx1"
+  },
+  {
+    "wordpressId": 2524,
+    "sourcePath": "/huong-dan-lap-rap-pc-tai-nha/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-lap-rap-pc-tai-nha/",
+    "sourceSlug": "huong-dan-lap-rap-pc-tai-nha",
+    "slug": "huong-dan-lap-rap-pc-tai-nha",
+    "status": "created",
+    "postId": "cmv14isx200cbf7o8m7e520x8"
+  },
+  {
+    "wordpressId": 2599,
+    "sourcePath": "/story-san-pham-ngay-05-04-2024/",
+    "canonicalUrl": "https://vnxtech.vn/story-san-pham-ngay-05-04-2024/",
+    "sourceSlug": "story-san-pham-ngay-05-04-2024",
+    "slug": "story-san-pham-ngay-05-04-2024",
+    "status": "excluded",
+    "reason": "Excluded by user instruction."
+  },
+  {
+    "wordpressId": 2661,
+    "sourcePath": "/so-sanh-tan-nhiet-khi-va-tan-nhiet-nuoc/",
+    "canonicalUrl": "https://vnxtech.vn/so-sanh-tan-nhiet-khi-va-tan-nhiet-nuoc/",
+    "sourceSlug": "so-sanh-tan-nhiet-khi-va-tan-nhiet-nuoc",
+    "slug": "so-sanh-tan-nhiet-khi-va-tan-nhiet-nuoc",
+    "status": "created",
+    "postId": "cmv14isuc00caf7o8hace3z2h"
+  },
+  {
+    "wordpressId": 2750,
+    "sourcePath": "/tan-nhiet-khi-cho-cpu-deepcool/",
+    "canonicalUrl": "https://vnxtech.vn/tan-nhiet-khi-cho-cpu-deepcool/",
+    "sourceSlug": "tan-nhiet-khi-cho-cpu-deepcool",
+    "slug": "tan-nhiet-khi-cho-cpu-deepcool",
+    "status": "created",
+    "postId": "cmv14ist600c9f7o8u385f0ok"
+  },
+  {
+    "wordpressId": 2774,
+    "sourcePath": "/tong-hop-cac-case-may-tinh-phu-hop-voi-nhu-cau/",
+    "canonicalUrl": "https://vnxtech.vn/tong-hop-cac-case-may-tinh-phu-hop-voi-nhu-cau/",
+    "sourceSlug": "tong-hop-cac-case-may-tinh-phu-hop-voi-nhu-cau",
+    "slug": "tong-hop-cac-case-may-tinh-phu-hop-voi-nhu-cau",
+    "status": "created",
+    "postId": "cmv14isrv00c8f7o8xhyje7jg"
+  },
+  {
+    "wordpressId": 2845,
+    "sourcePath": "/tong-hop-cac-man-hinh-gaming-gigabyte/",
+    "canonicalUrl": "https://vnxtech.vn/tong-hop-cac-man-hinh-gaming-gigabyte/",
+    "sourceSlug": "tong-hop-cac-man-hinh-gaming-gigabyte",
+    "slug": "tong-hop-cac-man-hinh-gaming-gigabyte",
+    "status": "created",
+    "postId": "cmv14isqo00c7f7o899nxkjkv"
+  },
+  {
+    "wordpressId": 2869,
+    "sourcePath": "/tong-hop-mainboard-may-tinh-gigabyte/",
+    "canonicalUrl": "https://vnxtech.vn/tong-hop-mainboard-may-tinh-gigabyte/",
+    "sourceSlug": "tong-hop-mainboard-may-tinh-gigabyte",
+    "slug": "tong-hop-mainboard-may-tinh-gigabyte",
+    "status": "created",
+    "postId": "cmv14isol00c6f7o88qmrebh7"
+  },
+  {
+    "wordpressId": 2893,
+    "sourcePath": "/tong-hop-ram-may-tinh-teamgroup-vnxtech/",
+    "canonicalUrl": "https://vnxtech.vn/tong-hop-ram-may-tinh-teamgroup-vnxtech/",
+    "sourceSlug": "tong-hop-ram-may-tinh-teamgroup-vnxtech",
+    "slug": "tong-hop-ram-may-tinh-teamgroup-vnxtech",
+    "status": "created",
+    "postId": "cmv14isll00c5f7o8k6qx0oji"
+  },
+  {
+    "wordpressId": 2921,
+    "sourcePath": "/tai-sao-nen-chon-ram-teamgroup-elite/",
+    "canonicalUrl": "https://vnxtech.vn/tai-sao-nen-chon-ram-teamgroup-elite/",
+    "sourceSlug": "tai-sao-nen-chon-ram-teamgroup-elite",
+    "slug": "tai-sao-nen-chon-ram-teamgroup-elite",
+    "status": "created",
+    "postId": "cmv14isko00c4f7o8k6hmod2g"
+  },
+  {
+    "wordpressId": 2939,
+    "sourcePath": "/nhung-phan-mem-can-thiet-cho-may-tinh-moi/",
+    "canonicalUrl": "https://vnxtech.vn/nhung-phan-mem-can-thiet-cho-may-tinh-moi/",
+    "sourceSlug": "nhung-phan-mem-can-thiet-cho-may-tinh-moi",
+    "slug": "nhung-phan-mem-can-thiet-cho-may-tinh-moi",
+    "status": "created",
+    "postId": "cmv14isjn00c3f7o88fm68ybz"
+  },
+  {
+    "wordpressId": 2977,
+    "sourcePath": "/top-10-trinh-duyet-web-nhanh-va-tot-nhat/",
+    "canonicalUrl": "https://vnxtech.vn/top-10-trinh-duyet-web-nhanh-va-tot-nhat/",
+    "sourceSlug": "top-10-trinh-duyet-web-nhanh-va-tot-nhat",
+    "slug": "top-10-trinh-duyet-web-nhanh-va-tot-nhat",
+    "status": "created",
+    "postId": "cmv14ish900c2f7o8wjv6kvo1"
+  },
+  {
+    "wordpressId": 3071,
+    "sourcePath": "/top-10-dich-vu-sao-luu-du-lieu/",
+    "canonicalUrl": "https://vnxtech.vn/top-10-dich-vu-sao-luu-du-lieu/",
+    "sourceSlug": "top-10-dich-vu-sao-luu-du-lieu",
+    "slug": "top-10-dich-vu-sao-luu-du-lieu",
+    "status": "created",
+    "postId": "cmv14isf600c1f7o88i3w682w"
+  },
+  {
+    "wordpressId": 3188,
+    "sourcePath": "/tai-sao-bo-phan-mem-van-phong-la-can-thiet/",
+    "canonicalUrl": "https://vnxtech.vn/tai-sao-bo-phan-mem-van-phong-la-can-thiet/",
+    "sourceSlug": "tai-sao-bo-phan-mem-van-phong-la-can-thiet",
+    "slug": "tai-sao-bo-phan-mem-van-phong-la-can-thiet",
+    "status": "created",
+    "postId": "cmv14isd600c0f7o83gxou3bk"
+  },
+  {
+    "wordpressId": 3217,
+    "sourcePath": "/nhung-gi-ban-can-biet-ve-hoa-don-dien-tu/",
+    "canonicalUrl": "https://vnxtech.vn/nhung-gi-ban-can-biet-ve-hoa-don-dien-tu/",
+    "sourceSlug": "nhung-gi-ban-can-biet-ve-hoa-don-dien-tu",
+    "slug": "nhung-gi-ban-can-biet-ve-hoa-don-dien-tu",
+    "status": "created",
+    "postId": "cmv14isbp00bzf7o8omb2tp0c"
+  },
+  {
+    "wordpressId": 3333,
+    "sourcePath": "/xu-huong-hoa-don-dien-tu-trong-nam-2024/",
+    "canonicalUrl": "https://vnxtech.vn/xu-huong-hoa-don-dien-tu-trong-nam-2024/",
+    "sourceSlug": "xu-huong-hoa-don-dien-tu-trong-nam-2024",
+    "slug": "xu-huong-hoa-don-dien-tu-trong-nam-2024",
+    "status": "created",
+    "postId": "cmv14isa800byf7o8vgc6rjkb"
+  },
+  {
+    "wordpressId": 3338,
+    "sourcePath": "/cac-quy-dinh-phap-ly-ve-hoa-don-dien-tu/",
+    "canonicalUrl": "https://vnxtech.vn/cac-quy-dinh-phap-ly-ve-hoa-don-dien-tu/",
+    "sourceSlug": "cac-quy-dinh-phap-ly-ve-hoa-don-dien-tu",
+    "slug": "cac-quy-dinh-phap-ly-ve-hoa-don-dien-tu",
+    "status": "created",
+    "postId": "cmv14is7w00bxf7o8qk8qzi62"
+  },
+  {
+    "wordpressId": 3367,
+    "sourcePath": "/cac-loi-pho-bien-khi-phat-hanh-hoa-don-dien-tu/",
+    "canonicalUrl": "https://vnxtech.vn/cac-loi-pho-bien-khi-phat-hanh-hoa-don-dien-tu/",
+    "sourceSlug": "cac-loi-pho-bien-khi-phat-hanh-hoa-don-dien-tu",
+    "slug": "cac-loi-pho-bien-khi-phat-hanh-hoa-don-dien-tu",
+    "status": "created",
+    "postId": "cmv14is6500bwf7o8zs82lnqb"
+  },
+  {
+    "wordpressId": 3403,
+    "sourcePath": "/tai-sao-nen-ua-goi-thanh-lap-cong-ty/",
+    "canonicalUrl": "https://vnxtech.vn/tai-sao-nen-ua-goi-thanh-lap-cong-ty/",
+    "sourceSlug": "tai-sao-nen-ua-goi-thanh-lap-cong-ty",
+    "slug": "tai-sao-nen-ua-goi-thanh-lap-cong-ty",
+    "status": "created",
+    "postId": "cmv14is5f00bvf7o8l95ez23p"
+  },
+  {
+    "wordpressId": 3450,
+    "sourcePath": "/nen-mua-cac-dong-laptop-dell-cu/",
+    "canonicalUrl": "https://vnxtech.vn/nen-mua-cac-dong-laptop-dell-cu/",
+    "sourceSlug": "nen-mua-cac-dong-laptop-dell-cu",
+    "slug": "nen-mua-cac-dong-laptop-dell-cu",
+    "status": "created",
+    "postId": "cmv14is4u00buf7o8zm7sep8z"
+  },
+  {
+    "wordpressId": 3488,
+    "sourcePath": "/tai-sao-nen-mua-cac-loai-man-hinh-samsung-cu/",
+    "canonicalUrl": "https://vnxtech.vn/tai-sao-nen-mua-cac-loai-man-hinh-samsung-cu/",
+    "sourceSlug": "tai-sao-nen-mua-cac-loai-man-hinh-samsung-cu",
+    "slug": "tai-sao-nen-mua-cac-loai-man-hinh-samsung-cu",
+    "status": "created",
+    "postId": "cmv14is3k00btf7o8l9cgk650"
+  },
+  {
+    "wordpressId": 3961,
+    "sourcePath": "/3961-2/",
+    "canonicalUrl": "https://vnxtech.vn/3961-2/",
+    "sourceSlug": "3961-2",
+    "slug": "3961-2",
+    "status": "created",
+    "postId": "cmv14is2p00bsf7o8wbnujh6d"
+  },
+  {
+    "wordpressId": 3985,
+    "sourcePath": "/phat-hanh-hoa-don-dien-tu-mobifone-invoice/",
+    "canonicalUrl": "https://vnxtech.vn/phat-hanh-hoa-don-dien-tu-mobifone-invoice/",
+    "sourceSlug": "phat-hanh-hoa-don-dien-tu-mobifone-invoice",
+    "slug": "phat-hanh-hoa-don-dien-tu-mobifone-invoice",
+    "status": "created",
+    "postId": "cmv14is1u00brf7o8qiykgbum"
+  },
+  {
+    "wordpressId": 4391,
+    "sourcePath": "/chon-cpu-may-tinh-phu-hop-cho-nhu-cau-su-dung/",
+    "canonicalUrl": "https://vnxtech.vn/chon-cpu-may-tinh-phu-hop-cho-nhu-cau-su-dung/",
+    "sourceSlug": "chon-cpu-may-tinh-phu-hop-cho-nhu-cau-su-dung",
+    "slug": "chon-cpu-may-tinh-phu-hop-cho-nhu-cau-su-dung",
+    "status": "created",
+    "postId": "cmv14is0k00bqf7o8s0cayp9n"
+  },
+  {
+    "wordpressId": 4399,
+    "sourcePath": "/nguon-may-tinh-corsair-cx750/",
+    "canonicalUrl": "https://vnxtech.vn/nguon-may-tinh-corsair-cx750/",
+    "sourceSlug": "nguon-may-tinh-corsair-cx750",
+    "slug": "nguon-may-tinh-corsair-cx750",
+    "status": "created",
+    "postId": "cmv14irzm00bpf7o85bf0w6ia"
+  },
+  {
+    "wordpressId": 4517,
+    "sourcePath": "/phan-manh-o-cung/",
+    "canonicalUrl": "https://vnxtech.vn/phan-manh-o-cung/",
+    "sourceSlug": "phan-manh-o-cung",
+    "slug": "phan-manh-o-cung",
+    "status": "created",
+    "postId": "cmv14iry400bof7o8nxr2rsgo"
+  },
+  {
+    "wordpressId": 4523,
+    "sourcePath": "/nas-giai-phap-luu-tru-thong-minh/",
+    "canonicalUrl": "https://vnxtech.vn/nas-giai-phap-luu-tru-thong-minh/",
+    "sourceSlug": "nas-giai-phap-luu-tru-thong-minh",
+    "slug": "nas-giai-phap-luu-tru-thong-minh",
+    "status": "created",
+    "postId": "cmv14irx900bnf7o8rgqdevl1"
+  },
+  {
+    "wordpressId": 4535,
+    "sourcePath": "/bo-luu-dien-giai-phap-bao-ve-thiet-bi-dien-tu-toan-dien/",
+    "canonicalUrl": "https://vnxtech.vn/bo-luu-dien-giai-phap-bao-ve-thiet-bi-dien-tu-toan-dien/",
+    "sourceSlug": "bo-luu-dien-giai-phap-bao-ve-thiet-bi-dien-tu-toan-dien",
+    "slug": "bo-luu-dien-giai-phap-bao-ve-thiet-bi-dien-tu-toan-dien",
+    "status": "created",
+    "postId": "cmv14irwf00bmf7o8orgt6bag"
+  },
+  {
+    "wordpressId": 4538,
+    "sourcePath": "/su-dung-bo-luu-dien/",
+    "canonicalUrl": "https://vnxtech.vn/su-dung-bo-luu-dien/",
+    "sourceSlug": "su-dung-bo-luu-dien",
+    "slug": "su-dung-bo-luu-dien",
+    "status": "created",
+    "postId": "cmv14irvv00blf7o80dtktmj4"
+  },
+  {
+    "wordpressId": 4542,
+    "sourcePath": "/huong-dan-lua-chon-mua-macbook/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-lua-chon-mua-macbook/",
+    "sourceSlug": "huong-dan-lua-chon-mua-macbook",
+    "slug": "huong-dan-lua-chon-mua-macbook",
+    "status": "created",
+    "postId": "cmv14irv600bkf7o851o0mc5s"
+  },
+  {
+    "wordpressId": 4554,
+    "sourcePath": "/huong-dan-tim-linh-kien-pc-phu-hop/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-tim-linh-kien-pc-phu-hop/",
+    "sourceSlug": "huong-dan-tim-linh-kien-pc-phu-hop",
+    "slug": "huong-dan-tim-linh-kien-pc-phu-hop",
+    "status": "created",
+    "postId": "cmv14iruf00bjf7o8z661mi71"
+  },
+  {
+    "wordpressId": 4558,
+    "sourcePath": "/huong-dan-tim-cau-hinh-laptop-phu-hop-theo-nhu-cau/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-tim-cau-hinh-laptop-phu-hop-theo-nhu-cau/",
+    "sourceSlug": "huong-dan-tim-cau-hinh-laptop-phu-hop-theo-nhu-cau",
+    "slug": "huong-dan-tim-cau-hinh-laptop-phu-hop-theo-nhu-cau",
+    "status": "created",
+    "postId": "cmv14irtt00bif7o8r2wf46eq"
+  },
+  {
+    "wordpressId": 4569,
+    "sourcePath": "/huong-dan-tim-mua-va-su-dung-tablet-phu-hop-nhu-cau/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-tim-mua-va-su-dung-tablet-phu-hop-nhu-cau/",
+    "sourceSlug": "huong-dan-tim-mua-va-su-dung-tablet-phu-hop-nhu-cau",
+    "slug": "huong-dan-tim-mua-va-su-dung-tablet-phu-hop-nhu-cau",
+    "status": "created",
+    "postId": "cmv14irsz00bhf7o8kbd5hbe1"
+  },
+  {
+    "wordpressId": 4575,
+    "sourcePath": "/so-sanh-tablet-android-va-ipados/",
+    "canonicalUrl": "https://vnxtech.vn/so-sanh-tablet-android-va-ipados/",
+    "sourceSlug": "so-sanh-tablet-android-va-ipados",
+    "slug": "so-sanh-tablet-android-va-ipados",
+    "status": "created",
+    "postId": "cmv14irs900bgf7o8c4j47ey4"
+  },
+  {
+    "wordpressId": 4579,
+    "sourcePath": "/top-10-laptop-dang-mua-2025/",
+    "canonicalUrl": "https://vnxtech.vn/top-10-laptop-dang-mua-2025/",
+    "sourceSlug": "top-10-laptop-dang-mua-2025",
+    "slug": "top-10-laptop-dang-mua-2025",
+    "status": "created",
+    "postId": "cmv14irrh00bff7o8q5ks5u9d"
+  },
+  {
+    "wordpressId": 4586,
+    "sourcePath": "/cach-su-dung-tablet-hieu-qua/",
+    "canonicalUrl": "https://vnxtech.vn/cach-su-dung-tablet-hieu-qua/",
+    "sourceSlug": "cach-su-dung-tablet-hieu-qua",
+    "slug": "cach-su-dung-tablet-hieu-qua",
+    "status": "created",
+    "postId": "cmv14irq600bef7o8ysx1x4e6"
+  },
+  {
+    "wordpressId": 4591,
+    "sourcePath": "/top-10-laptop-mong-nhe-2025/",
+    "canonicalUrl": "https://vnxtech.vn/top-10-laptop-mong-nhe-2025/",
+    "sourceSlug": "top-10-laptop-mong-nhe-2025",
+    "slug": "top-10-laptop-mong-nhe-2025",
+    "status": "created",
+    "postId": "cmv14irpk00bdf7o8zh4nzzt9"
+  },
+  {
+    "wordpressId": 4595,
+    "sourcePath": "/top-10-laptop-tot-nhat-2025/",
+    "canonicalUrl": "https://vnxtech.vn/top-10-laptop-tot-nhat-2025/",
+    "sourceSlug": "top-10-laptop-tot-nhat-2025",
+    "slug": "top-10-laptop-tot-nhat-2025",
+    "status": "created",
+    "postId": "cmv14irot00bcf7o8164qrd0k"
+  },
+  {
+    "wordpressId": 4598,
+    "sourcePath": "/nen-build-pc-moi-hay-pc-cu/",
+    "canonicalUrl": "https://vnxtech.vn/nen-build-pc-moi-hay-pc-cu/",
+    "sourceSlug": "nen-build-pc-moi-hay-pc-cu",
+    "slug": "nen-build-pc-moi-hay-pc-cu",
+    "status": "created",
+    "postId": "cmv14iro400bbf7o8x4ayfd98"
+  },
+  {
+    "wordpressId": 4601,
+    "sourcePath": "/lua-chon-linh-kien-pc-moi-cu/",
+    "canonicalUrl": "https://vnxtech.vn/lua-chon-linh-kien-pc-moi-cu/",
+    "sourceSlug": "lua-chon-linh-kien-pc-moi-cu",
+    "slug": "lua-chon-linh-kien-pc-moi-cu",
+    "status": "created",
+    "postId": "cmv14irnb00baf7o84clclqbi"
+  },
+  {
+    "wordpressId": 4619,
+    "sourcePath": "/macbook-air-va-macbook-pro-dong-nao-phu-hop-voi-nhu-cau/",
+    "canonicalUrl": "https://vnxtech.vn/macbook-air-va-macbook-pro-dong-nao-phu-hop-voi-nhu-cau/",
+    "sourceSlug": "macbook-air-va-macbook-pro-dong-nao-phu-hop-voi-nhu-cau",
+    "slug": "macbook-air-va-macbook-pro-dong-nao-phu-hop-voi-nhu-cau",
+    "status": "created",
+    "postId": "cmv14irmo00b9f7o81udx5ueb"
+  },
+  {
+    "wordpressId": 4649,
+    "sourcePath": "/macbook-cu-duoi-10-trieu/",
+    "canonicalUrl": "https://vnxtech.vn/macbook-cu-duoi-10-trieu/",
+    "sourceSlug": "macbook-cu-duoi-10-trieu",
+    "slug": "macbook-cu-duoi-10-trieu",
+    "status": "created",
+    "postId": "cmv14irlp00b8f7o8k0uf1o5j"
+  },
+  {
+    "wordpressId": 4748,
+    "sourcePath": "/laptop-dell-inspiron-15-5000-i7-8550u-15-6-inch-16gb-256gb-laptop-van-phong-manh-me-gia-tot-2026/",
+    "canonicalUrl": "https://vnxtech.vn/laptop-dell-inspiron-15-5000-i7-8550u-15-6-inch-16gb-256gb-laptop-van-phong-manh-me-gia-tot-2026/",
+    "sourceSlug": "laptop-dell-inspiron-15-5000-i7-8550u-15-6-inch-16gb-256gb-laptop-van-phong-manh-me-gia-tot-2026",
+    "slug": "laptop-dell-inspiron-15-5000-i7-8550u-15-6-inch-16gb-256gb-laptop-van-phong-manh-me-gia-tot-2026",
+    "status": "created",
+    "postId": "cmv14irl800b7f7o8z4xixjsp"
+  },
+  {
+    "wordpressId": 4782,
+    "sourcePath": "/huong-dan-chon-cong-suat-nguon-pc-phu-hop-build-pc-can-bao-nhieu-w/",
+    "canonicalUrl": "https://vnxtech.vn/huong-dan-chon-cong-suat-nguon-pc-phu-hop-build-pc-can-bao-nhieu-w/",
+    "sourceSlug": "huong-dan-chon-cong-suat-nguon-pc-phu-hop-build-pc-can-bao-nhieu-w",
+    "slug": "huong-dan-chon-cong-suat-nguon-pc-phu-hop-build-pc-can-bao-nhieu-w",
+    "status": "created",
+    "postId": "cmv14irkd00b6f7o8dua67q39"
+  },
+  {
+    "wordpressId": 4839,
+    "sourcePath": "/tai-sao-nen-chon-case-xigmatek-lua-chon-thong-minh-cho-moi-cau-hinh-pc/",
+    "canonicalUrl": "https://vnxtech.vn/tai-sao-nen-chon-case-xigmatek-lua-chon-thong-minh-cho-moi-cau-hinh-pc/",
+    "sourceSlug": "tai-sao-nen-chon-case-xigmatek-lua-chon-thong-minh-cho-moi-cau-hinh-pc",
+    "slug": "tai-sao-nen-chon-case-xigmatek-lua-chon-thong-minh-cho-moi-cau-hinh-pc",
+    "status": "created",
+    "postId": "cmv14iris00b5f7o8ufxbeo35"
+  },
+  {
+    "wordpressId": 4868,
+    "sourcePath": "/man-hinh-hikvision-ngon-bo-re-dang-mua-nhat-phan-khuc/",
+    "canonicalUrl": "https://vnxtech.vn/man-hinh-hikvision-ngon-bo-re-dang-mua-nhat-phan-khuc/",
+    "sourceSlug": "man-hinh-hikvision-ngon-bo-re-dang-mua-nhat-phan-khuc",
+    "slug": "man-hinh-hikvision-ngon-bo-re-dang-mua-nhat-phan-khuc",
+    "status": "created",
+    "postId": "cmv14irh100b4f7o8j7a567ns"
+  },
+  {
+    "wordpressId": 4907,
+    "sourcePath": "/build-pc-gaming-chon-main-msi-de-nang-cap-toi-uu-hieu-nang/",
+    "canonicalUrl": "https://vnxtech.vn/build-pc-gaming-chon-main-msi-de-nang-cap-toi-uu-hieu-nang/",
+    "sourceSlug": "build-pc-gaming-chon-main-msi-de-nang-cap-toi-uu-hieu-nang",
+    "slug": "build-pc-gaming-chon-main-msi-de-nang-cap-toi-uu-hieu-nang",
+    "status": "created",
+    "postId": "cmv14irfc00b3f7o86gug9c4l"
+  },
+  {
+    "wordpressId": 4935,
+    "sourcePath": "/lenovo-ideapad-slim-3-i5-gen-13-cau-hinh-manh-gia-cuc-ngon-cho-sinh-vien-van-phong/",
+    "canonicalUrl": "https://vnxtech.vn/lenovo-ideapad-slim-3-i5-gen-13-cau-hinh-manh-gia-cuc-ngon-cho-sinh-vien-van-phong/",
+    "sourceSlug": "lenovo-ideapad-slim-3-i5-gen-13-cau-hinh-manh-gia-cuc-ngon-cho-sinh-vien-van-phong",
+    "slug": "lenovo-ideapad-slim-3-i5-gen-13-cau-hinh-manh-gia-cuc-ngon-cho-sinh-vien-van-phong",
+    "status": "created",
+    "postId": "cmv14irdb00b2f7o89cdlq5nn"
+  },
+  {
+    "wordpressId": 4939,
+    "sourcePath": "/vnxtech-giai-phap-cong-nghe-toan-dien-cho-doanh-nghiep-hien-dai/",
+    "canonicalUrl": "https://vnxtech.vn/vnxtech-giai-phap-cong-nghe-toan-dien-cho-doanh-nghiep-hien-dai/",
+    "sourceSlug": "vnxtech-giai-phap-cong-nghe-toan-dien-cho-doanh-nghiep-hien-dai",
+    "slug": "vnxtech-giai-phap-cong-nghe-toan-dien-cho-doanh-nghiep-hien-dai",
+    "status": "created",
+    "postId": "cmv14irbt00b1f7o8aiqt35y8"
+  },
+  {
+    "wordpressId": 4988,
+    "sourcePath": "/xtech-viet-nam-uu-dai-chu-ky-so-token-doanh-nghiep-gia-sieu-re/",
+    "canonicalUrl": "https://vnxtech.vn/xtech-viet-nam-uu-dai-chu-ky-so-token-doanh-nghiep-gia-sieu-re/",
+    "sourceSlug": "xtech-viet-nam-uu-dai-chu-ky-so-token-doanh-nghiep-gia-sieu-re",
+    "slug": "xtech-viet-nam-uu-dai-chu-ky-so-token-doanh-nghiep-gia-sieu-re",
+    "status": "created",
+    "postId": "cmv14ir8v00b0f7o8f7swm62d"
+  },
+  {
+    "wordpressId": 5019,
+    "sourcePath": "/mua-laptop-cu-gia-re-chat-luong-va-bao-hanh-uy-tin-tai-xtech-viet-nam/",
+    "canonicalUrl": "https://vnxtech.vn/mua-laptop-cu-gia-re-chat-luong-va-bao-hanh-uy-tin-tai-xtech-viet-nam/",
+    "sourceSlug": "mua-laptop-cu-gia-re-chat-luong-va-bao-hanh-uy-tin-tai-xtech-viet-nam",
+    "slug": "mua-laptop-cu-gia-re-chat-luong-va-bao-hanh-uy-tin-tai-xtech-viet-nam",
+    "status": "created",
+    "postId": "cmv14ir7d00azf7o8sjy8g572"
+  },
+  {
+    "wordpressId": 5065,
+    "sourcePath": "/xtech-viet-nam-chuyen-cung-cap-server-dell-hpe-lenovo-ibm-chinh-hang-gia-tot/",
+    "canonicalUrl": "https://vnxtech.vn/xtech-viet-nam-chuyen-cung-cap-server-dell-hpe-lenovo-ibm-chinh-hang-gia-tot/",
+    "sourceSlug": "xtech-viet-nam-chuyen-cung-cap-server-dell-hpe-lenovo-ibm-chinh-hang-gia-tot",
+    "slug": "xtech-viet-nam-chuyen-cung-cap-server-dell-hpe-lenovo-ibm-chinh-hang-gia-tot",
+    "status": "created",
+    "postId": "cmv14ir4q00ayf7o82japeh43"
+  },
+  {
+    "wordpressId": 5164,
+    "sourcePath": "/%f0%9f%94%a5-man-hinh-msi-gia-tot-chinh-hang-tai-xtech-viet-nam-%f0%9f%94%a5/",
+    "canonicalUrl": "https://vnxtech.vn/%f0%9f%94%a5-man-hinh-msi-gia-tot-chinh-hang-tai-xtech-viet-nam-%f0%9f%94%a5/",
+    "sourceSlug": "%f0%9f%94%a5-man-hinh-msi-gia-tot-chinh-hang-tai-xtech-viet-nam-%f0%9f%94%a5",
+    "slug": "man-hinh-msi-gia-tot-chinh-hang-tai-xtech-viet-nam",
+    "status": "created",
+    "postId": "cmv14ir2u00axf7o858nq13ey"
+  },
+  {
+    "wordpressId": 5208,
+    "sourcePath": "/%f0%9f%94%a5-chon-mainboard-phu-hop-build-pc-chuan-ngay-tu-dau-%f0%9f%94%a5/",
+    "canonicalUrl": "https://vnxtech.vn/%f0%9f%94%a5-chon-mainboard-phu-hop-build-pc-chuan-ngay-tu-dau-%f0%9f%94%a5/",
+    "sourceSlug": "%f0%9f%94%a5-chon-mainboard-phu-hop-build-pc-chuan-ngay-tu-dau-%f0%9f%94%a5",
+    "slug": "chon-mainboard-phu-hop-build-pc-chuan-ngay-tu-dau",
+    "status": "created",
+    "postId": "cmv14ir0f00awf7o8y5vy44tz"
+  },
+  {
+    "wordpressId": 5262,
+    "sourcePath": "/%f0%9f%94%a5-mua-laptop-chinh-hang-tai-xtech-viet-nam-gia-tot-bao-hanh-uy-tin-%f0%9f%94%a5/",
+    "canonicalUrl": "https://vnxtech.vn/%f0%9f%94%a5-mua-laptop-chinh-hang-tai-xtech-viet-nam-gia-tot-bao-hanh-uy-tin-%f0%9f%94%a5/",
+    "sourceSlug": "%f0%9f%94%a5-mua-laptop-chinh-hang-tai-xtech-viet-nam-gia-tot-bao-hanh-uy-tin-%f0%9f%94%a5",
+    "slug": "mua-laptop-chinh-hang-tai-xtech-viet-nam-gia-tot-bao-hanh-uy-tin",
+    "status": "created",
+    "postId": "cmv14iqxk00avf7o8xiofahov"
+  },
+  {
+    "wordpressId": 5352,
+    "sourcePath": "/asus-msi-hay-gigabyte-nen-chon-hang-nao-so-sanh-chi-tiet-de-build-pc-hieu-qua-nhat/",
+    "canonicalUrl": "https://vnxtech.vn/asus-msi-hay-gigabyte-nen-chon-hang-nao-so-sanh-chi-tiet-de-build-pc-hieu-qua-nhat/",
+    "sourceSlug": "asus-msi-hay-gigabyte-nen-chon-hang-nao-so-sanh-chi-tiet-de-build-pc-hieu-qua-nhat",
+    "slug": "asus-msi-hay-gigabyte-nen-chon-hang-nao-so-sanh-chi-tiet-de-build-pc-hieu-qua-nhat",
+    "status": "created",
+    "postId": "cmv14iqvt00auf7o80zycc3mw"
+  },
+  {
+    "wordpressId": 5449,
+    "sourcePath": "/nang-cap-ram-chinh-hang-giai-phap-tang-toc-may-tinh-hieu-qua-va-tiet-kiem-tai-xtech-viet-nam/",
+    "canonicalUrl": "https://vnxtech.vn/nang-cap-ram-chinh-hang-giai-phap-tang-toc-may-tinh-hieu-qua-va-tiet-kiem-tai-xtech-viet-nam/",
+    "sourceSlug": "nang-cap-ram-chinh-hang-giai-phap-tang-toc-may-tinh-hieu-qua-va-tiet-kiem-tai-xtech-viet-nam",
+    "slug": "nang-cap-ram-chinh-hang-giai-phap-tang-toc-may-tinh-hieu-qua-va-tiet-kiem-tai-xtech-viet-nam",
+    "status": "created",
+    "postId": "cmv14iqtk00atf7o8ggrdettm"
+  },
+  {
+    "wordpressId": 5518,
+    "sourcePath": "/case-xigmatek-gia-re-chat-luong-vuot-tam-gia-giai-phap-hoan-hao-cho-moi-cau-hinh-pc/",
+    "canonicalUrl": "https://vnxtech.vn/case-xigmatek-gia-re-chat-luong-vuot-tam-gia-giai-phap-hoan-hao-cho-moi-cau-hinh-pc/",
+    "sourceSlug": "case-xigmatek-gia-re-chat-luong-vuot-tam-gia-giai-phap-hoan-hao-cho-moi-cau-hinh-pc",
+    "slug": "case-xigmatek-gia-re-chat-luong-vuot-tam-gia-giai-phap-hoan-hao-cho-moi-cau-hinh-pc",
+    "status": "created",
+    "postId": "cmv14iqs200asf7o82c1fi5gf"
+  },
+  {
+    "wordpressId": 5545,
+    "sourcePath": "/%f0%9f%94%a5-man-hinh-msi-gaming-tan-so-quet-cao-chien-game-cuc-dinh-%f0%9f%94%a5/",
+    "canonicalUrl": "https://vnxtech.vn/%f0%9f%94%a5-man-hinh-msi-gaming-tan-so-quet-cao-chien-game-cuc-dinh-%f0%9f%94%a5/",
+    "sourceSlug": "%f0%9f%94%a5-man-hinh-msi-gaming-tan-so-quet-cao-chien-game-cuc-dinh-%f0%9f%94%a5",
+    "slug": "man-hinh-msi-gaming-tan-so-quet-cao-chien-game-cuc-dinh",
+    "status": "created",
+    "postId": "cmv14iqpl00arf7o8mjxnao94"
+  },
+  {
+    "wordpressId": 5599,
+    "sourcePath": "/build-pc-gaming-dung-bo-qua-nguon-xigmatek-yeu-to-quan-trong-giup-he-thong-hoat-dong-on-dinh-va-ben-bi/",
+    "canonicalUrl": "https://vnxtech.vn/build-pc-gaming-dung-bo-qua-nguon-xigmatek-yeu-to-quan-trong-giup-he-thong-hoat-dong-on-dinh-va-ben-bi/",
+    "sourceSlug": "build-pc-gaming-dung-bo-qua-nguon-xigmatek-yeu-to-quan-trong-giup-he-thong-hoat-dong-on-dinh-va-ben-bi",
+    "slug": "build-pc-gaming-dung-bo-qua-nguon-xigmatek-yeu-to-quan-trong-giup-he-thong-hoat-dong-on-dinh-va-ben-bi",
+    "status": "created",
+    "postId": "cmv14iqnl00aqf7o8mqnnuao9"
+  },
+  {
+    "wordpressId": 5634,
+    "sourcePath": "/%f0%9f%94%a5-cach-chon-laptop-dell-phu-hop-cho-ke-toan-va-van-phong-%f0%9f%94%a5/",
+    "canonicalUrl": "https://vnxtech.vn/%f0%9f%94%a5-cach-chon-laptop-dell-phu-hop-cho-ke-toan-va-van-phong-%f0%9f%94%a5/",
+    "sourceSlug": "%f0%9f%94%a5-cach-chon-laptop-dell-phu-hop-cho-ke-toan-va-van-phong-%f0%9f%94%a5",
+    "slug": "cach-chon-laptop-dell-phu-hop-cho-ke-toan-va-van-phong",
+    "status": "created",
+    "postId": "cmv14iqlr00apf7o89pb0mz06"
+  },
+  {
+    "wordpressId": 5678,
+    "sourcePath": "/top-ly-do-nen-chon-man-hinh-msi-giai-phap-hien-thi-hoan-hao-cho-hoc-tap-lam-viec-va-gaming/",
+    "canonicalUrl": "https://vnxtech.vn/top-ly-do-nen-chon-man-hinh-msi-giai-phap-hien-thi-hoan-hao-cho-hoc-tap-lam-viec-va-gaming/",
+    "sourceSlug": "top-ly-do-nen-chon-man-hinh-msi-giai-phap-hien-thi-hoan-hao-cho-hoc-tap-lam-viec-va-gaming",
+    "slug": "top-ly-do-nen-chon-man-hinh-msi-giai-phap-hien-thi-hoan-hao-cho-hoc-tap-lam-viec-va-gaming",
+    "status": "created",
+    "postId": "cmv14iqjx00aof7o80jkdibuo"
+  },
+  {
+    "wordpressId": 5713,
+    "sourcePath": "/mainboard-gigabyte-nen-tang-vung-chac-cho-moi-bo-pc/",
+    "canonicalUrl": "https://vnxtech.vn/mainboard-gigabyte-nen-tang-vung-chac-cho-moi-bo-pc/",
+    "sourceSlug": "mainboard-gigabyte-nen-tang-vung-chac-cho-moi-bo-pc",
+    "slug": "mainboard-gigabyte-nen-tang-vung-chac-cho-moi-bo-pc",
+    "status": "created",
+    "postId": "cmv14iqhv00anf7o8u3e7mc6k"
+  },
+  {
+    "wordpressId": 5797,
+    "sourcePath": "/top-ly-do-nen-chon-man-hinh-viewsonic/",
+    "canonicalUrl": "https://vnxtech.vn/top-ly-do-nen-chon-man-hinh-viewsonic/",
+    "sourceSlug": "top-ly-do-nen-chon-man-hinh-viewsonic",
+    "slug": "top-ly-do-nen-chon-man-hinh-viewsonic",
+    "status": "created",
+    "postId": "cmv14iqe300amf7o815phl5gy"
+  },
+  {
+    "wordpressId": 5848,
+    "sourcePath": "/dau-hieu-cho-thay-ban-can-nang-cap-ram-ngay-giai-phap-tang-toc-may-tinh-hieu-qua/",
+    "canonicalUrl": "https://vnxtech.vn/dau-hieu-cho-thay-ban-can-nang-cap-ram-ngay-giai-phap-tang-toc-may-tinh-hieu-qua/",
+    "sourceSlug": "dau-hieu-cho-thay-ban-can-nang-cap-ram-ngay-giai-phap-tang-toc-may-tinh-hieu-qua",
+    "slug": "dau-hieu-cho-thay-ban-can-nang-cap-ram-ngay-giai-phap-tang-toc-may-tinh-hieu-qua",
+    "status": "created",
+    "postId": "cmv14iqaz00alf7o8m93pokkr"
+  },
+  {
+    "wordpressId": 5875,
+    "sourcePath": "/co-nen-mua-imac-2012-cu-de-hoc-tap-va-lam-van-phong-danh-gia-chi-tiet-tu-a-den-z/",
+    "canonicalUrl": "https://vnxtech.vn/co-nen-mua-imac-2012-cu-de-hoc-tap-va-lam-van-phong-danh-gia-chi-tiet-tu-a-den-z/",
+    "sourceSlug": "co-nen-mua-imac-2012-cu-de-hoc-tap-va-lam-van-phong-danh-gia-chi-tiet-tu-a-den-z",
+    "slug": "co-nen-mua-imac-2012-cu-de-hoc-tap-va-lam-van-phong-danh-gia-chi-tiet-tu-a-den-z",
+    "status": "created",
+    "postId": "cmv14iq7d00akf7o8wakpxf3s"
+  },
+  {
+    "wordpressId": 5925,
+    "sourcePath": "/cach-chon-cpu-phu-hop-khi-mua-laptop-huong-dan-chi-tiet-giup-ban-chon-dung-nhu-cau/",
+    "canonicalUrl": "https://vnxtech.vn/cach-chon-cpu-phu-hop-khi-mua-laptop-huong-dan-chi-tiet-giup-ban-chon-dung-nhu-cau/",
+    "sourceSlug": "cach-chon-cpu-phu-hop-khi-mua-laptop-huong-dan-chi-tiet-giup-ban-chon-dung-nhu-cau",
+    "slug": "cach-chon-cpu-phu-hop-khi-mua-laptop-huong-dan-chi-tiet-giup-ban-chon-dung-nhu-cau",
+    "status": "created",
+    "postId": "cmv14iq4f00ajf7o8xiyrigyb"
+  },
+  {
+    "wordpressId": 6053,
+    "sourcePath": "/xtech-viet-nam-giai-phap-pin-nang-luong-mat-troi-chinh-hang-cho-moi-cong-trinh/",
+    "canonicalUrl": "https://vnxtech.vn/xtech-viet-nam-giai-phap-pin-nang-luong-mat-troi-chinh-hang-cho-moi-cong-trinh/",
+    "sourceSlug": "xtech-viet-nam-giai-phap-pin-nang-luong-mat-troi-chinh-hang-cho-moi-cong-trinh",
+    "slug": "xtech-viet-nam-giai-phap-pin-nang-luong-mat-troi-chinh-hang-cho-moi-cong-trinh",
+    "status": "created",
+    "postId": "cmv14iq0700aif7o8q66t024q"
+  },
+  {
+    "wordpressId": 6104,
+    "sourcePath": "/camera-hikvision-giai-phap-giam-sat-thong-minh-cho-moi-cong-trinh/",
+    "canonicalUrl": "https://vnxtech.vn/camera-hikvision-giai-phap-giam-sat-thong-minh-cho-moi-cong-trinh/",
+    "sourceSlug": "camera-hikvision-giai-phap-giam-sat-thong-minh-cho-moi-cong-trinh",
+    "slug": "camera-hikvision-giai-phap-giam-sat-thong-minh-cho-moi-cong-trinh",
+    "status": "created",
+    "postId": "cmv14ipy300ahf7o8ln6iesls"
+  },
+  {
+    "wordpressId": 6248,
+    "sourcePath": "/man-hinh-viewsonic-co-tot-khong-danh-gia-chi-tiet-chat-luong-do-ben-va-trai-nghiem-su-dung/",
+    "canonicalUrl": "https://vnxtech.vn/man-hinh-viewsonic-co-tot-khong-danh-gia-chi-tiet-chat-luong-do-ben-va-trai-nghiem-su-dung/",
+    "sourceSlug": "man-hinh-viewsonic-co-tot-khong-danh-gia-chi-tiet-chat-luong-do-ben-va-trai-nghiem-su-dung",
+    "slug": "man-hinh-viewsonic-co-tot-khong-danh-gia-chi-tiet-chat-luong-do-ben-va-trai-nghiem-su-dung",
+    "status": "created",
+    "postId": "cmv14q04j0001iuo8norl9wst"
+  },
+  {
+    "wordpressId": 6297,
+    "sourcePath": "/cach-chon-cb-dong-ngat-phu-hop-cho-he-thong-dien-mat-troi/",
+    "canonicalUrl": "https://vnxtech.vn/cach-chon-cb-dong-ngat-phu-hop-cho-he-thong-dien-mat-troi/",
+    "sourceSlug": "cach-chon-cb-dong-ngat-phu-hop-cho-he-thong-dien-mat-troi",
+    "slug": "cach-chon-cb-dong-ngat-phu-hop-cho-he-thong-dien-mat-troi",
+    "status": "created",
+    "postId": "cmv14ipvz00agf7o8wr4fhpos"
+  },
+  {
+    "wordpressId": 6340,
+    "sourcePath": "/ram-ddr4-hay-ddr5-so-sanh-chi-tiet-truoc-khi-nang-cap-pc/",
+    "canonicalUrl": "https://vnxtech.vn/ram-ddr4-hay-ddr5-so-sanh-chi-tiet-truoc-khi-nang-cap-pc/",
+    "sourceSlug": "ram-ddr4-hay-ddr5-so-sanh-chi-tiet-truoc-khi-nang-cap-pc",
+    "slug": "ram-ddr4-hay-ddr5-so-sanh-chi-tiet-truoc-khi-nang-cap-pc",
+    "status": "created",
+    "postId": "cmv14ipu400aff7o81yq4db8j"
+  },
+  {
+    "wordpressId": 6385,
+    "sourcePath": "/man-hinh-aoc-co-tot-khong-co-dang-mua-khong/",
+    "canonicalUrl": "https://vnxtech.vn/man-hinh-aoc-co-tot-khong-co-dang-mua-khong/",
+    "sourceSlug": "man-hinh-aoc-co-tot-khong-co-dang-mua-khong",
+    "slug": "man-hinh-aoc-co-tot-khong-co-dang-mua-khong",
+    "status": "created",
+    "postId": "cmv14ipru00aef7o8norrxegy"
+  },
+  {
+    "wordpressId": 6430,
+    "sourcePath": "/cach-chon-ram-lexar-phu-hop-voi-cpu-intel-va-amd-huong-dan-chi-tiet-tu-a-den-z/",
+    "canonicalUrl": "https://vnxtech.vn/cach-chon-ram-lexar-phu-hop-voi-cpu-intel-va-amd-huong-dan-chi-tiet-tu-a-den-z/",
+    "sourceSlug": "cach-chon-ram-lexar-phu-hop-voi-cpu-intel-va-amd-huong-dan-chi-tiet-tu-a-den-z",
+    "slug": "cach-chon-ram-lexar-phu-hop-voi-cpu-intel-va-amd-huong-dan-chi-tiet-tu-a-den-z",
+    "status": "created",
+    "postId": "cmv14ipnt00adf7o89tvlxlv7"
+  },
+  {
+    "wordpressId": 6505,
+    "sourcePath": "/top-man-hinh-lcd-aoc-dang-mua-cho-van-phong-gaming-va-hoc-tap/",
+    "canonicalUrl": "https://vnxtech.vn/top-man-hinh-lcd-aoc-dang-mua-cho-van-phong-gaming-va-hoc-tap/",
+    "sourceSlug": "top-man-hinh-lcd-aoc-dang-mua-cho-van-phong-gaming-va-hoc-tap",
+    "slug": "top-man-hinh-lcd-aoc-dang-mua-cho-van-phong-gaming-va-hoc-tap",
+    "status": "created",
+    "postId": "cmv14q0210000iuo82kufwq6s"
+  },
+  {
+    "wordpressId": 6550,
+    "sourcePath": "/camera-imou-co-tot-khong-danh-gia-chi-tiet-chat-luong-va-tinh-nang/",
+    "canonicalUrl": "https://vnxtech.vn/camera-imou-co-tot-khong-danh-gia-chi-tiet-chat-luong-va-tinh-nang/",
+    "sourceSlug": "camera-imou-co-tot-khong-danh-gia-chi-tiet-chat-luong-va-tinh-nang",
+    "slug": "camera-imou-co-tot-khong-danh-gia-chi-tiet-chat-luong-va-tinh-nang",
+    "status": "created",
+    "postId": "cmv14ipke00acf7o841o333hs"
+  },
+  {
+    "wordpressId": 6596,
+    "sourcePath": "/kinh-nghiem-mua-laptop-gia-re-chinh-hang-7-dieu-can-kiem-tra-truoc-khi-mua/",
+    "canonicalUrl": "https://vnxtech.vn/kinh-nghiem-mua-laptop-gia-re-chinh-hang-7-dieu-can-kiem-tra-truoc-khi-mua/",
+    "sourceSlug": "kinh-nghiem-mua-laptop-gia-re-chinh-hang-7-dieu-can-kiem-tra-truoc-khi-mua",
+    "slug": "kinh-nghiem-mua-laptop-gia-re-chinh-hang-7-dieu-can-kiem-tra-truoc-khi-mua",
+    "status": "created",
+    "postId": "cmv14iph600abf7o8dfseu8nt"
+  }
+]

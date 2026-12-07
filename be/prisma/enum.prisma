@@ -1,0 +1,244 @@
+enum UserStatus {
+  ACTIVE
+  INACTIVE
+  LOCKED
+}
+
+enum AuthProvider {
+  GOOGLE
+}
+
+enum CommonStatus {
+  ACTIVE
+  INACTIVE
+}
+
+enum ProductStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum PricingMode {
+  FIXED
+  CONTACT
+}
+
+enum ProductCondition {
+  NEW
+  USED
+  REFURBISHED
+}
+
+enum InventoryMode {
+  TRACKED
+  ORDER_ON_REQUEST
+}
+
+enum SeoRouteKind {
+  CANONICAL
+  REDIRECT
+}
+
+enum SeoTargetType {
+  PRODUCT
+  CATEGORY
+  SHOP
+}
+
+enum EmailDeliveryStatus {
+  PENDING
+  SENT
+  FAILED
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  SHIPPING
+  COMPLETED
+  CANCELLED
+}
+
+enum BannerPosition {
+  HOME_SLIDER
+  CATEGORY_BANNER
+}
+
+enum OutboxEventType {
+  ORDER_CREATED_CUSTOMER_EMAIL
+  ORDER_CREATED_ADMIN_EMAIL
+  ORDER_CONFIRMED_EMAIL
+  ORDER_CANCELLED_EMAIL
+  GUEST_PRODUCT_REVIEW_EMAIL
+}
+
+enum OutboxAggregateType {
+  ORDER
+}
+
+enum ChatConversationStatus {
+  OPEN
+  CLOSED
+}
+
+enum ChatControlMode {
+  AI_ACTIVE
+  AI_ASSIST
+}
+
+enum ChatAssignmentStatus {
+  UNASSIGNED
+  WAITING
+  ASSIGNED
+}
+
+enum ChatMessageSource {
+  WEB_CUSTOMER
+  WEB_ADMIN
+  TELEGRAM_ADMIN
+  AI_ASSISTANT
+  AI_SUGGESTION
+}
+
+enum ChatMessageVisibility {
+  CUSTOMER
+  INTERNAL
+}
+
+enum FacebookMessageDirection {
+  INBOUND
+  OUTBOUND
+}
+
+enum ConsultationStatus {
+  NEW
+  IN_PROGRESS
+  CONTACTED
+  COMPLETED
+  NOT_QUALIFIED
+}
+
+enum ConsultationEmailStatus {
+  PENDING
+  SENT
+  FAILED
+}
+
+enum AdminTelegramTopicKey {
+  CONSULTATIONS
+  ORDERS
+  PAYMENTS
+  SHIPPING
+  SYSTEM
+  REVIEWS
+}
+
+enum AdminTelegramDeliveryStatus {
+  PENDING
+  PROCESSING
+  SENT
+  FAILED
+  SKIPPED
+}
+
+enum ChatTelegramDeliveryType {
+  CREATE_TOPIC
+  SEND_MESSAGE
+}
+
+enum ChatTelegramDeliveryStatus {
+  PENDING
+  PROCESSED
+  FAILED
+}
+
+enum OutboxStatus {
+  PENDING
+  QUEUED
+  PROCESSED
+  FAILED
+}
+
+enum PaymentMethod {
+  COD
+  VNPAY
+  MOMO
+  BANK_TRANSFER
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  REFUNDED
+}
+
+enum OrderCancelReason {
+  CUSTOMER_CANCELLED
+  CUSTOMER_REFUSED
+  CUSTOMER_UNREACHABLE
+  OUT_OF_STOCK
+  DELIVERY_FAILED
+  SHIPPER_ERROR
+  ADMIN_CANCELLED
+  SYSTEM_TIMEOUT
+  SYSTEM_ERROR
+}
+
+enum SpecificationDataType {
+  TEXT
+  NUMBER
+  BOOLEAN
+  SELECT
+}
+
+enum ProductSerialStatus {
+  IN_STOCK
+  RESERVED
+  SOLD
+  RETURNED
+  DAMAGED
+}
+
+enum StockReferenceType {
+  ORDER
+  EXTERNAL_INVENTORY
+  MANUAL_ADJUSTMENT
+}
+
+enum StockMovementType {
+  IMPORT
+  SALE
+  RETURN
+  ADJUSTMENT
+  CANCEL
+  RESERVE
+  RELEASE
+}
+
+enum CouponDiscountType {
+  PERCENTAGE
+  FIXED
+}
+
+enum ProductDiscountScheduleType {
+  DATE_RANGE
+  DAILY_WINDOW
+}
+
+enum CouponUsageStatus {
+  USED
+  RELEASED
+}
+
+enum PcBuildPartKey {
+  CPU
+  MAINBOARD
+  RAM
+  SSD
+  CASE
+  PSU
+  GPU
+  COOLER
+}

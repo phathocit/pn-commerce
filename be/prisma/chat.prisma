@@ -1,0 +1,189 @@
+model ChatConversation {
+  id                 String                 @id @default(cuid())
+  customerId         String?                @map("customer_id")
+  customer           User?                  @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  guestSessionHash   String?                @map("guest_session_hash") @db.VarChar(64)
+  guestName          String?                @map("guest_name") @db.VarChar(100)
+  guestPhone         String?                @map("guest_phone") @db.VarChar(24)
+  status             ChatConversationStatus @default(OPEN)
+  controlMode        ChatControlMode        @default(AI_ACTIVE) @map("control_mode")
+  assignmentStatus   ChatAssignmentStatus   @default(UNASSIGNED) @map("assignment_status")
+  assignedAdminId    String?                @map("assigned_admin_id")
+  assignedAdmin      User?                  @relation("ChatAssignedAdmin", fields: [assignedAdminId], references: [id], onDelete: SetNull)
+  pendingAssigneeId  String?                @map("pending_assignee_id")
+  pendingAssignee    User?                  @relation("ChatPendingAssignee", fields: [pendingAssigneeId], references: [id], onDelete: SetNull)
+  transferRequestedAt DateTime?              @map("transfer_requested_at") @db.Timestamptz(3)
+  controlVersion     Int                    @default(0) @map("control_version")
+  lastAiTriggerMessageId String?              @map("last_ai_trigger_message_id")
+  waitingSince       DateTime?               @map("waiting_since") @db.Timestamptz(3)
+  waitAlertedAt      DateTime?               @map("wait_alerted_at") @db.Timestamptz(3)
+  shoppingContext    Json?                   @map("shopping_context")
+  shoppingContextAt  DateTime?               @map("shopping_context_at") @db.Timestamptz(3)
+  telegramChatId     String?                @map("telegram_chat_id")
+  telegramThreadId   Int?                   @map("telegram_thread_id")
+  lastMessageAt      DateTime?              @map("last_message_at") @db.Timestamptz(3)
+  adminReadAt        DateTime?              @map("admin_read_at") @db.Timestamptz(3)
+  customerReadAt     DateTime?              @map("customer_read_at") @db.Timestamptz(3)
+  createdAt          DateTime               @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt          DateTime               @updatedAt @map("updated_at") @db.Timestamptz(3)
+  messages           ChatMessage[]
+  telegramDeliveries ChatTelegramDelivery[]
+
+  @@index([status, lastMessageAt])
+  @@index([assignmentStatus, waitingSince])
+  @@index([assignedAdminId, status])
+  @@index([pendingAssigneeId])
+  @@index([customerId, status, createdAt])
+  @@index([guestSessionHash, status, createdAt])
+  @@map("chat_conversations")
+}
+
+model ChatTelegramAdminLink {
+  id             String   @id @default(cuid())
+  userId         String   @unique @map("user_id")
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  telegramUserId String   @unique @map("telegram_user_id")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@map("chat_telegram_admin_links")
+}
+
+model ChatTelegramSettings {
+  id                      String   @id @default("default")
+  botTokenCiphertext      String   @map("bot_token_ciphertext")
+  botTokenIv              String   @map("bot_token_iv")
+  botTokenAuthTag         String   @map("bot_token_auth_tag")
+  webhookSecretCiphertext String   @map("webhook_secret_ciphertext")
+  webhookSecretIv         String   @map("webhook_secret_iv")
+  webhookSecretAuthTag    String   @map("webhook_secret_auth_tag")
+  groupChatId             String   @map("group_chat_id")
+  botId                   String   @map("bot_id")
+  botUsername             String?  @map("bot_username")
+  botName                 String   @map("bot_name")
+  mode                    String?  @map("mode")
+  enabled                 Boolean  @default(false)
+  updatedByAdminId        String?  @map("updated_by_admin_id")
+  notifyConsultations     Boolean  @default(true) @map("notify_consultations")
+  notifyOrders            Boolean  @default(true) @map("notify_orders")
+  notifyPayments          Boolean  @default(true) @map("notify_payments")
+  notifyShipping          Boolean  @default(true) @map("notify_shipping")
+  notifySystem            Boolean  @default(true) @map("notify_system")
+  notifyReviews           Boolean  @default(true) @map("notify_reviews")
+  consultationsThreadId   Int?     @map("consultations_thread_id")
+  ordersThreadId          Int?     @map("orders_thread_id")
+  paymentsThreadId        Int?     @map("payments_thread_id")
+  shippingThreadId        Int?     @map("shipping_thread_id")
+  systemThreadId          Int?     @map("system_thread_id")
+  reviewsThreadId         Int?     @map("reviews_thread_id")
+  createdAt               DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt               DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@map("chat_telegram_settings")
+}
+
+model AdminTelegramDelivery {
+  id          String                      @id @default(cuid())
+  dedupeKey   String                      @unique @map("dedupe_key") @db.VarChar(200)
+  eventType   String                      @map("event_type") @db.VarChar(40)
+  topicKey    AdminTelegramTopicKey       @map("topic_key")
+  title       String                      @db.VarChar(180)
+  body        String                      @db.VarChar(500)
+  href        String                      @db.VarChar(500)
+  status      AdminTelegramDeliveryStatus @default(PENDING)
+  attempts    Int                         @default(0)
+  lastError   String?                     @map("last_error") @db.VarChar(1000)
+  availableAt DateTime                    @default(now()) @map("available_at") @db.Timestamptz(3)
+  createdAt   DateTime                    @default(now()) @map("created_at") @db.Timestamptz(3)
+  processedAt DateTime?                   @map("processed_at") @db.Timestamptz(3)
+  lockedAt    DateTime?                   @map("locked_at") @db.Timestamptz(3)
+
+  @@index([status, availableAt])
+  @@index([topicKey, createdAt])
+  @@map("admin_telegram_deliveries")
+}
+
+model ChatTelegramLinkCode {
+  id        String   @id @default(cuid())
+  userId    String   @map("user_id")
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  codeHash  String   @unique @map("code_hash")
+  expiresAt DateTime @map("expires_at") @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@index([userId, expiresAt])
+  @@map("chat_telegram_link_codes")
+}
+
+model ChatTelegramDelivery {
+  id             String                     @id @default(cuid())
+  dedupeKey      String                     @unique @map("dedupe_key")
+  eventType      ChatTelegramDeliveryType   @map("event_type")
+  conversationId String                     @map("conversation_id")
+  conversation   ChatConversation           @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  messageId      String?                    @map("message_id")
+  message        ChatMessage?               @relation(fields: [messageId], references: [id], onDelete: Cascade)
+  status         ChatTelegramDeliveryStatus @default(PENDING)
+  attempts       Int                        @default(0)
+  lastError      String?                    @map("last_error")
+  availableAt    DateTime                   @default(now()) @map("available_at") @db.Timestamptz(3)
+  createdAt      DateTime                   @default(now()) @map("created_at") @db.Timestamptz(3)
+  processedAt    DateTime?                  @map("processed_at") @db.Timestamptz(3)
+
+  @@index([status, availableAt])
+  @@index([conversationId, createdAt])
+  @@map("chat_telegram_deliveries")
+}
+
+model ChatMessage {
+  id                 String                 @id @default(cuid())
+  conversationId     String                 @map("conversation_id")
+  conversation       ChatConversation       @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  telegramDeliveries ChatTelegramDelivery[]
+  authorId           String?                @map("author_id")
+  author             User?                  @relation("ChatMessageAuthor", fields: [authorId], references: [id], onDelete: SetNull)
+  senderName         String                 @map("sender_name")
+  source             ChatMessageSource
+  visibility         ChatMessageVisibility  @default(CUSTOMER)
+  content            String                 @db.VarChar(4096)
+  imageStorageKey    String?                @map("image_storage_key")
+  batchGroupId       String?                @map("batch_group_id") @db.Uuid
+  productContext     Json?                  @map("product_context")
+  telegramMessageId  Int?                   @map("telegram_message_id")
+  telegramUpdateId   BigInt?                @unique @map("telegram_update_id")
+  replyToMessageId   String?                @map("reply_to_message_id")
+  createdAt          DateTime               @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@index([conversationId, createdAt])
+  @@index([batchGroupId])
+  @@map("chat_messages")
+}
+
+model FacebookConversation {
+  id               String                 @id @default(cuid())
+  pageScopedUserId String                 @unique @map("page_scoped_user_id") @db.VarChar(100)
+  displayName      String                 @map("display_name") @db.VarChar(160)
+  status           ChatConversationStatus @default(OPEN)
+  lastMessageAt    DateTime?              @map("last_message_at") @db.Timestamptz(3)
+  adminReadAt      DateTime?              @map("admin_read_at") @db.Timestamptz(3)
+  createdAt        DateTime               @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime               @updatedAt @map("updated_at") @db.Timestamptz(3)
+  messages         FacebookMessage[]
+
+  @@index([status, lastMessageAt])
+  @@map("facebook_conversations")
+}
+
+model FacebookMessage {
+  id                String                   @id @default(cuid())
+  conversationId    String                   @map("conversation_id")
+  conversation      FacebookConversation     @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  direction         FacebookMessageDirection
+  senderName        String                   @map("sender_name") @db.VarChar(160)
+  content           String                   @db.VarChar(4096)
+  facebookMessageId String                   @unique @map("facebook_message_id") @db.VarChar(200)
+  createdAt         DateTime                 @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@index([conversationId, createdAt])
+  @@map("facebook_messages")
+}

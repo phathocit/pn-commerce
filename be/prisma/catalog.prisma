@@ -1,0 +1,304 @@
+model Category {
+  id              String       @id @default(cuid())
+  name            String
+  slug            String       @unique
+  parentId        String?      @map("parent_id")
+  status          CommonStatus @default(ACTIVE)
+  sortOrder       Int          @default(0) @map("sort_order")
+  seoTitle        String?      @map("seo_title")
+  seoDescription  String?      @map("seo_description")
+  description     String?
+  imageStorageKey String?      @map("image_storage_key")
+  imageAlt        String?      @map("image_alt")
+
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+  deletedAt DateTime? @map("deleted_at")
+
+  parent            Category?         @relation("CategoryToCategory", fields: [parentId], references: [id], onDelete: Restrict)
+  children          Category[]        @relation("CategoryToCategory")
+  productCategories ProductCategory[]
+
+  @@index([status])
+  @@index([sortOrder])
+  @@index([parentId])
+  @@map("categories")
+}
+
+model Brand {
+  id     String       @id @default(cuid())
+  name   String
+  slug   String?      @unique
+  status CommonStatus @default(ACTIVE)
+
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+  deletedAt DateTime? @map("deleted_at")
+
+  products Product[]
+
+  @@index([status])
+  @@map("brands")
+}
+
+model ProductType {
+  id   String  @id @default(cuid())
+  name String
+  slug String? @unique
+
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+  deletedAt DateTime? @map("deleted_at")
+
+  products            Product[]
+  specificationGroups SpecificationGroup[]
+
+  @@map("product_types")
+}
+
+model Product {
+  id               String        @id @default(cuid())
+  name             String
+  slug             String        @unique
+  status           ProductStatus @default(DRAFT)
+  description      String?
+  shortDescription String?       @map("short_description")
+  seoTitle         String?       @map("seo_title")
+  seoDescription   String?       @map("seo_description")
+  vatRate          Int           @default(10) @map("vat_rate")
+
+  brandId       String? @map("brand_id")
+  productTypeId String? @map("product_type_id")
+
+  publishedAt DateTime? @map("published_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+  deletedAt   DateTime? @map("deleted_at")
+
+  brand       Brand?       @relation(fields: [brandId], references: [id], onDelete: Restrict)
+  productType ProductType? @relation(fields: [productTypeId], references: [id], onDelete: Restrict)
+
+  categories      ProductCategory[]
+  images          ProductImage[]
+  variants        ProductVariant[]
+  options         ProductOption[]
+  specifications  ProductSpecification[]
+  relatedProducts ProductRelatedProduct[] @relation("ProductRelatedProducts")
+  relatedTo       ProductRelatedProduct[] @relation("ProductRelatedTo")
+  mainPostId      String?                 @unique @map("main_post_id")
+  mainPost        Post?                   @relation("ProductMainPost", fields: [mainPostId], references: [id], onDelete: SetNull)
+  introPosts      ProductIntroPost[]
+  reviews         ProductReview[]
+  wishlists       Wishlist[]
+  recentlyViewedBy CustomerRecentlyViewedProduct[]
+
+  @@index([status])
+  @@index([brandId])
+  @@index([productTypeId])
+  @@index([publishedAt])
+  @@index([createdAt])
+  @@map("products")
+}
+
+model ProductCategory {
+  productId  String @map("product_id")
+  categoryId String @map("category_id")
+
+  product  Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  category Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([productId, categoryId])
+  @@map("product_categories")
+}
+
+model ProductRelatedProduct {
+  productId        String   @map("product_id")
+  relatedProductId String   @map("related_product_id")
+  sortOrder        Int      @default(0) @map("sort_order")
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  product        Product @relation("ProductRelatedProducts", fields: [productId], references: [id], onDelete: Cascade)
+  relatedProduct Product @relation("ProductRelatedTo", fields: [relatedProductId], references: [id], onDelete: Cascade)
+
+  @@id([productId, relatedProductId])
+  @@index([relatedProductId, sortOrder])
+  @@map("product_related_products")
+}
+
+model ProductImage {
+  id         String  @id @default(cuid())
+  productId  String  @map("product_id")
+  storageKey String  @map("storage_key")
+  alt        String?
+  sortOrder  Int     @default(0) @map("sort_order")
+
+  createdAt DateTime @default(now()) @map("created_at")
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+  @@index([productId, sortOrder])
+  @@map("product_images")
+}
+
+model ProductReview {
+  id        String   @id @default(cuid())
+  rating    Int
+  content   String?  @db.VarChar(1500)
+  images    String[] @default([])
+  isVisible Boolean  @default(true) @map("is_visible")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  productId   String     @map("product_id")
+  product     Product    @relation(fields: [productId], references: [id], onDelete: Cascade)
+  userId      String?    @map("user_id")
+  user        User?      @relation(fields: [userId], references: [id], onDelete: SetNull)
+  orderItemId String?    @unique @map("order_item_id")
+  orderItem   OrderItem? @relation(fields: [orderItemId], references: [id], onDelete: Cascade)
+
+  @@unique([productId, userId])
+  @@index([productId, createdAt])
+  @@map("product_reviews")
+}
+
+model ProductVariant {
+  id                  String              @id @default(cuid())
+  productId           String              @map("product_id")
+  isDefault           Boolean             @default(false) @map("is_default")
+  sku                 String?             @unique
+  pricingMode         PricingMode         @map("pricing_mode")
+  price               Decimal?            @db.Decimal(18, 2)
+  discountType        CouponDiscountType? @map("discount_type")
+  discountValue       Decimal?            @map("discount_value") @db.Decimal(18, 2)
+  salePrice           Decimal?            @map("sale_price") @db.Decimal(18, 2)
+  condition           ProductCondition    @default(NEW)
+  conditionNote       String?             @map("condition_note")
+  status              CommonStatus        @default(ACTIVE)
+  inventoryMode       InventoryMode       @default(ORDER_ON_REQUEST) @map("inventory_mode")
+  shippingWeightGrams Int?                @map("shipping_weight_grams")
+  shippingLengthCm    Int?                @map("shipping_length_cm")
+  shippingWidthCm     Int?                @map("shipping_width_cm")
+  shippingHeightCm    Int?                @map("shipping_height_cm")
+
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+  deletedAt DateTime? @map("deleted_at")
+
+  product        Product                @relation(fields: [productId], references: [id], onDelete: Cascade)
+  optionValues   VariantOptionValue[]
+  inventories    Inventory[]
+  specifications VariantSpecification[]
+  serials        ProductSerial[]
+  stockMovements StockMovement[]
+  wishlists      Wishlist[]
+
+  orderItems         OrderItem[]
+  discounts          ProductDiscount[]
+  pcBuildPresetItems PcBuildPresetItem[]
+
+  @@index([productId])
+  @@index([sku])
+  @@index([status])
+  @@map("product_variants")
+}
+
+model ProductDiscount {
+  id               String                      @id @default(cuid())
+  campaignId       String?                     @map("campaign_id")
+  variantId        String                      @map("variant_id")
+  discountType     CouponDiscountType          @map("discount_type")
+  discountValue    Decimal                     @map("discount_value") @db.Decimal(18, 2)
+  scheduleType     ProductDiscountScheduleType @default(DATE_RANGE) @map("schedule_type")
+  startAt          DateTime                    @map("start_at") @db.Timestamptz(3)
+  endAt            DateTime?                   @map("end_at") @db.Timestamptz(3)
+  dailyStartMinute Int?                        @map("daily_start_minute")
+  dailyEndMinute   Int?                        @map("daily_end_minute")
+  status           CommonStatus                @default(ACTIVE)
+  createdAt        DateTime                    @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime                    @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  variant  ProductVariant           @relation(fields: [variantId], references: [id], onDelete: Cascade)
+  campaign ProductDiscountCampaign? @relation(fields: [campaignId], references: [id], onDelete: SetNull)
+
+  @@index([variantId, status, startAt, endAt])
+  @@index([campaignId])
+  @@map("product_discounts")
+}
+
+model ProductDiscountCampaign {
+  id               String                      @id @default(cuid())
+  name             String                      @db.VarChar(120)
+  discountType     CouponDiscountType          @map("discount_type")
+  discountValue    Decimal                     @map("discount_value") @db.Decimal(18, 2)
+  scheduleType     ProductDiscountScheduleType @default(DATE_RANGE) @map("schedule_type")
+  startAt          DateTime                    @map("start_at") @db.Timestamptz(3)
+  endAt            DateTime                    @map("end_at") @db.Timestamptz(3)
+  dailyStartMinute Int?                        @map("daily_start_minute")
+  dailyEndMinute   Int?                        @map("daily_end_minute")
+  status           CommonStatus                @default(ACTIVE)
+  createdAt        DateTime                    @default(now()) @map("created_at")
+  updatedAt        DateTime                    @updatedAt @map("updated_at")
+
+  discounts ProductDiscount[]
+
+  @@index([status, startAt, endAt])
+  @@index([createdAt])
+  @@map("product_discount_campaigns")
+}
+
+model ProductOption {
+  id        String @id @default(cuid())
+  productId String @map("product_id")
+  name      String
+  sortOrder Int    @default(0) @map("sort_order")
+
+  specificationDefinitionId String?              @map("specification_definition_id")
+  product                   Product              @relation(fields: [productId], references: [id], onDelete: Cascade)
+  values                    ProductOptionValue[]
+
+  @@unique([productId, name])
+  @@index([productId])
+  @@map("product_options")
+}
+
+model ProductOptionValue {
+  id        String @id @default(cuid())
+  optionId  String @map("option_id")
+  value     String
+  sortOrder Int    @default(0) @map("sort_order")
+
+  specificationOptionId    String?  @map("specification_option_id")
+  specificationValueNumber Decimal? @map("specification_value_number") @db.Decimal(18, 4)
+
+  option   ProductOption        @relation(fields: [optionId], references: [id], onDelete: Cascade)
+  variants VariantOptionValue[]
+
+  @@unique([optionId, value])
+  @@index([optionId])
+  @@map("product_option_values")
+}
+
+model VariantOptionValue {
+  variantId String @map("variant_id")
+  valueId   String @map("value_id")
+
+  variant ProductVariant     @relation(fields: [variantId], references: [id], onDelete: Cascade)
+  value   ProductOptionValue @relation(fields: [valueId], references: [id], onDelete: Cascade)
+
+  @@id([variantId, valueId])
+  @@map("variant_option_values")
+}
+
+model SeoRoute {
+  path       String        @id
+  kind       SeoRouteKind
+  targetType SeoTargetType @map("target_type")
+  targetId   String?       @map("target_id")
+  targetPath String?       @map("target_path")
+  updatedAt  DateTime      @updatedAt @map("updated_at")
+
+  @@index([kind])
+  @@index([targetType, targetId])
+  @@map("seo_routes")
+}

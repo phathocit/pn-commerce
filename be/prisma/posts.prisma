@@ -1,0 +1,123 @@
+enum PostKind {
+  PRODUCT_INTRO
+  ARTICLE
+}
+
+enum PostStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+model Post {
+  id               String     @id @default(cuid())
+  title            String
+  slug             String?    @unique
+  kind             PostKind
+  excerpt          String?
+  content          Json?
+  featuredImageKey String?    @map("featured_image_key")
+  featuredImageAlt String?    @map("featured_image_alt")
+  seoTitle         String?    @map("seo_title")
+  seoDescription   String?    @map("seo_description")
+  status           PostStatus @default(DRAFT)
+  publishedAt      DateTime?  @map("published_at") @db.Timestamptz(3)
+  authorId         String?    @map("author_id")
+  createdAt        DateTime   @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime   @updatedAt @map("updated_at") @db.Timestamptz(3)
+  deletedAt        DateTime?  @map("deleted_at") @db.Timestamptz(3)
+
+  productForIntro   Product?           @relation("ProductMainPost")
+  author            User?              @relation("PostAuthor", fields: [authorId], references: [id], onDelete: SetNull)
+  categories        PostCategoryLink[]
+  tags              PostTagLink[]
+  relatedFrom       PostRelatedLink[]  @relation("PostRelatedSource")
+  relatedTo         PostRelatedLink[]  @relation("PostRelatedTarget")
+  productIntroLinks ProductIntroPost[]
+
+  @@index([kind, status, publishedAt])
+  @@index([updatedAt])
+  @@map("posts")
+}
+
+model ProductIntroPost {
+  productId String @map("product_id")
+  postId    String @unique @map("post_id")
+  sortOrder Int    @default(0) @map("sort_order")
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  post    Post    @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@id([productId, postId])
+  @@index([productId, sortOrder])
+  @@map("product_intro_posts")
+}
+
+model PostCategory {
+  id        String       @id @default(cuid())
+  name      String
+  slug      String       @unique
+  sortOrder Int          @default(0) @map("sort_order")
+  status    CommonStatus @default(ACTIVE)
+  createdAt DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
+  deletedAt DateTime?    @map("deleted_at") @db.Timestamptz(3)
+
+  posts PostCategoryLink[]
+
+  @@index([status, sortOrder])
+  @@map("post_categories")
+}
+
+model PostCategoryLink {
+  postId     String @map("post_id")
+  categoryId String @map("category_id")
+
+  post     Post         @relation(fields: [postId], references: [id], onDelete: Cascade)
+  category PostCategory @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+
+  @@id([postId, categoryId])
+  @@index([categoryId])
+  @@map("post_category_links")
+}
+
+model PostTag {
+  id        String       @id @default(cuid())
+  name      String
+  slug      String       @unique
+  status    CommonStatus @default(ACTIVE)
+  createdAt DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
+  deletedAt DateTime?    @map("deleted_at") @db.Timestamptz(3)
+
+  posts PostTagLink[]
+
+  @@index([status, name])
+  @@map("post_tags")
+}
+
+model PostTagLink {
+  postId String @map("post_id")
+  tagId  String @map("tag_id")
+
+  post Post    @relation(fields: [postId], references: [id], onDelete: Cascade)
+  tag  PostTag @relation(fields: [tagId], references: [id], onDelete: Restrict)
+
+  @@id([postId, tagId])
+  @@index([tagId])
+  @@map("post_tag_links")
+}
+
+model PostRelatedLink {
+  postId        String @map("post_id")
+  relatedPostId String @map("related_post_id")
+  sortOrder     Int    @default(0) @map("sort_order")
+
+  post        Post @relation("PostRelatedSource", fields: [postId], references: [id], onDelete: Cascade)
+  relatedPost Post @relation("PostRelatedTarget", fields: [relatedPostId], references: [id], onDelete: Cascade)
+
+  @@id([postId, relatedPostId])
+  @@index([relatedPostId])
+  @@index([postId, sortOrder])
+  @@map("post_related_links")
+}

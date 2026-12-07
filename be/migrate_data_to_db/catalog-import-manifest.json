@@ -1,0 +1,5112 @@
+{
+  "format": 1,
+  "source": "catalog-real-data/draft-products.json",
+  "sourceSha256": "59de049b7ff491348ad2526de3bdeb5dd8402fde64041f1e6bd7d2c0a35e1bd2",
+  "importedAt": "2026-10-01T00:29:35.466Z",
+  "created": [
+    {
+      "sourceStt": 3,
+      "wordpressPostId": "1099",
+      "sourceUrl": "https://vnxtech.vn/bo-dieu-hop-cap-anten-wifi-dell-optiplex/",
+      "payload": {
+        "name": "Bộ Điều Hợp Cáp Anten WiFi Dell Optiplex",
+        "slug": "bo-dieu-hop-cap-anten-wifi-dell-optiplex",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdko00000uodsh9kxtwa"
+    },
+    {
+      "sourceStt": 4,
+      "wordpressPostId": "1138",
+      "sourceUrl": "https://vnxtech.vn/thiet-bi-luu-tru-ibm-lto-ultrium-6-2-5tb/",
+      "payload": {
+        "name": "Thiết Bị Lưu Trữ IBM LTO Ultrium 6 2.5TB",
+        "slug": "thiet-bi-luu-tru-ibm-lto-ultrium-6-2-5tb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdks00010uodmygfh4wy"
+    },
+    {
+      "sourceStt": 5,
+      "wordpressPostId": "1706",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h310m-m2-2-0/",
+      "payload": {
+        "name": "Mainboard Gigabyte H310M M2 2.0",
+        "slug": "mainboard-gigabyte-h310m-m2-2-0",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdku00020uod69j67kcx"
+    },
+    {
+      "sourceStt": 6,
+      "wordpressPostId": "1718",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h410m-h-v2-intel-h470-socket-lga1200-micro-atx-2-khe-ram-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte H410M H V2",
+        "slug": "mainboard-gigabyte-h410m-h-v2-intel-h470-socket-lga1200-micro-atx-2-khe-ram-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdkv00030uoduj25oy0i"
+    },
+    {
+      "sourceStt": 7,
+      "wordpressPostId": "1723",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h510m-h-v2/",
+      "payload": {
+        "name": "Mainboard Gigabyte H510M H V2",
+        "slug": "mainboard-gigabyte-h510m-h-v2",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdkx00040uodb87p31b4"
+    },
+    {
+      "sourceStt": 8,
+      "wordpressPostId": "1778",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h510m-s2h-v3/",
+      "payload": {
+        "name": "Mainboard Gigabyte H510M S2H V3",
+        "slug": "mainboard-gigabyte-h510m-s2h-v3",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdkz00050uodfne4buqg"
+    },
+    {
+      "sourceStt": 9,
+      "wordpressPostId": "1785",
+      "sourceUrl": "https://vnxtech.vn/vga-gigabyte-gv-n1030oc-2gi-geforce-gt-1030/",
+      "payload": {
+        "name": "VGA Gigabyte GV-N1030OC-2GI",
+        "slug": "vga-gigabyte-gv-n1030oc-2gi-geforce-gt-1030",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdl100060uodvu2vlj5g"
+    },
+    {
+      "sourceStt": 10,
+      "wordpressPostId": "1789",
+      "sourceUrl": "https://vnxtech.vn/vga-gigabyte-gtx-1650-windforce-4gb-gddr6-oc-n1656wf2oc-4gd/",
+      "payload": {
+        "name": "VGA Gigabyte GTX 1650 Windforce 4GB GDDR6 OC",
+        "slug": "vga-gigabyte-gtx-1650-windforce-4gb-gddr6-oc-n1656wf2oc-4gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdl300070uodfeyo7r6d"
+    },
+    {
+      "sourceStt": 11,
+      "wordpressPostId": "1796",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-gaming-gigabyte-g24f2-23-8inch-fhd-ips-165hz-180hzoc-1ms-300nits/",
+      "payload": {
+        "name": "Màn Hình Gaming Gigabyte G24F2",
+        "slug": "man-hinh-gaming-gigabyte-g24f2-23-8inch-fhd-ips-165hz-180hzoc-1ms-300nits",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdl500080uodsu8v2dnx"
+    },
+    {
+      "sourceStt": 12,
+      "wordpressPostId": "1810",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-gigabyte-gp-p550b-550w-80-plus-bronze-mau-den/",
+      "payload": {
+        "name": "Nguồn Máy Tính Gigabyte GP-P550B- 550W",
+        "slug": "nguon-may-tinh-gigabyte-gp-p550b-550w-80-plus-bronze-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdl700090uodzyidf4r4"
+    },
+    {
+      "sourceStt": 13,
+      "wordpressPostId": "1893",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h610m-h-v2-ddr4-bulk/",
+      "payload": {
+        "name": "Mainboard Gigabyte H610M H V2 DDR4 (Bulk)",
+        "slug": "mainboard-gigabyte-h610m-h-v2-ddr4-bulk",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdl8000a0uod0i4a1hrk"
+    },
+    {
+      "sourceStt": 14,
+      "wordpressPostId": "1919",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h610m-s2h-v2-ddr4-intel-h610-lga1700-2-x-ddr4-64gb-micro-atx/",
+      "payload": {
+        "name": "Mainboard Gigabyte H610M S2H V2 DDR4",
+        "slug": "mainboard-gigabyte-h610m-s2h-v2-ddr4-intel-h610-lga1700-2-x-ddr4-64gb-micro-atx",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdl9000b0uodeffm3ofw"
+    },
+    {
+      "sourceStt": 15,
+      "wordpressPostId": "1929",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-d-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M D DDR4",
+        "slug": "mainboard-gigabyte-b760m-d-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdla000c0uodwob3drne"
+    },
+    {
+      "sourceStt": 16,
+      "wordpressPostId": "1935",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-n3050-eagle-oc-6g-n3050eagle-oc-6gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX N3050 EAGLE OC 6G (N3050EAGLE OC-6GD)",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-n3050-eagle-oc-6g-n3050eagle-oc-6gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlb000d0uodt9r36nfc"
+    },
+    {
+      "sourceStt": 17,
+      "wordpressPostId": "1949",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-gaming-gigabyte-g27f-227inch-fhd-ssips-165hz-1ms-400nits-hdmidp/",
+      "payload": {
+        "name": "Màn Hình Gaming GiGaByTe G27F 2",
+        "slug": "man-hinh-gaming-gigabyte-g27f-227inch-fhd-ssips-165hz-1ms-400nits-hdmidp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdld000e0uod8fmnjp17"
+    },
+    {
+      "sourceStt": 18,
+      "wordpressPostId": "1969",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-gaming-gigabyte-gs27f-27inch-1920x1080-fhd-flat-ips-170hz-1ms/",
+      "payload": {
+        "name": "Màn Hình LCD Gaming Gigabyte GS27F 27inch",
+        "slug": "man-hinh-lcd-gaming-gigabyte-gs27f-27inch-1920x1080-fhd-flat-ips-170hz-1ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdle000f0uodgbh89t05"
+    },
+    {
+      "sourceStt": 19,
+      "wordpressPostId": "1988",
+      "sourceUrl": "https://vnxtech.vn/case-gigabyte-c301-glass-white/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte C301 Glass White",
+        "slug": "case-gigabyte-c301-glass-white",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlf000g0uodntneylea"
+    },
+    {
+      "sourceStt": 20,
+      "wordpressPostId": "2010",
+      "sourceUrl": "https://vnxtech.vn/vo-case-may-tinh-gigabyte-aorus-ac300-glass-gp-ac300g/",
+      "payload": {
+        "name": "Vỏ Case Máy Tính Gigabyte AORUS AC300 GLASS (GP-AC300G )",
+        "slug": "vo-case-may-tinh-gigabyte-aorus-ac300-glass-gp-ac300g",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlg000h0uodzqnm7uxk"
+    },
+    {
+      "sourceStt": 21,
+      "wordpressPostId": "2022",
+      "sourceUrl": "https://vnxtech.vn/vo-case-may-tinh-gigabyte-aorus-ac700-glass-gp-ac700g/",
+      "payload": {
+        "name": "Vỏ Case Máy Tính Gigabyte AORUS AC700 Glass (GP-AC700G)",
+        "slug": "vo-case-may-tinh-gigabyte-aorus-ac700-glass-gp-ac700g",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlh000i0uodrtddhsa4"
+    },
+    {
+      "sourceStt": 22,
+      "wordpressPostId": "2043",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-cong-gaming-gigabyte-g34wqc-a-34%e2%80%b3-va-wqhd-144hz/",
+      "payload": {
+        "name": "Màn Hình Cong Gaming Gigabyte G34WQC A 34″ VA WQHD 144Hz",
+        "slug": "man-hinh-cong-gaming-gigabyte-g34wqc-a-34%e2%80%b3-va-wqhd-144hz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdli000j0uodook9t7zw"
+    },
+    {
+      "sourceStt": 23,
+      "wordpressPostId": "2057",
+      "sourceUrl": "https://vnxtech.vn/may-tinh-xach-tay-dell-vostro-15-3530-intel-core-i5-1335u-ram-16gb-ssd-1tb-intel-uhd-graphics-15-6-inch-fhd-win-11-office-xam/",
+      "payload": {
+        "name": "Máy Tính Xách Tay Dell Vostro 15 3530",
+        "slug": "may-tinh-xach-tay-dell-vostro-15-3530-intel-core-i5-1335u-ram-16gb-ssd-1tb-intel-uhd-graphics-15-6-inch-fhd-win-11-office-xam",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlj000k0uodly743xti"
+    },
+    {
+      "sourceStt": 24,
+      "wordpressPostId": "2128",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-n3060-gaming-oc-8gb-n3060gaming-oc-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX N3060 GAMING OC 8GB (N3060GAMING OC-8GD)",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-n3060-gaming-oc-8gb-n3060gaming-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlk000l0uodqsf1krev"
+    },
+    {
+      "sourceStt": 25,
+      "wordpressPostId": "2107",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-gigabyte-256gb-sata-iii-2-5-gp-gstfs31256gtnd-hang-chinh-hang/",
+      "payload": {
+        "name": "Ổ cứng SSD Gigabyte 256GB Sata III 2.5\" GP-GSTFS31256GTND- Hàng Chính Hãng",
+        "slug": "o-cung-ssd-gigabyte-256gb-sata-iii-2-5-gp-gstfs31256gtnd-hang-chinh-hang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdll000m0uodo63b0hqf"
+    },
+    {
+      "sourceStt": 26,
+      "wordpressPostId": "2111",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-gigabyte-500gb-gen-3-pcie-3-0x4-nvme-1-3-2500e-g325e500g/",
+      "payload": {
+        "name": "Ổ Cứng SSD Gigabyte 500GB Gen 3 PCIe 3.0x4 NVMe 1.3 2500E G325E500G",
+        "slug": "o-cung-ssd-gigabyte-500gb-gen-3-pcie-3-0x4-nvme-1-3-2500e-g325e500g",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlm000n0uodaz7kgn26"
+    },
+    {
+      "sourceStt": 27,
+      "wordpressPostId": "2118",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-gigabyte-2500e-1tb-m-2-2280-nvme-gen3x4-g325e1tb/",
+      "payload": {
+        "name": "Ổ Cứng SSD Gigabyte 2500E 1TB M.2 2280 NVMe Gen3x4 (G325E1TB)",
+        "slug": "o-cung-ssd-gigabyte-2500e-1tb-m-2-2280-nvme-gen3x4-g325e1tb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdln000o0uodgqg7vlf7"
+    },
+    {
+      "sourceStt": 28,
+      "wordpressPostId": "2142",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-n3060-windforce-oc-12gb-n3060wf2oc-12gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX N3060 WINDFORCE OC 12GB (N3060WF2OC -12GD)",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-n3060-windforce-oc-12gb-n3060wf2oc-12gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlo000p0uod0sbbcg2u"
+    },
+    {
+      "sourceStt": 29,
+      "wordpressPostId": "2151",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-gigabyte-p650b-650w-80-plus-bronze-mau-den/",
+      "payload": {
+        "name": "Nguồn Máy Tính Gigabyte P650B 650W (80 PLus Bronze/Màu Đen)",
+        "slug": "nguon-may-tinh-gigabyte-p650b-650w-80-plus-bronze-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlp000q0uodv1i9qw2z"
+    },
+    {
+      "sourceStt": 30,
+      "wordpressPostId": "2164",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-may-tinh-gigabyte-gaming-m32qc-32-inch-qhd-va-165hz-cong/",
+      "payload": {
+        "name": "Màn Hình Máy Tính Gigabyte Gaming M32QC 32 inch QHD VA 165Hz Cong",
+        "slug": "man-hinh-may-tinh-gigabyte-gaming-m32qc-32-inch-qhd-va-165hz-cong",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlq000r0uodgbtih2za"
+    },
+    {
+      "sourceStt": 31,
+      "wordpressPostId": "2213",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-may-tinh-gigabyte-gaming-m27q-x-phang-27-inch-ips-2560-x-1440-350-cd-m2-1ms-240hz/",
+      "payload": {
+        "name": "Màn Hình Máy Tính Gigabyte Gaming M27Q X Phẳng (27 inch IPS/ 2560 x 1440/ 350 cd/m2/ 1ms/ 240Hz)",
+        "slug": "man-hinh-may-tinh-gigabyte-gaming-m27q-x-phang-27-inch-ips-2560-x-1440-350-cd-m2-1ms-240hz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlr000s0uodvh7tozn4"
+    },
+    {
+      "sourceStt": 32,
+      "wordpressPostId": "2233",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-may-tinh-gigabyte-gaming-lcd-gigabyte-m27q-27-inch-ips-2560-x-1440-350-cd-m2-0-5ms-170hz/",
+      "payload": {
+        "name": "Màn Hình Máy Tính Gigabyte Gaming LCD Gigabyte M27Q (27 inch IPS/ 2‎560 x 1440/ 350 cd/m2/ 0.5ms/ 170Hz)",
+        "slug": "man-hinh-may-tinh-gigabyte-gaming-lcd-gigabyte-m27q-27-inch-ips-2560-x-1440-350-cd-m2-0-5ms-170hz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdls000t0uodtsp3o6h0"
+    },
+    {
+      "sourceStt": 33,
+      "wordpressPostId": "2259",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-may-tinh-gaming-gigabyte-g27q-chinh-hang-2k-ips-hdmidpaudio/",
+      "payload": {
+        "name": "Màn Hình Máy Tính Gaming Gigabyte G27Q Chính Hãng (2K/IPS/HDMI+DP+Audio)",
+        "slug": "man-hinh-may-tinh-gaming-gigabyte-g27q-chinh-hang-2k-ips-hdmidpaudio",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlt000u0uodpc60cq9q"
+    },
+    {
+      "sourceStt": 34,
+      "wordpressPostId": "2268",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-3060-gaming-oc-12g-gddr6-gv-n3060gaming-oc-12gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX 3060 GAMING OC 12G GDDR6 GV-N3060GAMING-OC-12GD",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-3060-gaming-oc-12g-gddr6-gv-n3060gaming-oc-12gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlu000v0uodu1sjh8yi"
+    },
+    {
+      "sourceStt": 35,
+      "wordpressPostId": "2276",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-rtx-geforce-n4060-windforce-oc-8g-gv-n4060wf2oc-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte RTX GeForce N4060 WINDFORCE OC 8G GV-N4060WF2OC-8GD",
+        "slug": "card-man-hinh-gigabyte-rtx-geforce-n4060-windforce-oc-8g-gv-n4060wf2oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlv000w0uodz5can7cc"
+    },
+    {
+      "sourceStt": 36,
+      "wordpressPostId": "2285",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-n4060-eagle-oc-8g-gv-n4060eagle-oc-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX N4060 EAGLE OC 8G (GV-N4060EAGLE OC-8GD)",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-n4060-eagle-oc-8g-gv-n4060eagle-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlw000x0uodujv5sch6"
+    },
+    {
+      "sourceStt": 37,
+      "wordpressPostId": "2287",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-4060-gaming-oc-8g-gv-n4060gaming-oc-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX­­ 4060 GAMING OC 8G (GV-N4060GAMING OC-8GD)",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-4060-gaming-oc-8g-gv-n4060gaming-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlx000y0uod6dvlnyej"
+    },
+    {
+      "sourceStt": 38,
+      "wordpressPostId": "2306",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h610m-h-v2-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte H610M H V2 DDR4",
+        "slug": "mainboard-gigabyte-h610m-h-v2-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdly000z0uodxxnkmfos"
+    },
+    {
+      "sourceStt": 39,
+      "wordpressPostId": "2321",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-d2h-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M D2H DDR4",
+        "slug": "mainboard-gigabyte-b760m-d2h-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdlz00100uod912gr3mx"
+    },
+    {
+      "sourceStt": 40,
+      "wordpressPostId": "2326",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-ds3h-ddr4/",
+      "payload": {
+        "name": "MainBoard Gigabyte B760M DS3H DDR4",
+        "slug": "mainboard-gigabyte-b760m-ds3h-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm000110uoda1ecb6t0"
+    },
+    {
+      "sourceStt": 41,
+      "wordpressPostId": "2332",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-ds3h-ax-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M DS3H AX DDR4",
+        "slug": "mainboard-gigabyte-b760m-ds3h-ax-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm100120uodqrj7ddut"
+    },
+    {
+      "sourceStt": 42,
+      "wordpressPostId": "2339",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-gaming-geforce-rtx-4060-aero-oc-8g-gv-n4060aero-oc-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte Gaming GeForce RTX 4060 AERO OC 8G (GV-N4060AERO OC-8GD)",
+        "slug": "card-man-hinh-gigabyte-gaming-geforce-rtx-4060-aero-oc-8g-gv-n4060aero-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm200130uodpg5zrh6u"
+    },
+    {
+      "sourceStt": 43,
+      "wordpressPostId": "2349",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-ch560-digital-black/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CH560 Digital (Black)",
+        "slug": "case-may-tinh-gigabyte-deepcool-ch560-digital-black",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm300140uodfyv7gcfy"
+    },
+    {
+      "sourceStt": 44,
+      "wordpressPostId": "2363",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-ch560-wh-digital/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CH560 WH Digital",
+        "slug": "case-may-tinh-gigabyte-deepcool-ch560-wh-digital",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm400150uodt6u7mwc4"
+    },
+    {
+      "sourceStt": 45,
+      "wordpressPostId": "2371",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-ch360-digital/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte CH360 Digital",
+        "slug": "case-may-tinh-gigabyte-ch360-digital",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm500160uod6rwnq971"
+    },
+    {
+      "sourceStt": 46,
+      "wordpressPostId": "2378",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-ch360-wh-digital/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CH360 WH Digital",
+        "slug": "case-may-tinh-gigabyte-deepcool-ch360-wh-digital",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm600170uodz30m6z8j"
+    },
+    {
+      "sourceStt": 47,
+      "wordpressPostId": "2385",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-ch510-mesh-digital/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte CH510 Mesh Digital",
+        "slug": "case-may-tinh-gigabyte-ch510-mesh-digital",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm700180uods1itfm0k"
+    },
+    {
+      "sourceStt": 48,
+      "wordpressPostId": "2397",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-ch510/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CH510",
+        "slug": "case-may-tinh-gigabyte-deepcool-ch510",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm800190uoddoz8zzze"
+    },
+    {
+      "sourceStt": 49,
+      "wordpressPostId": "2410",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-ch510-wh/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CH510 WH",
+        "slug": "case-may-tinh-gigabyte-deepcool-ch510-wh",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdm9001a0uod8xd9sd38"
+    },
+    {
+      "sourceStt": 50,
+      "wordpressPostId": "2422",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-ch370-wh-trang/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CH370 WH (Trắng)",
+        "slug": "case-may-tinh-gigabyte-deepcool-ch370-wh-trang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdma001b0uodqvsxx7xs"
+    },
+    {
+      "sourceStt": 51,
+      "wordpressPostId": "2443",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-micro-atx-ch370-bk-den/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool Micro ATX CH370 BK (Đen)",
+        "slug": "case-may-tinh-gigabyte-deepcool-micro-atx-ch370-bk-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmb001c0uod0okf49vm"
+    },
+    {
+      "sourceStt": 52,
+      "wordpressPostId": "2453",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-matrexx-40-3fs/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool Matrexx 40 3FS",
+        "slug": "case-may-tinh-gigabyte-deepcool-matrexx-40-3fs",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmc001d0uod5jul9tt9"
+    },
+    {
+      "sourceStt": 53,
+      "wordpressPostId": "2463",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-cc360-argb-den/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CC360 ARGB (Đen)",
+        "slug": "case-may-tinh-gigabyte-deepcool-cc360-argb-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmd001e0uodvsog98n2"
+    },
+    {
+      "sourceStt": 54,
+      "wordpressPostId": "2474",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-cc360-wh-argb-trang/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CC360 WH ARGB (Trắng)",
+        "slug": "case-may-tinh-gigabyte-deepcool-cc360-wh-argb-trang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdme001f0uodulbgov67"
+    },
+    {
+      "sourceStt": 55,
+      "wordpressPostId": "2485",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-case-deepcool-cc560/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool CC560",
+        "slug": "case-may-tinh-gigabyte-case-deepcool-cc560",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmg001g0uodp8xes7a7"
+    },
+    {
+      "sourceStt": 56,
+      "wordpressPostId": "2508",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-mid-tower-cc560-wh-trang/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool Mid Tower CC560 WH (Trắng)",
+        "slug": "case-may-tinh-gigabyte-deepcool-mid-tower-cc560-wh-trang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmh001h0uodq0pe5f3t"
+    },
+    {
+      "sourceStt": 57,
+      "wordpressPostId": "2530",
+      "sourceUrl": "https://vnxtech.vn/case-may-tinh-gigabyte-deepcool-matrexx-30/",
+      "payload": {
+        "name": "Case Máy Tính Gigabyte Deepcool Matrexx 30",
+        "slug": "case-may-tinh-gigabyte-deepcool-matrexx-30",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmi001i0uodrs8c1pui"
+    },
+    {
+      "sourceStt": 58,
+      "wordpressPostId": "2557",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ag400-led/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AG400 LED",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ag400-led",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmj001j0uodcbph721s"
+    },
+    {
+      "sourceStt": 59,
+      "wordpressPostId": "2566",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ag400-argb/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AG400 ARGB",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ag400-argb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmk001k0uodnvaibf9s"
+    },
+    {
+      "sourceStt": 60,
+      "wordpressPostId": "2573",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak400/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK400",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak400",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdml001l0uodmd0mdqnk"
+    },
+    {
+      "sourceStt": 61,
+      "wordpressPostId": "2584",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak400-wh/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK400 WH",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak400-wh",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmm001m0uod595flzwg"
+    },
+    {
+      "sourceStt": 62,
+      "wordpressPostId": "2637",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak400-zero-dark/",
+      "payload": {
+        "name": "Tản Nhiệt Khí CPU Deepcool AK400 Zero Dark",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak400-zero-dark",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmn001n0uod4iod5jif"
+    },
+    {
+      "sourceStt": 63,
+      "wordpressPostId": "2647",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak400-digital/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK400 Digital",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak400-digital",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmo001o0uodbuomytrx"
+    },
+    {
+      "sourceStt": 64,
+      "wordpressPostId": "2654",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak400-wh-digital/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK400 WH Digital",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak400-wh-digital",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmp001p0uodkvvmyvlf"
+    },
+    {
+      "sourceStt": 65,
+      "wordpressPostId": "2670",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ag620-argb/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AG620 ARGB",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ag620-argb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmq001q0uod1cprzx3w"
+    },
+    {
+      "sourceStt": 66,
+      "wordpressPostId": "2690",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak620-black/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK620 Black",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak620-black",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmr001r0uod2mxn5fxw"
+    },
+    {
+      "sourceStt": 67,
+      "wordpressPostId": "2697",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak620-wh/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK620 WH",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak620-wh",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdms001s0uod01xtzra2"
+    },
+    {
+      "sourceStt": 68,
+      "wordpressPostId": "2708",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak620-zero-dark/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK620 Zero Dark",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak620-zero-dark",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmt001t0uod8uuoshsy"
+    },
+    {
+      "sourceStt": 69,
+      "wordpressPostId": "2715",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak620-digital/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK620 Digital",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak620-digital",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmu001u0uodupq2zwmb"
+    },
+    {
+      "sourceStt": 70,
+      "wordpressPostId": "2722",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-ak620-wh-digital/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool AK620 WH Digital",
+        "slug": "tan-nhiet-khi-cpu-deepcool-ak620-wh-digital",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmv001v0uodrfh9hm9e"
+    },
+    {
+      "sourceStt": 71,
+      "wordpressPostId": "2729",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-assassin-iv/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool Assassin IV",
+        "slug": "tan-nhiet-khi-cpu-deepcool-assassin-iv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmw001w0uodi86k6w4q"
+    },
+    {
+      "sourceStt": 72,
+      "wordpressPostId": "2741",
+      "sourceUrl": "https://vnxtech.vn/tan-nhiet-khi-cpu-deepcool-assassin-iv-wh-trang/",
+      "payload": {
+        "name": "Tản nhiệt khí CPU Deepcool Assassin IV WH (Trắng)",
+        "slug": "tan-nhiet-khi-cpu-deepcool-assassin-iv-wh-trang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmx001x0uodt3zptexh"
+    },
+    {
+      "sourceStt": 73,
+      "wordpressPostId": "2753",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-vulcan-z-gray-8gb-ddr4-3200-1x-8gb/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Vulcan Z Gray 8Gb DDR4 3200 (1x 8GB)",
+        "slug": "ram-teamgroup-t-force-vulcan-z-gray-8gb-ddr4-3200-1x-8gb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmy001y0uod9acws2r6"
+    },
+    {
+      "sourceStt": 74,
+      "wordpressPostId": "2757",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-vulcan-z-red-8gb-ddr4-3200-1x-8gb/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Vulcan Z Red 8Gb DDR4 3200 (1x 8GB)",
+        "slug": "ram-teamgroup-t-force-vulcan-z-red-8gb-ddr4-3200-1x-8gb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdmz001z0uod4hr2fyn5"
+    },
+    {
+      "sourceStt": 75,
+      "wordpressPostId": "2765",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-vulcan-z-gray-16gb-ddr4-3600-1x16gb/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Vulcan Z Gray 16Gb DDR4 3600 (1x16GB)",
+        "slug": "ram-teamgroup-t-force-vulcan-z-gray-16gb-ddr4-3600-1x16gb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn000200uod7vj60o5s"
+    },
+    {
+      "sourceStt": 76,
+      "wordpressPostId": "2769",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-vulcan-z-red-16gb-ddr4-3600-1x16gb/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Vulcan Z Red 16Gb DDR4 3600 (1x16GB)",
+        "slug": "ram-teamgroup-t-force-vulcan-z-red-16gb-ddr4-3600-1x16gb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn100210uodoxhgv5ln"
+    },
+    {
+      "sourceStt": 77,
+      "wordpressPostId": "2770",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-vulcan-z-gray-32gb-ddr4-3600-1x32gb/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Vulcan Z Gray 32Gb DDR4 3600 (1x32GB)",
+        "slug": "ram-teamgroup-t-force-vulcan-z-gray-32gb-ddr4-3600-1x32gb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn200220uodlafrgdww"
+    },
+    {
+      "sourceStt": 78,
+      "wordpressPostId": "2772",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-vulcan-z-red-32gb-ddr4-3600-1x32gb/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Vulcan Z Red 32Gb DDR4 3600 (1x32GB)",
+        "slug": "ram-teamgroup-t-force-vulcan-z-red-32gb-ddr4-3600-1x32gb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn300230uodb6h1pwca"
+    },
+    {
+      "sourceStt": 79,
+      "wordpressPostId": "2782",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-vulcan-vulcan-black-32gb-2x16gb-ddr5-5600mhz/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Vulcan Vulcan Black 32GB 2x16GB DDR5-5600Mhz",
+        "slug": "ram-teamgroup-t-force-vulcan-vulcan-black-32gb-2x16gb-ddr5-5600mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn400240uodsqgwaz71"
+    },
+    {
+      "sourceStt": 80,
+      "wordpressPostId": "2790",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-vulcan-black-64gb-2x32gb-ddr5-5600mhz/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Vulcan Black 64GB 2x32GB DDR5-5600Mhz",
+        "slug": "ram-teamgroup-t-force-vulcan-black-64gb-2x32gb-ddr5-5600mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn500250uodjyshxacu"
+    },
+    {
+      "sourceStt": 81,
+      "wordpressPostId": "2792",
+      "sourceUrl": "https://vnxtech.vn/ram-force-delta-rgb-black-8gb-ddr4-3600mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Force Delta RGB Black 8GB DDR4 3600MHz",
+        "slug": "ram-force-delta-rgb-black-8gb-ddr4-3600mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn600260uodnvblcfv7"
+    },
+    {
+      "sourceStt": 82,
+      "wordpressPostId": "2805",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-delta-rgb-white-8gb-ddr4-3600mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Force Delta RGB White 8GB DDR4 3600MHz",
+        "slug": "ram-pc-teamgroup-t-force-delta-rgb-white-8gb-ddr4-3600mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn700270uod5ngxaf3q"
+    },
+    {
+      "sourceStt": 83,
+      "wordpressPostId": "2811",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-delta-rgb-white-16gb-ddr4-3600mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Force Delta RGB Black 16GB DDR4 3600MHz",
+        "slug": "ram-pc-teamgroup-t-force-delta-rgb-white-16gb-ddr4-3600mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn800280uod72grxzbj"
+    },
+    {
+      "sourceStt": 84,
+      "wordpressPostId": "2812",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-delta-rgb-white-16gb-ddr4-3600mhz-2/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Force Delta RGB White 16GB DDR4 3600MHz",
+        "slug": "ram-pc-teamgroup-t-force-delta-rgb-white-16gb-ddr4-3600mhz-2",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdn900290uodglojv063"
+    },
+    {
+      "sourceStt": 85,
+      "wordpressPostId": "2815",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-delta-black-rgb-32gb-2x16gb-ddr5-6000mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Force Delta Black RGB 32GB 2x16GB DDR5 6000Mhz",
+        "slug": "ram-pc-teamgroup-t-force-delta-black-rgb-32gb-2x16gb-ddr5-6000mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdna002a0uodhb9r8amv"
+    },
+    {
+      "sourceStt": 86,
+      "wordpressPostId": "2831",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-delta-white-rgb-32gb-2x16gb-ddr5-6000mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Force Delta White RGB 32GB 2x16GB DDR5 6000Mhz",
+        "slug": "ram-pc-teamgroup-t-force-delta-white-rgb-32gb-2x16gb-ddr5-6000mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnb002b0uodxy275kgf"
+    },
+    {
+      "sourceStt": 87,
+      "wordpressPostId": "2832",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-delta-black-rgb-64gb-2x32gb-ddr5-6000mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Force Delta Black RGB 64GB 2x32GB DDR5 6000Mhz",
+        "slug": "ram-pc-teamgroup-t-force-delta-black-rgb-64gb-2x32gb-ddr5-6000mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnc002c0uod7meg57bt"
+    },
+    {
+      "sourceStt": 88,
+      "wordpressPostId": "2833",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-delta-white-rgb-64gb-2x32gb-ddr5-6000mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Force Delta White RGB 64GB 2x32GB DDR5 6000Mhz",
+        "slug": "ram-pc-teamgroup-t-force-delta-white-rgb-64gb-2x32gb-ddr5-6000mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnd002d0uodll31zt88"
+    },
+    {
+      "sourceStt": 89,
+      "wordpressPostId": "2836",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-xtreem-black-32gb-2x16gb-ddr5-7600mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup Xtreem Black 32GB 2x16GB DDR5 7600Mhz",
+        "slug": "ram-pc-teamgroup-xtreem-black-32gb-2x16gb-ddr5-7600mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdne002e0uodcp832lmm"
+    },
+    {
+      "sourceStt": 90,
+      "wordpressPostId": "2842",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-xtreem-black-32gb-2x16gb-ddr5-8000mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup Xtreem Black 32GB 2x16GB DDR5 8000Mhz",
+        "slug": "ram-pc-teamgroup-xtreem-black-32gb-2x16gb-ddr5-8000mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnf002f0uodwux8g6zx"
+    },
+    {
+      "sourceStt": 91,
+      "wordpressPostId": "2843",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-xtreem-black-48gb-2x24gb-ddr5-7600mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup Xtreem Black 48GB 2x24GB DDR5 7600Mhz",
+        "slug": "ram-pc-teamgroup-xtreem-black-48gb-2x24gb-ddr5-7600mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdng002g0uodkupzx0zn"
+    },
+    {
+      "sourceStt": 92,
+      "wordpressPostId": "2849",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-xtreem-black-48gb-2x24gb-ddr5-8200mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup Xtreem Black 48GB 2x24GB DDR5 8200Mhz",
+        "slug": "ram-pc-teamgroup-xtreem-black-48gb-2x24gb-ddr5-8200mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnh002h0uod1c88smba"
+    },
+    {
+      "sourceStt": 93,
+      "wordpressPostId": "2866",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-create-expert-white-32gb-2x16gb-ddr5-6000mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Create Expert White 32GB (2x16GB) DDR5 6000Mhz",
+        "slug": "ram-pc-teamgroup-t-create-expert-white-32gb-2x16gb-ddr5-6000mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdni002i0uod4jv7r6oz"
+    },
+    {
+      "sourceStt": 94,
+      "wordpressPostId": "2868",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-create-expert-black-96gb-2x48gb-ddr5-6400mhz/",
+      "payload": {
+        "name": "Ram PC TeamGroup T-Create Expert Black 96GB (2x48GB) DDR5 6400Mhz",
+        "slug": "ram-pc-teamgroup-t-create-expert-black-96gb-2x48gb-ddr5-6400mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnk002j0uodyrlk5nmm"
+    },
+    {
+      "sourceStt": 95,
+      "wordpressPostId": "2885",
+      "sourceUrl": "https://vnxtech.vn/ram-laptop-teamgroup-elite-16gb-ddr4-bus-3200-mhz/",
+      "payload": {
+        "name": "Ram Laptop TeamGroup Elite 16GB DDR4 Bus 3200 Mhz",
+        "slug": "ram-laptop-teamgroup-elite-16gb-ddr4-bus-3200-mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnl002k0uodbg0uwgfc"
+    },
+    {
+      "sourceStt": 96,
+      "wordpressPostId": "2886",
+      "sourceUrl": "https://vnxtech.vn/ram-laptop-teamgroup-elite-8gb-ddr5-bus-5600-mhz/",
+      "payload": {
+        "name": "Ram Laptop TeamGroup Elite 8GB DDR5 Bus 5600 Mhz",
+        "slug": "ram-laptop-teamgroup-elite-8gb-ddr5-bus-5600-mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnm002l0uod0gvnarfo"
+    },
+    {
+      "sourceStt": 97,
+      "wordpressPostId": "2890",
+      "sourceUrl": "https://vnxtech.vn/ram-laptop-teamgroup-elite-16gb-ddr5-bus-5600-mhz/",
+      "payload": {
+        "name": "Ram Laptop TeamGroup Elite 16GB DDR5 Bus 5600 Mhz",
+        "slug": "ram-laptop-teamgroup-elite-16gb-ddr5-bus-5600-mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnn002m0uodysei81sl"
+    },
+    {
+      "sourceStt": 98,
+      "wordpressPostId": "2925",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-teamgroup-256gb-mp33-m-2-pcie-gen3x4/",
+      "payload": {
+        "name": "Ổ Cứng SSD TeamGroup 256GB MP33 M.2 PCIe Gen3x4",
+        "slug": "o-cung-ssd-teamgroup-256gb-mp33-m-2-pcie-gen3x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdno002n0uod4d3xbtry"
+    },
+    {
+      "sourceStt": 99,
+      "wordpressPostId": "2935",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-teamgroup-512gb-mp33-m-2-pcie-gen3x4/",
+      "payload": {
+        "name": "Ổ Cứng SSD TeamGroup 512GB MP33 M.2 PCIe Gen3x4",
+        "slug": "o-cung-ssd-teamgroup-512gb-mp33-m-2-pcie-gen3x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnp002o0uodqsqxnahs"
+    },
+    {
+      "sourceStt": 100,
+      "wordpressPostId": "2938",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-teamgroup-1tb-mp33-m-2-pcie-gen3x4/",
+      "payload": {
+        "name": "Ổ Cứng SSD TeamGroup 1TB MP33 M.2 PCIe Gen3x4",
+        "slug": "o-cung-ssd-teamgroup-1tb-mp33-m-2-pcie-gen3x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnq002p0uodn7kxo41v"
+    },
+    {
+      "sourceStt": 101,
+      "wordpressPostId": "2951",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-teamgroup-t-force-z44a5-512gb-m-2-pcie-gen4x4-read-5000mb-s-write-2500mb-s/",
+      "payload": {
+        "name": "Ổ Cứng SSD TeamGroup T-Force Z44A5 512GB M.2 PCIe Gen4x4",
+        "slug": "o-cung-ssd-teamgroup-t-force-z44a5-512gb-m-2-pcie-gen4x4-read-5000mb-s-write-2500mb-s",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnr002q0uodn9fdpmsv"
+    },
+    {
+      "sourceStt": 102,
+      "wordpressPostId": "2961",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-teamgroup-t-force-z44a5-1tb-m-2-pcie-gen4x4/",
+      "payload": {
+        "name": "Ổ Cứng SSD TeamGroup T-Force Z44A5 1TB M.2 PCIe Gen4x4",
+        "slug": "o-cung-ssd-teamgroup-t-force-z44a5-1tb-m-2-pcie-gen4x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdns002r0uodyvwutdkk"
+    },
+    {
+      "sourceStt": 103,
+      "wordpressPostId": "2964",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-a-elite-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M A ELITE DDR4",
+        "slug": "mainboard-gigabyte-b760m-a-elite-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnt002s0uodfyni1r24"
+    },
+    {
+      "sourceStt": 104,
+      "wordpressPostId": "2971",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-aorus-elite-ax-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M Aorus Elite AX DDR4",
+        "slug": "mainboard-gigabyte-b760m-aorus-elite-ax-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnu002t0uodpa6ddkii"
+    },
+    {
+      "sourceStt": 105,
+      "wordpressPostId": "2991",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-aorus-pro-ax-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M AORUS PRO AX DDR4",
+        "slug": "mainboard-gigabyte-b760m-aorus-pro-ax-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnv002u0uoda5v83k2q"
+    },
+    {
+      "sourceStt": 106,
+      "wordpressPostId": "2997",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760-aorus-master-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760 Aorus Master DDR4",
+        "slug": "mainboard-gigabyte-b760-aorus-master-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnw002v0uod7q9mscur"
+    },
+    {
+      "sourceStt": 107,
+      "wordpressPostId": "3003",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-gaming-x/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M Gaming X",
+        "slug": "mainboard-gigabyte-b760m-gaming-x",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnx002w0uodue0fvdvd"
+    },
+    {
+      "sourceStt": 108,
+      "wordpressPostId": "3008",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-gaming-x-ax/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M Gaming X AX",
+        "slug": "mainboard-gigabyte-b760m-gaming-x-ax",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdny002x0uodbqoospon"
+    },
+    {
+      "sourceStt": 109,
+      "wordpressPostId": "3014",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z690m-aorus-elite-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z690M Aorus Elite DDR4",
+        "slug": "mainboard-gigabyte-z690m-aorus-elite-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdnz002y0uodz1wema7f"
+    },
+    {
+      "sourceStt": 110,
+      "wordpressPostId": "3018",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z690m-aorus-elite-aorus-pro-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z690M Aorus Elite Aorus Pro DDR4",
+        "slug": "mainboard-gigabyte-z690m-aorus-elite-aorus-pro-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo0002z0uod96lrclrw"
+    },
+    {
+      "sourceStt": 111,
+      "wordpressPostId": "3023",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-d-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 D DDR4",
+        "slug": "mainboard-gigabyte-z790-d-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo100300uodawffl75v"
+    },
+    {
+      "sourceStt": 112,
+      "wordpressPostId": "3031",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-eagle-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 Eagle DDR5",
+        "slug": "mainboard-gigabyte-z790-eagle-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo200310uodix66k5ua"
+    },
+    {
+      "sourceStt": 113,
+      "wordpressPostId": "3039",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-eagle-ax-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 Eagle AX DDR5",
+        "slug": "mainboard-gigabyte-z790-eagle-ax-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo300320uodj8f1ulrc"
+    },
+    {
+      "sourceStt": 114,
+      "wordpressPostId": "3045",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-ud-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 UD DDR5",
+        "slug": "mainboard-gigabyte-z790-ud-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo400330uodul2ecr3x"
+    },
+    {
+      "sourceStt": 115,
+      "wordpressPostId": "3052",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-ud-ax-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 UD AX DDR5",
+        "slug": "mainboard-gigabyte-z790-ud-ax-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo500340uodbriquroy"
+    },
+    {
+      "sourceStt": 116,
+      "wordpressPostId": "3055",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-gaming-x-ax/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 Gaming X AX",
+        "slug": "mainboard-gigabyte-z790-gaming-x-ax",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo600350uod6ragtu2y"
+    },
+    {
+      "sourceStt": 117,
+      "wordpressPostId": "3062",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790m-aorus-elite-ax/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790M Aorus Elite AX",
+        "slug": "mainboard-gigabyte-z790m-aorus-elite-ax",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo800360uod4njc5v6c"
+    },
+    {
+      "sourceStt": 118,
+      "wordpressPostId": "3084",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-aorus-elite/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 Aorus Elite",
+        "slug": "mainboard-gigabyte-z790-aorus-elite",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdo900370uodody08tkg"
+    },
+    {
+      "sourceStt": 119,
+      "wordpressPostId": "3092",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-aorus-elite-ax/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 Aorus Elite Ax",
+        "slug": "mainboard-gigabyte-z790-aorus-elite-ax",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdoa00380uodbn9c4t27"
+    },
+    {
+      "sourceStt": 120,
+      "wordpressPostId": "3099",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-aorus-elite-ax-ice/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 Aorus Elite Ax Ice",
+        "slug": "mainboard-gigabyte-z790-aorus-elite-ax-ice",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdob00390uodidqjcxby"
+    },
+    {
+      "sourceStt": 121,
+      "wordpressPostId": "3181",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-z790-aero-g/",
+      "payload": {
+        "name": "Mainboard Gigabyte Z790 AERO G",
+        "slug": "mainboard-gigabyte-z790-aero-g",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdod003a0uod7ffs6lfn"
+    },
+    {
+      "sourceStt": 122,
+      "wordpressPostId": "3200",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-gigabyte-ud750gm-750w-gold-mod/",
+      "payload": {
+        "name": "Nguồn Máy Tính Gigabyte UD750GM 750W/Gold/Mod",
+        "slug": "nguon-may-tinh-gigabyte-ud750gm-750w-gold-mod",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdoe003b0uoda2mipv0d"
+    },
+    {
+      "sourceStt": 123,
+      "wordpressPostId": "3209",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-gigabyte-ud850gm-850w-gold-mod/",
+      "payload": {
+        "name": "Nguồn Máy Tính Gigabyte UD850GM 850W/Gold/Mod",
+        "slug": "nguon-may-tinh-gigabyte-ud850gm-850w-gold-mod",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdof003c0uodmgwwxc06"
+    },
+    {
+      "sourceStt": 124,
+      "wordpressPostId": "3227",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-gigabyte-ud850gm-pg5-850w-gold-mod-pcie5/",
+      "payload": {
+        "name": "Nguồn Máy Tính Gigabyte UD850GM-PG5 850W/Gold/Mod/PCIe5",
+        "slug": "nguon-may-tinh-gigabyte-ud850gm-pg5-850w-gold-mod-pcie5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdog003d0uodmrce5n2z"
+    },
+    {
+      "sourceStt": 125,
+      "wordpressPostId": "3235",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-gigabyte-ud1000gm-1000w-gold-mod/",
+      "payload": {
+        "name": "Nguồn Máy Tính Gigabyte UD1000GM 1000W/Gold/Mod/",
+        "slug": "nguon-may-tinh-gigabyte-ud1000gm-1000w-gold-mod",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdoh003e0uodoh6ww5o0"
+    },
+    {
+      "sourceStt": 126,
+      "wordpressPostId": "3252",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-aorus-geforce-rtx-4060-elite-8g-n4060aorus-e-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte Aorus GeForce RTX 4060 ELITE 8G (N4060 AORUS E-8GD)",
+        "slug": "card-man-hinh-gigabyte-aorus-geforce-rtx-4060-elite-8g-n4060aorus-e-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdoj003f0uodyiuqhxab"
+    },
+    {
+      "sourceStt": 127,
+      "wordpressPostId": "3263",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-aorus-geforce-rtx-4060-ti-eagle-8g-gv-n4060teagle-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte Aorus GeForce RTX 4060 Ti EAGLE 8G GV-N4060TEAGLE-8GD",
+        "slug": "card-man-hinh-gigabyte-aorus-geforce-rtx-4060-ti-eagle-8g-gv-n4060teagle-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdok003g0uod1bv7glz3"
+    },
+    {
+      "sourceStt": 128,
+      "wordpressPostId": "3272",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-aorus-geforce-rtx-4060-ti-eagle-oc-8g-gddr6x-n406teagle-oc-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte Aorus GeForce RTX 4060 Ti EAGLE OC 8G GDDR6X-N406TEAGLE OC-8GD",
+        "slug": "card-man-hinh-gigabyte-aorus-geforce-rtx-4060-ti-eagle-oc-8g-gddr6x-n406teagle-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdol003h0uodhnez7poy"
+    },
+    {
+      "sourceStt": 129,
+      "wordpressPostId": "3281",
+      "sourceUrl": "https://vnxtech.vn/san-pham-hoa-don-dien-tu-xtech-invoice/",
+      "payload": {
+        "name": "Hoá Đơn Điện Tử Xtech-Invoice",
+        "slug": "san-pham-hoa-don-dien-tu-xtech-invoice",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdom003i0uod97d0ih5w"
+    },
+    {
+      "sourceStt": 130,
+      "wordpressPostId": "3295",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-4060-ti-gaming-oc-8g-gddr6x-n4060tgaming-oc-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX 4060 Ti Gaming OC 8G GDDR6X-N4060TGAMING OC-8GD",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-4060-ti-gaming-oc-8g-gddr6x-n4060tgaming-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdon003j0uodoboor40t"
+    },
+    {
+      "sourceStt": 131,
+      "wordpressPostId": "3303",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-4060-ti-aero-oc-8g-gddr6x-n406taero-oc-8gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX 4060 Ti AERO OC 8G GDDR6X-N4060TAERO OC-8GD",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-4060-ti-aero-oc-8g-gddr6x-n406taero-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdoo003k0uodxthift1l"
+    },
+    {
+      "sourceStt": 132,
+      "wordpressPostId": "3313",
+      "sourceUrl": "https://vnxtech.vn/card-man-hinh-gigabyte-geforce-rtx-4060-ti-gaming-oc-16g-gddr6x-n4060tgaming-oc-16gd/",
+      "payload": {
+        "name": "Card Màn Hình Gigabyte GeForce RTX 4060 Ti GAMING OC 16G GDDR6X-N4060TGAMING OC-16GD",
+        "slug": "card-man-hinh-gigabyte-geforce-rtx-4060-ti-gaming-oc-16g-gddr6x-n4060tgaming-oc-16gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdoq003l0uodtlb4f8yl"
+    },
+    {
+      "sourceStt": 133,
+      "wordpressPostId": "3323",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-cst-ruix-gx950-850w-80-plus-bronze/",
+      "payload": {
+        "name": "Nguồn Máy Tính CST RUIX GX950 850W 80 Plus Bronze",
+        "slug": "nguon-may-tinh-cst-ruix-gx950-850w-80-plus-bronze",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdor003m0uod9df5msr7"
+    },
+    {
+      "sourceStt": 134,
+      "wordpressPostId": "3365",
+      "sourceUrl": "https://vnxtech.vn/thanh-lap-cong-ty-tron-goi-gia-re-xtech/",
+      "payload": {
+        "name": "Thành Lập Công Ty Trọn Gói Giá Rẻ Xtech",
+        "slug": "thanh-lap-cong-ty-tron-goi-gia-re-xtech",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdos003n0uododq8l62q"
+    },
+    {
+      "sourceStt": 135,
+      "wordpressPostId": "3377",
+      "sourceUrl": "https://vnxtech.vn/chu-ky-so-token-xtech-viet-nam/",
+      "payload": {
+        "name": "Chữ Ký Số Token - Xtech Việt Nam",
+        "slug": "chu-ky-so-token-xtech-viet-nam",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdou003o0uodyvvaqehf"
+    },
+    {
+      "sourceStt": 136,
+      "wordpressPostId": "3391",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-inspiron-p75f001-i7-ram-32gb-ssd-256gb-trang/",
+      "payload": {
+        "name": "Laptop Dell Inspiron P75F001 i7/Ram 32GB/SSD 256GB-Trắng",
+        "slug": "laptop-dell-inspiron-p75f001-i7-ram-32gb-ssd-256gb-trang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdov003p0uodejfcz8gx"
+    },
+    {
+      "sourceStt": 137,
+      "wordpressPostId": "3412",
+      "sourceUrl": "https://vnxtech.vn/bo-chuyen-doi-da-nang-usb-type-c-5-trong-1-ugreen-15495/",
+      "payload": {
+        "name": "Bộ Chuyển Đổi Đa Năng USB Type-C 5 Trong 1 Ugreen 15495",
+        "slug": "bo-chuyen-doi-da-nang-usb-type-c-5-trong-1-ugreen-15495",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdow003q0uod8iri24iz"
+    },
+    {
+      "sourceStt": 138,
+      "wordpressPostId": "3459",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-gaming-viewsonic-vx2528-25-inch-fhd-ips-180hz/",
+      "payload": {
+        "name": "Màn Hình Gaming ViewSonic VX2528 25 Inch FHD IPS 180Hz",
+        "slug": "man-hinh-gaming-viewsonic-vx2528-25-inch-fhd-ips-180hz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdox003r0uodtwjurnsa"
+    },
+    {
+      "sourceStt": 139,
+      "wordpressPostId": "3622",
+      "sourceUrl": "https://vnxtech.vn/o-cung-di-dong-samsung-portable-t9-1t/",
+      "payload": {
+        "name": "Ổ Cứng Di Động SSD Samsung Portable T9 1TB (MU-PG1T0B/WW)",
+        "slug": "o-cung-di-dong-samsung-portable-t9-1t",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdoz003s0uod6uehasn3"
+    },
+    {
+      "sourceStt": 140,
+      "wordpressPostId": "3625",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-samsung-t7-portable-2tb-2-5-mu-pc2t0t-ww/",
+      "payload": {
+        "name": "Ổ cứng SSD Samsung T7 Portable 2TB 2.5\" (MU-PC2T0T/WW)",
+        "slug": "o-cung-ssd-samsung-t7-portable-2tb-2-5-mu-pc2t0t-ww",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp0003t0uod77ogcusl"
+    },
+    {
+      "sourceStt": 141,
+      "wordpressPostId": "3629",
+      "sourceUrl": "https://vnxtech.vn/o-cung-di-dong-ssd-samsung-portable-t5-evo-8tb/",
+      "payload": {
+        "name": "Ổ cứng di động SSD Samsung Portable T5 EVO 8TB (MU-PH8T0S/WW)",
+        "slug": "o-cung-di-dong-ssd-samsung-portable-t5-evo-8tb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp1003u0uod99514ty8"
+    },
+    {
+      "sourceStt": 142,
+      "wordpressPostId": "3632",
+      "sourceUrl": "https://vnxtech.vn/o-cung-gan-trong-ssd-samsung-990-pro-1tb-m2-pcie-4-0/",
+      "payload": {
+        "name": "Ổ cứng gắn trong SSD Samsung 990 Pro 1TB M2 PCIe 4.0 (MZ-V9P1T0BW)",
+        "slug": "o-cung-gan-trong-ssd-samsung-990-pro-1tb-m2-pcie-4-0",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp2003v0uodkswpq2cn"
+    },
+    {
+      "sourceStt": 143,
+      "wordpressPostId": "3635",
+      "sourceUrl": "https://vnxtech.vn/o-cung-gan-trong-samsung-ssd-990-pro-4tb-m2/",
+      "payload": {
+        "name": "Ổ Cứng gắn trong Samsung SSD 990 Pro 4TB M2 PCIe 4.0 (MZ-V9P4T0BW)",
+        "slug": "o-cung-gan-trong-samsung-ssd-990-pro-4tb-m2",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp3003w0uodtwwqo9da"
+    },
+    {
+      "sourceStt": 144,
+      "wordpressPostId": "3639",
+      "sourceUrl": "https://vnxtech.vn/ssd-enterprise-samsung-pm893-480gb-2-5-inch-sata-iii/",
+      "payload": {
+        "name": "SSD Enterprise Samsung PM893 480GB 2.5-Inch SATA III MZ-7L348000",
+        "slug": "ssd-enterprise-samsung-pm893-480gb-2-5-inch-sata-iii",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp4003x0uodry9egn9h"
+    },
+    {
+      "sourceStt": 145,
+      "wordpressPostId": "3642",
+      "sourceUrl": "https://vnxtech.vn/ssd-enterprise-samsung-pm893-960gb-2-5-inch-sata-iii/",
+      "payload": {
+        "name": "SSD Enterprise Samsung PM893 960GB 2.5-Inch SATA III MZ-7L396000",
+        "slug": "ssd-enterprise-samsung-pm893-960gb-2-5-inch-sata-iii",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp6003y0uodz0bswvyl"
+    },
+    {
+      "sourceStt": 146,
+      "wordpressPostId": "3644",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-samsung-enterprise-pm893-1920gb/",
+      "payload": {
+        "name": "Ổ cứng SSD Samsung Enterprise PM893 1920GB 2.5\" SATA3 (MZ-7L31T900)",
+        "slug": "o-cung-ssd-samsung-enterprise-pm893-1920gb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp7003z0uodk1gfwbay"
+    },
+    {
+      "sourceStt": 147,
+      "wordpressPostId": "3647",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-enterprise-samsung-3-84tb-pm9a3/",
+      "payload": {
+        "name": "Ổ Cứng SSD Enterprise Samsung 3.84TB PM9A3 2.5-Inch U.2 PCIe Gen4 x4 MZ-QL23T800",
+        "slug": "o-cung-ssd-enterprise-samsung-3-84tb-pm9a3",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp800400uodimku57vv"
+    },
+    {
+      "sourceStt": 148,
+      "wordpressPostId": "3650",
+      "sourceUrl": "https://vnxtech.vn/ssd-enterprise-samsung-pm9a3-1-92tb/",
+      "payload": {
+        "name": "SSD Enterprise Samsung PM9A3 1.92TB 2.5-Inch U.2 PCIe Gen4 x4 MZ-QL21T900",
+        "slug": "ssd-enterprise-samsung-pm9a3-1-92tb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdp900410uod6mapcgpm"
+    },
+    {
+      "sourceStt": 149,
+      "wordpressPostId": "3652",
+      "sourceUrl": "https://vnxtech.vn/ssd-enterprise-samsung-pm9a3-7-68tb/",
+      "payload": {
+        "name": "SSD Enterprise Samsung PM9A3 7.68TB 2.5-Inch U.2 PCIe Gen4 x4 MZ-QL27T600",
+        "slug": "ssd-enterprise-samsung-pm9a3-7-68tb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpa00420uodgl1lwjbg"
+    },
+    {
+      "sourceStt": 150,
+      "wordpressPostId": "3653",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls22c310eaexxv-22-inch/",
+      "payload": {
+        "name": "Màn hình Samsung LS22C310EAEXXV 22 inch (1920 x 1080/IPS/75Hz/5ms)",
+        "slug": "man-hinh-samsung-ls22c310eaexxv-22-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpb00430uodnbgk3txt"
+    },
+    {
+      "sourceStt": 151,
+      "wordpressPostId": "3658",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls24c310eaexxv-24-inch/",
+      "payload": {
+        "name": "Màn hình Samsung LS24C310EAEXXV 24 inch (1920 x 1080/IPS/75Hz/5ms)",
+        "slug": "man-hinh-samsung-ls24c310eaexxv-24-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpd00440uodqttojmmb"
+    },
+    {
+      "sourceStt": 152,
+      "wordpressPostId": "3660",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls27c310eaexxv-27-inch/",
+      "payload": {
+        "name": "Màn hình Samsung LS27C310EAEXXV 27 inch (1920 x 1080/IPS/75Hz/5ms)",
+        "slug": "man-hinh-samsung-ls27c310eaexxv-27-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpe00450uodr29r7by8"
+    },
+    {
+      "sourceStt": 153,
+      "wordpressPostId": "3662",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls22d310eaexxv-22-inch-fhd-va-75hz-5ms/",
+      "payload": {
+        "name": "Màn Hình Samsung LS22D310EAEXXV 22 Inch (FHD | VA | 75Hz | 5ms)",
+        "slug": "man-hinh-samsung-ls22d310eaexxv-22-inch-fhd-va-75hz-5ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpf00460uodqnng8zef"
+    },
+    {
+      "sourceStt": 154,
+      "wordpressPostId": "3668",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls24d310eaexxv-24-inch/",
+      "payload": {
+        "name": "Màn Hình SAMSUNG LS24D310EAEXXV (24 inch - VA - FHD - 5ms - 75Hz)",
+        "slug": "man-hinh-samsung-ls24d310eaexxv-24-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpg00470uodecdyks1o"
+    },
+    {
+      "sourceStt": 155,
+      "wordpressPostId": "3670",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls24d366gaexxv-24-inch-cong/",
+      "payload": {
+        "name": "Màn Hình Samsung LS24D366GAEXXV (24 inch - VA - FHD - 4ms - 100Hz - Cong)",
+        "slug": "man-hinh-samsung-ls24d366gaexxv-24-inch-cong",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdph00480uodckem8cfv"
+    },
+    {
+      "sourceStt": 156,
+      "wordpressPostId": "3676",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-cong-samsung-ls27d366gaexxv-27-inch/",
+      "payload": {
+        "name": "Màn hình cong Samsung LS27D366GAEXXV (27 inch - FHD - VA - 100Hz - 4ms)",
+        "slug": "man-hinh-cong-samsung-ls27d366gaexxv-27-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpj00490uodagoe1r4i"
+    },
+    {
+      "sourceStt": 157,
+      "wordpressPostId": "3678",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls22d400gaexxv-22-inch/",
+      "payload": {
+        "name": "Màn hình Samsung LS22D400GAEXXV (22 inch | FHD - IPS | 100Hz | 5ms)",
+        "slug": "man-hinh-samsung-ls22d400gaexxv-22-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpk004a0uodqq7r3k9i"
+    },
+    {
+      "sourceStt": 158,
+      "wordpressPostId": "3684",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls24d400gaexxv-24-inch/",
+      "payload": {
+        "name": "Màn hình Samsung LS24D400GAEXXV (24 inch | FHD | IPS | 100Hz | 5ms)",
+        "slug": "man-hinh-samsung-ls24d400gaexxv-24-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpl004b0uodsjofss9d"
+    },
+    {
+      "sourceStt": 159,
+      "wordpressPostId": "3686",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-ls27d400gaexxv-27-inch/",
+      "payload": {
+        "name": "Màn hình Samsung LS27D400GAEXXV (27 inch | FHD | IPS | 100Hz | 5ms)",
+        "slug": "man-hinh-samsung-ls27d400gaexxv-27-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpm004c0uodc8o57mr2"
+    },
+    {
+      "sourceStt": 160,
+      "wordpressPostId": "3690",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-cong-samsung-lc27r500fhexxv-27-inch/",
+      "payload": {
+        "name": "Màn hình cong Samsung LC27R500FHEXXV 27 inch (1920x1080/VA/60Hz/4ms)",
+        "slug": "man-hinh-cong-samsung-lc27r500fhexxv-27-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpo004d0uods5w9q30j"
+    },
+    {
+      "sourceStt": 161,
+      "wordpressPostId": "3694",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-samsung-lc34g55twwexxv/",
+      "payload": {
+        "name": "Màn hình LCD Samsung LC34G55TWWEXXV 34\"(3440 x 1440/VA/165Hz/FreeSync Premium)",
+        "slug": "man-hinh-lcd-samsung-lc34g55twwexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpp004e0uodj98fx5yd"
+    },
+    {
+      "sourceStt": 162,
+      "wordpressPostId": "3699",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-gaming-samsung-ls25bg400eexxv-25-inch/",
+      "payload": {
+        "name": "Màn Hình Gaming Samsung LS25BG400EEXXV (25 inch/FHD/IPS/240Hz/1ms/400 nits/HDMI+DP+Audio/Gsync)",
+        "slug": "man-hinh-gaming-samsung-ls25bg400eexxv-25-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpq004f0uod568kvakd"
+    },
+    {
+      "sourceStt": 163,
+      "wordpressPostId": "3706",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-gaming-samsung-ls27bg400eexxv/",
+      "payload": {
+        "name": "Màn hình Gaming Samsung LS27BG400EEXXV (27 inch/FHD/IPS/240Hz/1ms/400 nits/HDMI+DP+Audio/Gsync)",
+        "slug": "man-hinh-gaming-samsung-ls27bg400eexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpr004g0uodesut20ui"
+    },
+    {
+      "sourceStt": 164,
+      "wordpressPostId": "3707",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-thong-minh-samsung-ls32cm501eexxv/",
+      "payload": {
+        "name": "Màn hình thông minh Samsung LS32CM501EEXXV ( 31.5 inch - FHD - VA - 60Hz)",
+        "slug": "man-hinh-thong-minh-samsung-ls32cm501eexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdps004h0uodfyia1gvo"
+    },
+    {
+      "sourceStt": 165,
+      "wordpressPostId": "3713",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-do-hoa-samsung-viewfinity-s8-ls32b800pxexxv/",
+      "payload": {
+        "name": "Màn Hình Đồ Họa Samsung ViewFinity S8 LS32B800PXEXXV (32.0 inch - 4K - IPS - 60Hz - 5ms - USB TypeC - Network RJ45)",
+        "slug": "man-hinh-do-hoa-samsung-viewfinity-s8-ls32b800pxexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpt004i0uod6u80zlsb"
+    },
+    {
+      "sourceStt": 166,
+      "wordpressPostId": "3716",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-viewfinity-s9-5k-ls27c900paexxv/",
+      "payload": {
+        "name": "Màn Hình Samsung ViewFinity S9 5K LS27C900PAEXXV (27 inch - IPS - 5K - 60Hz - 5ms- Speaker - Webcam)",
+        "slug": "man-hinh-samsung-viewfinity-s9-5k-ls27c900paexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpv004j0uod9ki57udf"
+    },
+    {
+      "sourceStt": 167,
+      "wordpressPostId": "3721",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-gaming-samsung-odyssey-g9-g95c-ls49cg954eexxv/",
+      "payload": {
+        "name": "Màn Hình Cong Gaming Samsung Odyssey G9 G95C LS49CG954EEXXV (49 inch - VA - DQHD - 1ms - 240Hz)",
+        "slug": "man-hinh-gaming-samsung-odyssey-g9-g95c-ls49cg954eexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpw004k0uodb19zps9l"
+    },
+    {
+      "sourceStt": 168,
+      "wordpressPostId": "3726",
+      "sourceUrl": "https://vnxtech.vn/samsung-odyssey-oled-g9-g95sc-ls49cg954sexxv-49-inch/",
+      "payload": {
+        "name": "Màn Hình Cong Gaming Samsung Odyssey OLED G9 G95SC LS49CG954SEXXV (49 inch - Cong - OLED - DQHD - 240 Hz - 0.03 ms)",
+        "slug": "samsung-odyssey-oled-g9-g95sc-ls49cg954sexxv-49-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpx004l0uodfqdkvpcq"
+    },
+    {
+      "sourceStt": 169,
+      "wordpressPostId": "3732",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-thong-minh-samsung-m5-m50d-ls32dm500eexxv/",
+      "payload": {
+        "name": "Màn Hình thông minh Samsung M5 M50D LS32DM500EEXXV (32 inch - VA - FHD - 60Hz - 4ms)",
+        "slug": "man-hinh-thong-minh-samsung-m5-m50d-ls32dm500eexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpy004m0uodt95ydhtz"
+    },
+    {
+      "sourceStt": 170,
+      "wordpressPostId": "3742",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-viewfinity-s7-s70d-ls27d700eaexxv/",
+      "payload": {
+        "name": "Màn Hình Samsung ViewFinity S7 S70D LS27D700EAEXXV (27 inch - IPS - 4K - 60Hz - 5ms)",
+        "slug": "man-hinh-samsung-viewfinity-s7-s70d-ls27d700eaexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdpz004n0uodr6qp70m1"
+    },
+    {
+      "sourceStt": 171,
+      "wordpressPostId": "3747",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-gaming-samsung-odyssey-g5-g50d-ls27dg502eexxv/",
+      "payload": {
+        "name": "Màn Hình Gaming Samsung Odyssey G5 G50D LS27DG502EEXXV (27 inch - IPS - 2K - 180Hz - 1ms)",
+        "slug": "man-hinh-gaming-samsung-odyssey-g5-g50d-ls27dg502eexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdq1004o0uoda4amov16"
+    },
+    {
+      "sourceStt": 172,
+      "wordpressPostId": "3755",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-odyssey-g5-g50d-ls32dg502eexxv-32-inch/",
+      "payload": {
+        "name": "Màn Hình Gaming Samsung Odyssey G5 G50D LS32DG502EEXXV (32 inch - IPS - 2K - 180Hz - 1ms)",
+        "slug": "man-hinh-samsung-odyssey-g5-g50d-ls32dg502eexxv-32-inch",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdq2004p0uodsmcrd9ga"
+    },
+    {
+      "sourceStt": 173,
+      "wordpressPostId": "3757",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-samsung-odyssey-oled-g6-g60sd-ls27dg602sexxv/",
+      "payload": {
+        "name": "Màn Hình Gaming Samsung Odyssey OLED G6 G60SD LS27DG602SEXXV (27 inch - OLED - 2K - 360 hz - 0.03ms)",
+        "slug": "man-hinh-samsung-odyssey-oled-g6-g60sd-ls27dg602sexxv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdq3004q0uod82webrsj"
+    },
+    {
+      "sourceStt": 174,
+      "wordpressPostId": "3762",
+      "sourceUrl": "https://vnxtech.vn/ram-desktop-teamgroup-elite-8gb-ddr4-3200mhz/",
+      "payload": {
+        "name": "Ram Desktop TeamGroup Elite DDR4-3200MHz 8GB/16GB",
+        "slug": "ram-desktop-teamgroup-elite-8gb-ddr4-3200mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdq4004r0uodmznibnoz"
+    },
+    {
+      "sourceStt": 175,
+      "wordpressPostId": "3808",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-vulcan-z-ddr4-red-gray/",
+      "payload": {
+        "name": "RAM PC TeamGroup T-Force Vulcan Z DDR4 Red/Gray",
+        "slug": "ram-pc-teamgroup-t-force-vulcan-z-ddr4-red-gray",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdq5004s0uodhzz77vl0"
+    },
+    {
+      "sourceStt": 176,
+      "wordpressPostId": "3817",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-force-vulcan-black-ddr5/",
+      "payload": {
+        "name": "RAM PC TeamGroup T-Force Vulcan Black DDR5",
+        "slug": "ram-pc-teamgroup-t-force-vulcan-black-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdq6004t0uodjpia05zi"
+    },
+    {
+      "sourceStt": 177,
+      "wordpressPostId": "3865",
+      "sourceUrl": "https://vnxtech.vn/ram-teamgroup-t-force-delta-rgb-black-white/",
+      "payload": {
+        "name": "Ram TeamGroup T-Force Delta RGB Black/White",
+        "slug": "ram-teamgroup-t-force-delta-rgb-black-white",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdq8004u0uod1n7zyugh"
+    },
+    {
+      "sourceStt": 178,
+      "wordpressPostId": "3912",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-teamgroup-t-create-expert-ddr5-6400mhz/",
+      "payload": {
+        "name": "RAM PC TeamGroup T-Create EXPERT DDR5 6400MHz Black/White",
+        "slug": "ram-pc-teamgroup-t-create-expert-ddr5-6400mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdq9004v0uodgte6lzf6"
+    },
+    {
+      "sourceStt": 179,
+      "wordpressPostId": "3943",
+      "sourceUrl": "https://vnxtech.vn/o-cung-teamgroup-mp33-m-2-pcie-gen3x4/",
+      "payload": {
+        "name": "Ổ Cứng TeamGroup MP33 M.2 PCIe Gen3x4",
+        "slug": "o-cung-teamgroup-mp33-m-2-pcie-gen3x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqa004w0uodg6762dcl"
+    },
+    {
+      "sourceStt": 180,
+      "wordpressPostId": "4291",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h81m-h-m-2/",
+      "payload": {
+        "name": "Mainboard Gigabyte H81M-H M.2",
+        "slug": "mainboard-gigabyte-h81m-h-m-2",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqc004x0uod506bifpy"
+    },
+    {
+      "sourceStt": 181,
+      "wordpressPostId": "4303",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h610m-k-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte H610M K DDR4",
+        "slug": "mainboard-gigabyte-h610m-k-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqe004y0uod8f103w65"
+    },
+    {
+      "sourceStt": 182,
+      "wordpressPostId": "4309",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-h610m-h-v3-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte H610M H V3 DDR4",
+        "slug": "mainboard-gigabyte-h610m-h-v3-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqg004z0uodv5oc2csw"
+    },
+    {
+      "sourceStt": 183,
+      "wordpressPostId": "4316",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-k-v2-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M K V2 DDR4",
+        "slug": "mainboard-gigabyte-b760m-k-v2-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqh00500uodrbl514j3"
+    },
+    {
+      "sourceStt": 184,
+      "wordpressPostId": "4326",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-gaming-plus-wifi-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M GAMING PLUS WIFI DDR4",
+        "slug": "mainboard-gigabyte-b760m-gaming-plus-wifi-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqi00510uodh2ambyif"
+    },
+    {
+      "sourceStt": 185,
+      "wordpressPostId": "4332",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-d3hp-ddr4/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M D3HP DDR4",
+        "slug": "mainboard-gigabyte-b760m-d3hp-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqj00520uoddpkry6jk"
+    },
+    {
+      "sourceStt": 186,
+      "wordpressPostId": "4338",
+      "sourceUrl": "https://vnxtech.vn/vga-gigabyte-rtx-3050-windforce-6gb-oc-v2-n3050wf2oc-v2-6gd/",
+      "payload": {
+        "name": "VGA Gigabyte RTX 3050 Windforce 6GB OC V2 (N3050WF2OC V2-6GD)",
+        "slug": "vga-gigabyte-rtx-3050-windforce-6gb-oc-v2-n3050wf2oc-v2-6gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqk00530uodv7jxvj49"
+    },
+    {
+      "sourceStt": 187,
+      "wordpressPostId": "4343",
+      "sourceUrl": "https://vnxtech.vn/vga-gigabyte-geforce-rtx-3050-windforce-oc-v2-8gb-n3050wf2ocv2-8gd/",
+      "payload": {
+        "name": "VGA Gigabyte GeForce RTX 3050 WINDFORCE OC V2 8GB (N3050WF2OCV2-8GD)",
+        "slug": "vga-gigabyte-geforce-rtx-3050-windforce-oc-v2-8gb-n3050wf2ocv2-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdql00540uodo4f66w23"
+    },
+    {
+      "sourceStt": 188,
+      "wordpressPostId": "4349",
+      "sourceUrl": "https://vnxtech.vn/vga-gigabyte-rtx-3060-gaming-oc-8gb-n3060gaming-oc-8gd/",
+      "payload": {
+        "name": "VGA Gigabyte RTX 3060 GAMING OC 8GB (N3060GAMING OC-8GD)",
+        "slug": "vga-gigabyte-rtx-3060-gaming-oc-8gb-n3060gaming-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqm00550uodz51718ri"
+    },
+    {
+      "sourceStt": 189,
+      "wordpressPostId": "4355",
+      "sourceUrl": "https://vnxtech.vn/vga-gigabyte-geforce-rtx-3060-windforce-oc-12gb-n3060wf2oc-12gd/",
+      "payload": {
+        "name": "VGA Gigabyte GeForce RTX 3060 WINDFORCE OC 12GB (N3060WF2OC -12GD)",
+        "slug": "vga-gigabyte-geforce-rtx-3060-windforce-oc-12gb-n3060wf2oc-12gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqn00560uodhyrp33ed"
+    },
+    {
+      "sourceStt": 190,
+      "wordpressPostId": "4361",
+      "sourceUrl": "https://vnxtech.vn/vga-gigabyte-geforce-rtx-5050-gaming-oc-8g-gv-n5050gaming-oc-8gd/",
+      "payload": {
+        "name": "VGA Gigabyte GeForce RTX 5050 GAMING OC 8G (GV-N5050GAMING OC-8GD)",
+        "slug": "vga-gigabyte-geforce-rtx-5050-gaming-oc-8g-gv-n5050gaming-oc-8gd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqo00570uodz2v12vhy"
+    },
+    {
+      "sourceStt": 191,
+      "wordpressPostId": "4372",
+      "sourceUrl": "https://vnxtech.vn/vga-gigabyte-geforce-rtx-5050-low-profile-8gb-gv-n5050oc-8gl-gddr6/",
+      "payload": {
+        "name": "VGA Gigabyte GeForce RTX 5050 Low Profile-8GB (GV-N5050OC-8GL) GDDR6",
+        "slug": "vga-gigabyte-geforce-rtx-5050-low-profile-8gb-gv-n5050oc-8gl-gddr6",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqo00580uod5o314ful"
+    },
+    {
+      "sourceStt": 192,
+      "wordpressPostId": "4381",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i3-12100-bx8071512100srl62-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i3-12100 (BX8071512100SRL62) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i3-12100-bx8071512100srl62-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqp00590uod1gg6b7i3"
+    },
+    {
+      "sourceStt": 193,
+      "wordpressPostId": "4387",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i5-12400-bx8071512400srl5y-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i5-12400 (BX8071512400SRL5Y)  + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i5-12400-bx8071512400srl5y-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqq005a0uodracasepz"
+    },
+    {
+      "sourceStt": 194,
+      "wordpressPostId": "4390",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i5-12400f-bx8071512400fsrl5z-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i5-12400F (BX8071512400FSRL5Z) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i5-12400f-bx8071512400fsrl5z-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqr005b0uod9cy46hy5"
+    },
+    {
+      "sourceStt": 195,
+      "wordpressPostId": "4398",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i7-12700-bx8071512700srl4q-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i7-12700 (BX8071512700SRL4Q) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i7-12700-bx8071512700srl4q-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqs005c0uodmihyiefd"
+    },
+    {
+      "sourceStt": 196,
+      "wordpressPostId": "4406",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i7-12700f-bx8071512700fsrl4r-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i7-12700F (BX8071512700FSRL4R) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i7-12700f-bx8071512700fsrl4r-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqt005d0uod7o6tpocn"
+    },
+    {
+      "sourceStt": 197,
+      "wordpressPostId": "4409",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i7-12700k-bx8071512700ksrl4n/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i7-12700K (BX8071512700KSRL4N)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i7-12700k-bx8071512700ksrl4n",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqu005e0uodm3wwv8vn"
+    },
+    {
+      "sourceStt": 198,
+      "wordpressPostId": "4413",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i5-13400-bx8071513400srmbp-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i5-13400 (BX8071513400SRMBP) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i5-13400-bx8071513400srmbp-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqv005f0uodk1yzbw55"
+    },
+    {
+      "sourceStt": 199,
+      "wordpressPostId": "4417",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i5-13400f-bx8071513400fsrmbn-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i5-13400F (BX8071513400FSRMBN) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i5-13400f-bx8071513400fsrmbn-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqw005g0uodir2w49ih"
+    },
+    {
+      "sourceStt": 200,
+      "wordpressPostId": "4422",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i7-13700-bx8071513700srmba-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i7-13700 (BX8071513700SRMBA) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i7-13700-bx8071513700srmba-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqy005h0uod53pp8vz0"
+    },
+    {
+      "sourceStt": 201,
+      "wordpressPostId": "4426",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i3-14100-bx8071514100srmx1-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i3-14100 (BX8071514100SRMX1) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i3-14100-bx8071514100srmx1-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdqz005i0uoda3cd74hm"
+    },
+    {
+      "sourceStt": 202,
+      "wordpressPostId": "4428",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i5-14400-bx8071514400srn3q-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i5-14400 (BX8071514400SRN3Q) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i5-14400-bx8071514400srn3q-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr0005j0uodlqutrfye"
+    },
+    {
+      "sourceStt": 203,
+      "wordpressPostId": "4430",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i5-14400f-bx8071514400fsrn3r-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i5-14400F (BX8071514400FSRN3R) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i5-14400f-bx8071514400fsrn3r-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr1005k0uod61dxck84"
+    },
+    {
+      "sourceStt": 204,
+      "wordpressPostId": "4431",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i5-14500-bx8071514500srn3t-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i5-14500 (BX8071514500SRN3T) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i5-14500-bx8071514500srn3t-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr2005l0uodjm23j7zs"
+    },
+    {
+      "sourceStt": 205,
+      "wordpressPostId": "4432",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i5-14600k-bx8071514600ksrn43/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i5-14600K (BX8071514600KSRN43)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i5-14600k-bx8071514600ksrn43",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr3005m0uodqaxsvk65"
+    },
+    {
+      "sourceStt": 206,
+      "wordpressPostId": "4433",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i7-14700-bx8071514700srn40-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i7-14700 (BX8071514700SRN40) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i7-14700-bx8071514700srn40-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr4005n0uodax5pdzzs"
+    },
+    {
+      "sourceStt": 207,
+      "wordpressPostId": "4435",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i7-14700k-bx8071514700ksrn3x/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i7-14700K (BX8071514700KSRN3X)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i7-14700k-bx8071514700ksrn3x",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr5005o0uod6uaitafz"
+    },
+    {
+      "sourceStt": 208,
+      "wordpressPostId": "4436",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i7-14700f-bx8071514700fsrn3z/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i7-14700F (BX8071514700FSRN3Z)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i7-14700f-bx8071514700fsrn3z",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr5005p0uodq7ngr2wf"
+    },
+    {
+      "sourceStt": 209,
+      "wordpressPostId": "4437",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i9-14900f-bx8071514900fsrn3w/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i9-14900F (BX8071514900FSRN3W)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i9-14900f-bx8071514900fsrn3w",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr7005q0uodpepy5wm0"
+    },
+    {
+      "sourceStt": 210,
+      "wordpressPostId": "4439",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i9-14900k-bx8071514900ksrn48/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i9-14900K (BX8071514900KSRN48)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i9-14900k-bx8071514900ksrn48",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr8005r0uodfphww3k1"
+    },
+    {
+      "sourceStt": 211,
+      "wordpressPostId": "4440",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-i9-14900kf-bx8071514900kfsrn49/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core i9-14900KF (BX8071514900KFSRN49)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-i9-14900kf-bx8071514900kfsrn49",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdr9005s0uodfhh95shc"
+    },
+    {
+      "sourceStt": 212,
+      "wordpressPostId": "4441",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-ultra-5-235-bx80768235srqas-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core Ultra 5 235 (BX80768235SRQAS) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-ultra-5-235-bx80768235srqas-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdra005t0uod3vk6blrb"
+    },
+    {
+      "sourceStt": 213,
+      "wordpressPostId": "4443",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-ultra-5-245k-bx80768245ksrqct/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core Ultra 5 245K (BX80768245KSRQCT)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-ultra-5-245k-bx80768245ksrqct",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrb005u0uod4pde10dg"
+    },
+    {
+      "sourceStt": 214,
+      "wordpressPostId": "4445",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-ultra-5-245kf-bx80768245kfsrqcy/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core Ultra 5 245KF (BX80768245KFSRQCY)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-ultra-5-245kf-bx80768245kfsrqcy",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrc005v0uodtp8s3zkp"
+    },
+    {
+      "sourceStt": 215,
+      "wordpressPostId": "4447",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-ultra-7-265-bx80768265srqcx-quat/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core Ultra 7 265 (BX80768265SRQCX) + Quạt",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-ultra-7-265-bx80768265srqcx-quat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrd005w0uod9m5i0pev"
+    },
+    {
+      "sourceStt": 216,
+      "wordpressPostId": "4452",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-ultra-7-265k-bx80768265ksrqcw/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core Ultra 7 265K (BX80768265KSRQCW)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-ultra-7-265k-bx80768265ksrqcw",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdre005x0uodr3jv80fh"
+    },
+    {
+      "sourceStt": 217,
+      "wordpressPostId": "4454",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-ultra-7-265kf-bx80768265kfsrqcu/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core Ultra 7 265KF (BX80768265KFSRQCU)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-ultra-7-265kf-bx80768265kfsrqcu",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrf005y0uodm5m5n8ma"
+    },
+    {
+      "sourceStt": 218,
+      "wordpressPostId": "4456",
+      "sourceUrl": "https://vnxtech.vn/bo-vi-xu-ly-vi-tinh-intel-core-ultra-9-285k-bx80768285ksrqd5/",
+      "payload": {
+        "name": "Bộ Vi Xử Lý Vi Tính Intel Core Ultra 9 285K (BX80768285KSRQD5)",
+        "slug": "bo-vi-xu-ly-vi-tinh-intel-core-ultra-9-285k-bx80768285ksrqd5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrg005z0uodeyk1d4ms"
+    },
+    {
+      "sourceStt": 219,
+      "wordpressPostId": "4458",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-ds3h-gen5/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M DS3H GEN5",
+        "slug": "mainboard-gigabyte-b760m-ds3h-gen5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrh00600uod2f22p0oo"
+    },
+    {
+      "sourceStt": 220,
+      "wordpressPostId": "4463",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b860m-ds3h/",
+      "payload": {
+        "name": "Mainboard Gigabyte B860M DS3H",
+        "slug": "mainboard-gigabyte-b860m-ds3h",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdri00610uods01ut3xo"
+    },
+    {
+      "sourceStt": 221,
+      "wordpressPostId": "4466",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b860m-ds3h-wifi6e/",
+      "payload": {
+        "name": "Mainboard Gigabyte B860M DS3H WIFI6E",
+        "slug": "mainboard-gigabyte-b860m-ds3h-wifi6e",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrj00620uod2eqijisl"
+    },
+    {
+      "sourceStt": 222,
+      "wordpressPostId": "4469",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b860m-eagle-wifi6-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte B860M EAGLE WIFI6 DDR5",
+        "slug": "mainboard-gigabyte-b860m-eagle-wifi6-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrk00630uod87nyu0zq"
+    },
+    {
+      "sourceStt": 223,
+      "wordpressPostId": "4474",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b860m-aorus-elite-wifi-6e-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte B860M AORUS ELITE WIFI 6E DDR5",
+        "slug": "mainboard-gigabyte-b860m-aorus-elite-wifi-6e-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrl00640uodgnlv2r7n"
+    },
+    {
+      "sourceStt": 224,
+      "wordpressPostId": "4478",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b860m-aorus-elite-wifi-6e-ddr5-2/",
+      "payload": {
+        "name": "Mainboard Gigabyte B860M AORUS ELITE WIFI 6E DDR5",
+        "slug": "mainboard-gigabyte-b860m-aorus-elite-wifi-6e-ddr5-2",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrm00650uod0fh8uim0"
+    },
+    {
+      "sourceStt": 225,
+      "wordpressPostId": "4482",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b860i-aorus-pro-ice/",
+      "payload": {
+        "name": "Mainboard Gigabyte B860I AORUS PRO ICE",
+        "slug": "mainboard-gigabyte-b860i-aorus-pro-ice",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrn00660uodnj3rczrm"
+    },
+    {
+      "sourceStt": 226,
+      "wordpressPostId": "4487",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-32gb-ddr5-5600/",
+      "payload": {
+        "name": "Ram PC Kingmax 32GB DDR5-5600",
+        "slug": "ram-pc-kingmax-32gb-ddr5-5600",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdro00670uod95dn5rn8"
+    },
+    {
+      "sourceStt": 227,
+      "wordpressPostId": "4492",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-8gb-ddr3-1600/",
+      "payload": {
+        "name": "Ram PC Kingmax 8GB DDR3-1600",
+        "slug": "ram-pc-kingmax-8gb-ddr3-1600",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrp00680uodi9l663ei"
+    },
+    {
+      "sourceStt": 228,
+      "wordpressPostId": "4494",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-kingmax-8gb-ddr4-2400/",
+      "payload": {
+        "name": "Ram PC Kingmax 8GB DDR4-2400",
+        "slug": "ram-pc-kingmax-kingmax-8gb-ddr4-2400",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrq00690uodc1ancpg7"
+    },
+    {
+      "sourceStt": 229,
+      "wordpressPostId": "4496",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-4gb-ddr4-2666/",
+      "payload": {
+        "name": "Ram PC Kingmax 4GB DDR4-2666",
+        "slug": "ram-pc-kingmax-4gb-ddr4-2666",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrr006a0uod4h6hbku4"
+    },
+    {
+      "sourceStt": 230,
+      "wordpressPostId": "4498",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-8gb-ddr4-2666/",
+      "payload": {
+        "name": "Ram PC Kingmax 8GB DDR4-2666",
+        "slug": "ram-pc-kingmax-8gb-ddr4-2666",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrs006b0uodga5g9jyf"
+    },
+    {
+      "sourceStt": 231,
+      "wordpressPostId": "4500",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-16gb-ddr4-2666/",
+      "payload": {
+        "name": "Ram PC Kingmax 16GB DDR4-2666",
+        "slug": "ram-pc-kingmax-16gb-ddr4-2666",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrt006c0uodyh4oa67f"
+    },
+    {
+      "sourceStt": 232,
+      "wordpressPostId": "4502",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-8gb-ddr4-3200-km-ld4-3200-8gs/",
+      "payload": {
+        "name": "Ram PC Kingmax 8GB DDR4-3200 (KM-LD4-3200-8GS)",
+        "slug": "ram-pc-kingmax-8gb-ddr4-3200-km-ld4-3200-8gs",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdru006d0uod6ravcad6"
+    },
+    {
+      "sourceStt": 233,
+      "wordpressPostId": "4505",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-16gb-ddr4-3200-km-ld4-3200-16gs/",
+      "payload": {
+        "name": "Ram PC Kingmax 16GB DDR4-3200 (KM-LD4-3200-16GS)",
+        "slug": "ram-pc-kingmax-16gb-ddr4-3200-km-ld4-3200-16gs",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrv006e0uodutbk3h3e"
+    },
+    {
+      "sourceStt": 234,
+      "wordpressPostId": "4508",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-32gb-ddr4-3200/",
+      "payload": {
+        "name": "Ram PC Kingmax 32GB DDR4-3200",
+        "slug": "ram-pc-kingmax-32gb-ddr4-3200",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrw006f0uodax2k2j1g"
+    },
+    {
+      "sourceStt": 235,
+      "wordpressPostId": "4512",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-8gb-ddr5-4800/",
+      "payload": {
+        "name": "Ram PC Kingmax 8GB DDR5-4800",
+        "slug": "ram-pc-kingmax-8gb-ddr5-4800",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrx006g0uodgfxwq56m"
+    },
+    {
+      "sourceStt": 236,
+      "wordpressPostId": "4514",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-16gb-ddr5-4800/",
+      "payload": {
+        "name": "Ram PC Kingmax 16GB DDR5-4800",
+        "slug": "ram-pc-kingmax-16gb-ddr5-4800",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdry006h0uodjerylw4z"
+    },
+    {
+      "sourceStt": 237,
+      "wordpressPostId": "4543",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-precision-7540-i7-9850h/",
+      "payload": {
+        "name": "Laptop Dell Precision 7540 i7 9850H",
+        "slug": "laptop-dell-precision-7540-i7-9850h",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdrz006i0uod6yj7ys6p"
+    },
+    {
+      "sourceStt": 238,
+      "wordpressPostId": "4683",
+      "sourceUrl": "https://vnxtech.vn/apple-mac-mini-2012-i5-ram-4gb-hdd-500gb/",
+      "payload": {
+        "name": "Apple Mac Mini 2012 i5/Ram 4GB/HDD 500GB",
+        "slug": "apple-mac-mini-2012-i5-ram-4gb-hdd-500gb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrds0006j0uodc18uhksa"
+    },
+    {
+      "sourceStt": 239,
+      "wordpressPostId": "4692",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-apple-27-inch-2k-ips/",
+      "payload": {
+        "name": "Màn Hình Apple 27 Inch 2K IPS",
+        "slug": "man-hinh-apple-27-inch-2k-ips",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrds1006k0uodp9a7tyrj"
+    },
+    {
+      "sourceStt": 240,
+      "wordpressPostId": "4702",
+      "sourceUrl": "https://vnxtech.vn/apple-macbook-air-i5-13-inch-i5-8gb-256gb-con-moi/",
+      "payload": {
+        "name": "Apple MacBook Air i5 13 inch i5/8GB/256GB Còn Mới",
+        "slug": "apple-macbook-air-i5-13-inch-i5-8gb-256gb-con-moi",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrds2006l0uod9grw9wd1"
+    },
+    {
+      "sourceStt": 241,
+      "wordpressPostId": "4706",
+      "sourceUrl": "https://vnxtech.vn/macbook-pro-15-4inch-i7-16gb-ram-512gb-ssd/",
+      "payload": {
+        "name": "MacBook Pro 15.4inch i7/16GB Ram 512GB SSD",
+        "slug": "macbook-pro-15-4inch-i7-16gb-ram-512gb-ssd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrds4006m0uodrretx8nd"
+    },
+    {
+      "sourceStt": 242,
+      "wordpressPostId": "4723",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-32gb-ddr5-4800/",
+      "payload": {
+        "name": "Ram PC Kingmax 32GB DDR5-4800",
+        "slug": "ram-pc-kingmax-32gb-ddr5-4800",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrds5006n0uodo76c5b4t"
+    },
+    {
+      "sourceStt": 243,
+      "wordpressPostId": "4726",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-8gb-ddr5-5600-mhz/",
+      "payload": {
+        "name": "Ram PC Kingmax 8GB DDR5 5600 Mhz",
+        "slug": "ram-pc-kingmax-8gb-ddr5-5600-mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrds6006o0uoday8cjo9g"
+    },
+    {
+      "sourceStt": 244,
+      "wordpressPostId": "4729",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-16gb-ddr5-5600-mhz/",
+      "payload": {
+        "name": "Ram PC Kingmax 16GB DDR5 5600 Mhz",
+        "slug": "ram-pc-kingmax-16gb-ddr5-5600-mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrds7006p0uodm0s6bzzw"
+    },
+    {
+      "sourceStt": 245,
+      "wordpressPostId": "4731",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-32gb-ddr5-5600mhz/",
+      "payload": {
+        "name": "Ram PC Kingmax 32GB DDR5 5600MHz",
+        "slug": "ram-pc-kingmax-32gb-ddr5-5600mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrds8006q0uodv1g32vql"
+    },
+    {
+      "sourceStt": 246,
+      "wordpressPostId": "4733",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-blade-x-8gb-ddr4-3200mhz/",
+      "payload": {
+        "name": "Ram PC Kingmax Blade X 8GB DDR4 3200MHz",
+        "slug": "ram-pc-kingmax-blade-x-8gb-ddr4-3200mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsa006r0uodkakzr19d"
+    },
+    {
+      "sourceStt": 247,
+      "wordpressPostId": "4739",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-kingmax-blade-x-16gb-ddr4-3200mhz/",
+      "payload": {
+        "name": "Ram PC Kingmax Blade X 16GB DDR4 3200MHz",
+        "slug": "ram-pc-kingmax-blade-x-16gb-ddr4-3200mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsb006s0uod0tmgxqdh"
+    },
+    {
+      "sourceStt": 248,
+      "wordpressPostId": "4751",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-xigmatek-litepower-ii-i30-200w-230v_en46407/",
+      "payload": {
+        "name": "Nguồn Máy Tính Xigmatek Litepower II i350 (200W, 230V)_EN46407",
+        "slug": "nguon-may-tinh-xigmatek-litepower-ii-i30-200w-230v_en46407",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsb006t0uoduosc9b50"
+    },
+    {
+      "sourceStt": 249,
+      "wordpressPostId": "4757",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-xigmatek-litepower-ii-i450-300w-230v_en46414/",
+      "payload": {
+        "name": "Nguồn Máy Tính Xigmatek Litepower II i450 (300W, 230V)_EN46414",
+        "slug": "nguon-may-tinh-xigmatek-litepower-ii-i450-300w-230v_en46414",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsc006u0uodkbgjudlz"
+    },
+    {
+      "sourceStt": 250,
+      "wordpressPostId": "4763",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-xigmatek-litepower-ii-i550-400w-230v/",
+      "payload": {
+        "name": "Nguồn Máy Tính Xigmatek Litepower II i550 (400W, 230V)",
+        "slug": "nguon-may-tinh-xigmatek-litepower-ii-i550-400w-230v",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdse006v0uodxej7n96y"
+    },
+    {
+      "sourceStt": 251,
+      "wordpressPostId": "4769",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-xigmatek-litepower-ii-i650-500w-230v/",
+      "payload": {
+        "name": "Nguồn Máy Tính Xigmatek Litepower II i650 (500W, 230V)",
+        "slug": "nguon-may-tinh-xigmatek-litepower-ii-i650-500w-230v",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsf006w0uod9qktwd6i"
+    },
+    {
+      "sourceStt": 252,
+      "wordpressPostId": "4776",
+      "sourceUrl": "https://vnxtech.vn/nguon-may-tinh-xigmatek-litepower-ii-plus-ip650-500w230v_en46445/",
+      "payload": {
+        "name": "Nguồn Máy Tính Xigmatek Litepower II Plus ip650 (500W,230V)_EN46445",
+        "slug": "nguon-may-tinh-xigmatek-litepower-ii-plus-ip650-500w230v_en46445",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsg006x0uody7kcfqga"
+    },
+    {
+      "sourceStt": 253,
+      "wordpressPostId": "4793",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-xs-25-m-atx_en49132/",
+      "payload": {
+        "name": "Case Xigmatek XS-25 (M-ATX)_EN49132",
+        "slug": "case-xigmatek-xs-25-m-atx_en49132",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsh006y0uode5m6yifv"
+    },
+    {
+      "sourceStt": 254,
+      "wordpressPostId": "4800",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-xs-29-m-atx_en42010/",
+      "payload": {
+        "name": "Case Xigmatek XS-29 (M-ATX)_EN42010",
+        "slug": "case-xigmatek-xs-29-m-atx_en42010",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsi006z0uodk5xwnuac"
+    },
+    {
+      "sourceStt": 255,
+      "wordpressPostId": "4805",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-xa-22-atx_en47567/",
+      "payload": {
+        "name": "Case Xigmatek XA-22 (ATX)_EN47567",
+        "slug": "case-xigmatek-xa-22-atx_en47567",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsj00700uodn2crnqyc"
+    },
+    {
+      "sourceStt": 256,
+      "wordpressPostId": "4814",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-xa-20-atx_en46072/",
+      "payload": {
+        "name": "Case Xigmatek XA-20 (ATX)_EN46072",
+        "slug": "case-xigmatek-xa-20-atx_en46072",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsk00710uodbawgqesq"
+    },
+    {
+      "sourceStt": 257,
+      "wordpressPostId": "4820",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-myx-3f-matx-3-fan-rgb-den-en49118/",
+      "payload": {
+        "name": "Case Xigmatek MYX 3F (Matx, 3 fan RGB, Đen) – EN49118",
+        "slug": "case-xigmatek-myx-3f-matx-3-fan-rgb-den-en49118",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsl00720uod6tge7q3l"
+    },
+    {
+      "sourceStt": 258,
+      "wordpressPostId": "4828",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-myx-air-3f-matx-3-fan-rgb-den-en49125/",
+      "payload": {
+        "name": "Case Xigmatek MYX Air 3F (Matx, 3 fan RGB, Đen) – EN49125",
+        "slug": "case-xigmatek-myx-air-3f-matx-3-fan-rgb-den-en49125",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsm00730uodz8crrh1o"
+    },
+    {
+      "sourceStt": 259,
+      "wordpressPostId": "4843",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-hikvision-ds-d5022f2-1v2-21-5-inch-fhd-va-100hz-full-vien/",
+      "payload": {
+        "name": "Màn Hình LCD Hikvision DS-D5022F2-1V2 (21.5 inch / FHD / VA / 100Hz / Full viền)",
+        "slug": "man-hinh-lcd-hikvision-ds-d5022f2-1v2-21-5-inch-fhd-va-100hz-full-vien",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsn00740uodsyjekmct"
+    },
+    {
+      "sourceStt": 260,
+      "wordpressPostId": "4848",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-hikvision-ds-d5022f2-2p2-215-inch-fhd-ips-100hz-full-vien-chan-v/",
+      "payload": {
+        "name": "Màn Hình LCD Hikvision DS-D5022F2-2P2 ( 21,5 inch/FHD/IPS/100Hz/ Full viền/ Chân V)",
+        "slug": "man-hinh-lcd-hikvision-ds-d5022f2-2p2-215-inch-fhd-ips-100hz-full-vien-chan-v",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdso00750uodm88iklbo"
+    },
+    {
+      "sourceStt": 261,
+      "wordpressPostId": "4853",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-hikvision-ds-d5024f2-bv2-24-inch-fhd-va-100hz-full-vien-chan-v/",
+      "payload": {
+        "name": "Màn Hình LCD Hikvision DS-D5024F2-BV2 (24 inch / FHD / VA / 100Hz / Full viền / Chân V)",
+        "slug": "man-hinh-lcd-hikvision-ds-d5024f2-bv2-24-inch-fhd-va-100hz-full-vien-chan-v",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsq00760uodchazd7mz"
+    },
+    {
+      "sourceStt": 262,
+      "wordpressPostId": "4858",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-hikvision-ds-d5024f2-ap2-24-inch-fhd-ips-100hz-full-vien/",
+      "payload": {
+        "name": "Màn Hình LCD Hikvision DS-D5024F2-AP2 (24 inch / FHD / IPS / 100Hz / Full viền)",
+        "slug": "man-hinh-lcd-hikvision-ds-d5024f2-ap2-24-inch-fhd-ips-100hz-full-vien",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsr00770uoduip8bhlw"
+    },
+    {
+      "sourceStt": 263,
+      "wordpressPostId": "4864",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-hikvision-ds-d5027f2-1p2-27-inch-fhd-ips-100hz/",
+      "payload": {
+        "name": "Màn Hình LCD Hikvision DS-D5027F2-1P2 (27 inch/FHD/IPS/100Hz)",
+        "slug": "man-hinh-lcd-hikvision-ds-d5027f2-1p2-27-inch-fhd-ips-100hz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsr00780uodfe4faud6"
+    },
+    {
+      "sourceStt": 264,
+      "wordpressPostId": "4877",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-pro-h610m-e-ddr4/",
+      "payload": {
+        "name": "Mainboard MSI PRO H610M-E DDR4",
+        "slug": "mainboard-msi-pro-h610m-e-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdss00790uodzmdx9dqf"
+    },
+    {
+      "sourceStt": 265,
+      "wordpressPostId": "4883",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-pro-b760m-e-ddr4",
+      "payload": {
+        "name": "Mainboard MSI PRO B760M-E DDR4",
+        "slug": "mainboard-msi-pro-b760m-e-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdst007a0uods9l4te1z"
+    },
+    {
+      "sourceStt": 266,
+      "wordpressPostId": "4888",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-pro-b760m-p-ddr4-4-khe-ram/",
+      "payload": {
+        "name": "Mainboard MSI PRO B760M-P DDR4 (4 Khe Ram)",
+        "slug": "mainboard-msi-pro-b760m-p-ddr4-4-khe-ram",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsu007b0uodv2mev9wj"
+    },
+    {
+      "sourceStt": 267,
+      "wordpressPostId": "4894",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-b760m-gaming-plus-wf-ddr4/",
+      "payload": {
+        "name": "Mainboard MSI B760M GAMING PLUS WF DDR4",
+        "slug": "mainboard-msi-b760m-gaming-plus-wf-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsv007c0uodjwd5xab9"
+    },
+    {
+      "sourceStt": 268,
+      "wordpressPostId": "4900",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-pro-b760m-e-ddr5/",
+      "payload": {
+        "name": "Mainboard MSI PRO B760M-E DDR5",
+        "slug": "mainboard-msi-pro-b760m-e-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsw007d0uodqq50q6un"
+    },
+    {
+      "sourceStt": 269,
+      "wordpressPostId": "4969",
+      "sourceUrl": "https://vnxtech.vn/ssd-bestoss-128g-s201-sata-iii/",
+      "payload": {
+        "name": "SSD Bestoss 128G S201 Sata III",
+        "slug": "ssd-bestoss-128g-s201-sata-iii",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsx007e0uodorxzr4i1"
+    },
+    {
+      "sourceStt": 270,
+      "wordpressPostId": "4976",
+      "sourceUrl": "https://vnxtech.vn/ssd-bestoss-256gb-s201-sata-iii/",
+      "payload": {
+        "name": "SSD Bestoss 256GB S201 Sata III",
+        "slug": "ssd-bestoss-256gb-s201-sata-iii",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsy007f0uodh9r9zm1x"
+    },
+    {
+      "sourceStt": 271,
+      "wordpressPostId": "4977",
+      "sourceUrl": "https://vnxtech.vn/ssd-bestoss-512gb-s201-sata-iii/",
+      "payload": {
+        "name": "SSD Bestoss 512GB S201 Sata III",
+        "slug": "ssd-bestoss-512gb-s201-sata-iii",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdsz007g0uodgvg9nw01"
+    },
+    {
+      "sourceStt": 272,
+      "wordpressPostId": "4978",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-patriot-p210-1tb-sata-iii/",
+      "payload": {
+        "name": "Ổ Cứng SSD Patriot P210 1TB SATA III",
+        "slug": "o-cung-ssd-patriot-p210-1tb-sata-iii",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt0007h0uodkso46bum"
+    },
+    {
+      "sourceStt": 273,
+      "wordpressPostId": "4982",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-lexar-ns100-1tb-2-5-sata-iii/",
+      "payload": {
+        "name": "Ổ Cứng SSD Lexar NS100 1TB 2.5\" SATA III",
+        "slug": "o-cung-ssd-lexar-ns100-1tb-2-5-sata-iii",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt1007i0uodz8dwc4ih"
+    },
+    {
+      "sourceStt": 274,
+      "wordpressPostId": "5036",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-pro-z790-p-wifi-ddr5/",
+      "payload": {
+        "name": "Mainboard MSI PRO Z790-P WIFI DDR5",
+        "slug": "mainboard-msi-pro-z790-p-wifi-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt2007j0uodfw2nnrg6"
+    },
+    {
+      "sourceStt": 275,
+      "wordpressPostId": "5042",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-z790-gaming-plus-wifi-ddr5/",
+      "payload": {
+        "name": "Mainboard MSI Z790 GAMING PLUS WIFI DDR5",
+        "slug": "mainboard-msi-z790-gaming-plus-wifi-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt3007k0uodfbgxw6z6"
+    },
+    {
+      "sourceStt": 276,
+      "wordpressPostId": "5047",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-h110m-k-ddr4/",
+      "payload": {
+        "name": "Mainboard ASUS H110M-K DDR4",
+        "slug": "mainboard-asus-h110m-k-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt4007l0uodgwr22mun"
+    },
+    {
+      "sourceStt": 277,
+      "wordpressPostId": "5053",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-h510m-k-ddr4/",
+      "payload": {
+        "name": "Mainboard ASUS H510M-K DDR4",
+        "slug": "mainboard-asus-h510m-k-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt5007m0uodo0zqathf"
+    },
+    {
+      "sourceStt": 278,
+      "wordpressPostId": "5059",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-prime-h610m-k-ddr4/",
+      "payload": {
+        "name": "Mainboard ASUS PRIME H610M-K DDR4",
+        "slug": "mainboard-asus-prime-h610m-k-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt6007n0uodohkl66yl"
+    },
+    {
+      "sourceStt": 279,
+      "wordpressPostId": "5074",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-gamingx-ii-3f-atx-3-fan-led-den-en49019/",
+      "payload": {
+        "name": "Case Xigmatek GamingX II 3F (ATX, 3 fan LED, Đen) – EN49019",
+        "slug": "case-xigmatek-gamingx-ii-3f-atx-3-fan-led-den-en49019",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt7007o0uodbbl8e61c"
+    },
+    {
+      "sourceStt": 280,
+      "wordpressPostId": "5079",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-duo-x-3f-atx-3-fan-led-den-en49002-ho-tro-main-dual-cpu/",
+      "payload": {
+        "name": "Case Xigmatek DUO X 3F (ATX, 3 fan LED, Đen) – EN49002 (Hỗ trợ main Dual CPU)",
+        "slug": "case-xigmatek-duo-x-3f-atx-3-fan-led-den-en49002-ho-tro-main-dual-cpu",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt8007p0uodhopinth1"
+    },
+    {
+      "sourceStt": 281,
+      "wordpressPostId": "5084",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-anubis-pro-4fx-e-atx-4-fan-argb-den-en40771/",
+      "payload": {
+        "name": "Case Xigmatek ANUBIS PRO 4FX (E-ATX, 4 fan ARGB, Đen) – EN40771",
+        "slug": "case-xigmatek-anubis-pro-4fx-e-atx-4-fan-argb-den-en40771",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdt9007q0uodcfr55p3l"
+    },
+    {
+      "sourceStt": 282,
+      "wordpressPostId": "5091",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-osiris-pro-4fx-e-atx-4-fan-argb-den-en46797/",
+      "payload": {
+        "name": "Case Xigmatek Osiris Pro 4FX (E-ATX, 4 fan ARGB, Đen) – EN46797",
+        "slug": "case-xigmatek-osiris-pro-4fx-e-atx-4-fan-argb-den-en46797",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdta007r0uodh70p2y9v"
+    },
+    {
+      "sourceStt": 283,
+      "wordpressPostId": "5097",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-gaming-fly-ii-3gf-3-fan_en44663-atx-mid-tower-mau-den-3-fan-vo-cuc/",
+      "payload": {
+        "name": "Case Xigmatek Gaming Fly II 3GF (3 Fan)_EN44663 (ATX/Mid Tower/Màu Đen/3 fan vô cực)",
+        "slug": "case-xigmatek-gaming-fly-ii-3gf-3-fan_en44663-atx-mid-tower-mau-den-3-fan-vo-cuc",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtb007s0uodiszl3gyd"
+    },
+    {
+      "sourceStt": 284,
+      "wordpressPostId": "5103",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-litepower-ii-plus-ip750-600w230v_en46773/",
+      "payload": {
+        "name": "Nguồn Xigmatek Litepower II Plus ip750 (600W,230V)_EN46773",
+        "slug": "nguon-xigmatek-litepower-ii-plus-ip750-600w230v_en46773",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtc007t0uodwns68h05"
+    },
+    {
+      "sourceStt": 285,
+      "wordpressPostId": "5109",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-polima-m12-600_en4268/",
+      "payload": {
+        "name": "Nguồn Xigmatek POLIMA M12-600_EN4268",
+        "slug": "nguon-xigmatek-polima-m12-600_en4268",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtd007u0uodpmknna0z"
+    },
+    {
+      "sourceStt": 286,
+      "wordpressPostId": "5111",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-x-power-iii-350-230v-250w_en49608/",
+      "payload": {
+        "name": "Nguồn Xigmatek X-Power III 350 (230V, 250W)_EN49608",
+        "slug": "nguon-xigmatek-x-power-iii-350-230v-250w_en49608",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtd007v0uod7kqepbwc"
+    },
+    {
+      "sourceStt": 287,
+      "wordpressPostId": "5119",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-x-power-iii-450-400w-230v_en45969/",
+      "payload": {
+        "name": "Nguồn Xigmatek X-Power III 450 (400W, 230V)_EN45969",
+        "slug": "nguon-xigmatek-x-power-iii-450-400w-230v_en45969",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdte007w0uodkxbkdfcf"
+    },
+    {
+      "sourceStt": 288,
+      "wordpressPostId": "5123",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-x-power-iii-500-450w-230v_en45976/",
+      "payload": {
+        "name": "Nguồn Xigmatek X-Power III 500 (450W, 230V)_EN45976",
+        "slug": "nguon-xigmatek-x-power-iii-500-450w-230v_en45976",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtf007x0uodi3cts01r"
+    },
+    {
+      "sourceStt": 289,
+      "wordpressPostId": "5132",
+      "sourceUrl": "https://vnxtech.vn/lcd-msi-pro-mp223-21-5-fhd-va-100hz-4ms-full-vien/",
+      "payload": {
+        "name": "LCD MSI PRO MP223 (21.5” / FHD / VA / 100Hz / 4ms / Full viền)",
+        "slug": "lcd-msi-pro-mp223-21-5-fhd-va-100hz-4ms-full-vien",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtg007y0uodu6ag8cwi"
+    },
+    {
+      "sourceStt": 290,
+      "wordpressPostId": "5141",
+      "sourceUrl": "https://vnxtech.vn/lcd-msi-pro-mp223-e2-21-5-fhd-va-100hz-4ms-full-vien/",
+      "payload": {
+        "name": "LCD MSI PRO MP223 E2 (21.5” / FHD / VA / 100Hz / 4ms / Full viền)",
+        "slug": "lcd-msi-pro-mp223-e2-21-5-fhd-va-100hz-4ms-full-vien",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdth007z0uodqi9xde6c"
+    },
+    {
+      "sourceStt": 291,
+      "wordpressPostId": "5147",
+      "sourceUrl": "https://vnxtech.vn/lcd-msi-pro-mp225-22-fhd-ips-100hz-4ms-full-vien/",
+      "payload": {
+        "name": "LCD MSI PRO MP225 (22” / FHD / IPS / 100Hz / 4ms / Full viền)",
+        "slug": "lcd-msi-pro-mp225-22-fhd-ips-100hz-4ms-full-vien",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdti00800uod650ntl04"
+    },
+    {
+      "sourceStt": 292,
+      "wordpressPostId": "5154",
+      "sourceUrl": "https://vnxtech.vn/lcd-msi-pro-mp242l-23-8-fhd-ips-100hz-1ms/",
+      "payload": {
+        "name": "LCD MSI PRO MP242L (23.8” / FHD / IPS / 100Hz / 1ms)",
+        "slug": "lcd-msi-pro-mp242l-23-8-fhd-ips-100hz-1ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtk00810uodfma7mm37"
+    },
+    {
+      "sourceStt": 293,
+      "wordpressPostId": "5158",
+      "sourceUrl": "https://vnxtech.vn/lcd-msi-pro-mp243l-e14-238-ips-144hz-1ms/",
+      "payload": {
+        "name": "LCD MSI PRO MP243L E14 (23,8\"/IPS/144Hz/1Ms)",
+        "slug": "lcd-msi-pro-mp243l-e14-238-ips-144hz-1ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtl00820uod1r88woat"
+    },
+    {
+      "sourceStt": 294,
+      "wordpressPostId": "5175",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-pro-z790-p-wifi-ddr4/",
+      "payload": {
+        "name": "Mainboard MSI PRO Z790-P WIFI DDR4",
+        "slug": "mainboard-msi-pro-z790-p-wifi-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtm00830uod6z0tr6ln"
+    },
+    {
+      "sourceStt": 295,
+      "wordpressPostId": "5182",
+      "sourceUrl": "https://vnxtech.vn/mainboard-msi-b760m-gaming-plus-wf-ddr5/",
+      "payload": {
+        "name": "Mainboard MSI B760M GAMING PLUS WF DDR5",
+        "slug": "mainboard-msi-b760m-gaming-plus-wf-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtn00840uodjtakktec"
+    },
+    {
+      "sourceStt": 296,
+      "wordpressPostId": "5189",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-prime-b760m-k-d4/",
+      "payload": {
+        "name": "Mainboard Asus PRIME B760M-K D4",
+        "slug": "mainboard-asus-prime-b760m-k-d4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdto00850uod7kspmh98"
+    },
+    {
+      "sourceStt": 297,
+      "wordpressPostId": "5196",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-prime-b760m-a-d4/",
+      "payload": {
+        "name": "Mainboard Asus PRIME B760M-A D4",
+        "slug": "mainboard-asus-prime-b760m-a-d4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtp00860uod62okss5z"
+    },
+    {
+      "sourceStt": 298,
+      "wordpressPostId": "5202",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-prime-b760m-a-wifi-d4/",
+      "payload": {
+        "name": "Mainboard Asus PRIME B760M-A WIFI D4",
+        "slug": "mainboard-asus-prime-b760m-a-wifi-d4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtq00870uod5jlnas0t"
+    },
+    {
+      "sourceStt": 299,
+      "wordpressPostId": "5228",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-dc15250-i5-1334u-16gb-512gb-15-6-fhd-touchscreen-win11-carbon-black-nk/",
+      "payload": {
+        "name": "Laptop Dell DC15250 i5-1334U / 16GB / 512GB / 15.6 FHD/ TOUCHSCREEN / WIN11 / CARBON BLACK (NK)",
+        "slug": "laptop-dell-dc15250-i5-1334u-16gb-512gb-15-6-fhd-touchscreen-win11-carbon-black-nk",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdts00880uodvvcvb03w"
+    },
+    {
+      "sourceStt": 300,
+      "wordpressPostId": "5234",
+      "sourceUrl": "https://vnxtech.vn/laptop-gigabyte-gaming-a16-cvhi3vn893sh-intel-core-i7-13620h-rtx-5060-8gb-gddr7-16-inch-fhd-16gb-512gb-windows-11-home-sl-den/",
+      "payload": {
+        "name": "Laptop Gigabyte Gaming A16 CVHI3VN893SH (Intel Core i7-13620H | RTX 5060 8GB GDDR7 | 16 inch FHD+ | 16GB | 512GB | Windows 11 Home SL | Đen)",
+        "slug": "laptop-gigabyte-gaming-a16-cvhi3vn893sh-intel-core-i7-13620h-rtx-5060-8gb-gddr7-16-inch-fhd-16gb-512gb-windows-11-home-sl-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtt00890uodife8lmtr"
+    },
+    {
+      "sourceStt": 301,
+      "wordpressPostId": "5242",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-inspiron-14-5440-core-7-150u-16gb-ram-1tb-ssd-14-0-inch-fhd-win11-office-hs21-blue/",
+      "payload": {
+        "name": "Laptop Dell Inspiron 14 5440 (Core 7 150U/16GB RAM/1TB SSD/14.0 inch FHD+/Win11/Office HS21/Blue)",
+        "slug": "laptop-dell-inspiron-14-5440-core-7-150u-16gb-ram-1tb-ssd-14-0-inch-fhd-win11-office-hs21-blue",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtu008a0uodmi3guvpk"
+    },
+    {
+      "sourceStt": 302,
+      "wordpressPostId": "5250",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-inspiron-3530-i5-1334u-16gb-512gb-15-6-fhd-touchscreen-win11-black/",
+      "payload": {
+        "name": "Laptop Dell Inspiron 3530 i5-1334U / 16GB / 512GB / 15.6 FHD/ TOUCHSCREEN / WIN11 / BLACK",
+        "slug": "laptop-dell-inspiron-3530-i5-1334u-16gb-512gb-15-6-fhd-touchscreen-win11-black",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtv008b0uodki5yf0z6"
+    },
+    {
+      "sourceStt": 303,
+      "wordpressPostId": "5257",
+      "sourceUrl": "https://vnxtech.vn/laptop-hp-15-fd0133wm-core-i3-1315u-8gb-ram-256gb-ssd-15-6-inch-fhd-windows-11-silver/",
+      "payload": {
+        "name": "Laptop HP 15-FD0133WM (Core i3-1315U, 8GB RAM, 256GB SSD, 15.6 inch FHD, Windows 11, Silver",
+        "slug": "laptop-hp-15-fd0133wm-core-i3-1315u-8gb-ram-256gb-ssd-15-6-inch-fhd-windows-11-silver",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtw008c0uodf8rtdvhk"
+    },
+    {
+      "sourceStt": 304,
+      "wordpressPostId": "5270",
+      "sourceUrl": "https://vnxtech.vn/ram-kingbank-8gb-3200-kjib-ddr4-u-dimm-intel/",
+      "payload": {
+        "name": "Ram Kingbank 8GB 3200 KJIB DDR4 U-DIMM INTEL",
+        "slug": "ram-kingbank-8gb-3200-kjib-ddr4-u-dimm-intel",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtx008d0uodw1zil2pg"
+    },
+    {
+      "sourceStt": 305,
+      "wordpressPostId": "5272",
+      "sourceUrl": "https://vnxtech.vn/ram-desktop-hiksemi-hiker-16gb-ddr4-bus-3200mhz-hsc416u32z1-16g/",
+      "payload": {
+        "name": "RAM Desktop Hiksemi Hiker 16GB DDR4 Bus 3200MHz (HSC416U32Z1-16G",
+        "slug": "ram-desktop-hiksemi-hiker-16gb-ddr4-bus-3200mhz-hsc416u32z1-16g",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdtz008e0uodj4wbjth8"
+    },
+    {
+      "sourceStt": 306,
+      "wordpressPostId": "5275",
+      "sourceUrl": "https://vnxtech.vn/ram-desktop-hiksemi-armor-16gb-ddr4-bus-3200mhz/",
+      "payload": {
+        "name": "Ram Desktop Hiksemi Armor 16GB DDR4 bus 3200Mhz",
+        "slug": "ram-desktop-hiksemi-armor-16gb-ddr4-bus-3200mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu0008f0uod4ypqlasf"
+    },
+    {
+      "sourceStt": 307,
+      "wordpressPostId": "5282",
+      "sourceUrl": "https://vnxtech.vn/ram-desktop-hiksemi-future-16gb-ddr4-bus-3200mhz-black-hsc416u32c2/",
+      "payload": {
+        "name": "Ram Desktop Hiksemi Future 16GB DDR4 bus 3200Mhz Black (HSC416U32C2)",
+        "slug": "ram-desktop-hiksemi-future-16gb-ddr4-bus-3200mhz-black-hsc416u32c2",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu1008g0uodfmyzilvb"
+    },
+    {
+      "sourceStt": 308,
+      "wordpressPostId": "5286",
+      "sourceUrl": "https://vnxtech.vn/ram-desktop-corsair-vengeance-lpx-16gb-ddr4-3200mhz-cmk16gx4m1e3200c16/",
+      "payload": {
+        "name": "Ram Desktop Corsair Vengeance LPX 16GB DDR4 3200MHz (CMK16GX4M1E3200C16)",
+        "slug": "ram-desktop-corsair-vengeance-lpx-16gb-ddr4-3200mhz-cmk16gx4m1e3200c16",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu2008h0uodwmkssob2"
+    },
+    {
+      "sourceStt": 309,
+      "wordpressPostId": "5291",
+      "sourceUrl": "https://vnxtech.vn/ssd-bestoss-256gb-gm228-pcie-nvme-gen3x4/",
+      "payload": {
+        "name": "SSD Bestoss 256GB GM228 PCIe NVMe Gen3x4",
+        "slug": "ssd-bestoss-256gb-gm228-pcie-nvme-gen3x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu3008i0uod06dcw7lt"
+    },
+    {
+      "sourceStt": 310,
+      "wordpressPostId": "5295",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-hiksemi-wave-256gb-m-2-2280-pcie-gen3x4/",
+      "payload": {
+        "name": "Ổ Cứng SSD Hiksemi Wave 256GB – M.2 2280 PCIe Gen3x4",
+        "slug": "o-cung-ssd-hiksemi-wave-256gb-m-2-2280-pcie-gen3x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu5008j0uodn7hiiefa"
+    },
+    {
+      "sourceStt": 311,
+      "wordpressPostId": "5299",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-gigabyte-m2-2280-256gb-nvme-pci-express-3-0-x4-gp-gsm2ne3256gntd/",
+      "payload": {
+        "name": "Ổ Cứng SSD Gigabyte M2 2280 256GB NVMe PCI-Express 3.0 x4 (GP-GSM2NE3256GNTD)",
+        "slug": "o-cung-ssd-gigabyte-m2-2280-256gb-nvme-pci-express-3-0-x4-gp-gsm2ne3256gntd",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu6008k0uods6dk8x6i"
+    },
+    {
+      "sourceStt": 312,
+      "wordpressPostId": "5306",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-patriot-256gb-p300-m-2-2280-nvme-gen-3x4-p300p256gm28/",
+      "payload": {
+        "name": "Ổ Cứng SSD Patriot 256GB P300 M.2 2280 NVMe Gen 3x4 - P300P256GM28",
+        "slug": "o-cung-ssd-patriot-256gb-p300-m-2-2280-nvme-gen-3x4-p300p256gm28",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu7008l0uodd06vpfhr"
+    },
+    {
+      "sourceStt": 313,
+      "wordpressPostId": "5312",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-lexar-m2-256gb-nvme-gen3x4-lnm620x256g-rnnng/",
+      "payload": {
+        "name": "Ổ Cứng SSD Lexar M2 256GB NVMe Gen3x4 (LNM620X256G-RNNNG)",
+        "slug": "o-cung-ssd-lexar-m2-256gb-nvme-gen3x4-lnm620x256g-rnnng",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu8008m0uody96u6p1p"
+    },
+    {
+      "sourceStt": 314,
+      "wordpressPostId": "5317",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-kingmax-m2-256gb-nvme-gen-34-pq3480/",
+      "payload": {
+        "name": "Ổ Cứng SSD Kingmax M2 256GB (NVMe GEN 3*4) PQ3480",
+        "slug": "o-cung-ssd-kingmax-m2-256gb-nvme-gen-34-pq3480",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdu9008n0uodchs4gpzl"
+    },
+    {
+      "sourceStt": 315,
+      "wordpressPostId": "5320",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-b760m-ayw-wifi-ddr4/",
+      "payload": {
+        "name": "Mainboard Asus B760M-AYW WIFI DDR4",
+        "slug": "mainboard-asus-b760m-ayw-wifi-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdua008o0uod3rv0we1s"
+    },
+    {
+      "sourceStt": 316,
+      "wordpressPostId": "5326",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-tuf-gaming-b760m-plus-ii-ddr5/",
+      "payload": {
+        "name": "Mainboard Asus TUF Gaming B760M-PLUS II DDR5",
+        "slug": "mainboard-asus-tuf-gaming-b760m-plus-ii-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdub008p0uodovduj7sy"
+    },
+    {
+      "sourceStt": 317,
+      "wordpressPostId": "5332",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-prime-z790-p-csm-ddr5/",
+      "payload": {
+        "name": "Mainboard Asus Prime Z790-P-CSM DDR5",
+        "slug": "mainboard-asus-prime-z790-p-csm-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduc008q0uodk0f5g6af"
+    },
+    {
+      "sourceStt": 318,
+      "wordpressPostId": "5340",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-gaming-plus-wifi-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M GAMING PLUS WIFI DDR5",
+        "slug": "mainboard-gigabyte-b760m-gaming-plus-wifi-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdud008r0uodwr1fceek"
+    },
+    {
+      "sourceStt": 319,
+      "wordpressPostId": "5345",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-ds3h-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M DS3H DDR5",
+        "slug": "mainboard-gigabyte-b760m-ds3h-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduf008s0uodpilv6c8i"
+    },
+    {
+      "sourceStt": 320,
+      "wordpressPostId": "5355",
+      "sourceUrl": "https://vnxtech.vn/vo-case-xigmatek-gaming-cubi-m-black-no-fan_en42775-matx-case-be-ca-mau-den/",
+      "payload": {
+        "name": "Vỏ Case Xigmatek Gaming Cubi M Black (No Fan)_EN42775 (MATX, Case Bể Cá Màu Đen)",
+        "slug": "vo-case-xigmatek-gaming-cubi-m-black-no-fan_en42775-matx-case-be-ca-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdug008t0uody2pkhoz8"
+    },
+    {
+      "sourceStt": 321,
+      "wordpressPostId": "5363",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-cloud-m-dgt-no-fan_en49859-m-atx-case-2-mat-kinh-mau-den/",
+      "payload": {
+        "name": "Case Xigmatek Cloud M DGT (No Fan)_EN49859 (M-ATX, Case 2 Mặt Kính, Màu Đen)",
+        "slug": "case-xigmatek-cloud-m-dgt-no-fan_en49859-m-atx-case-2-mat-kinh-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduh008u0uodvtpb8g0v"
+    },
+    {
+      "sourceStt": 322,
+      "wordpressPostId": "5371",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-cloud-m-dgt-arctic-no-fan_en49866-m-atx-case-2-mat-kinh-mau-trang/",
+      "payload": {
+        "name": "Case Xigmatek Cloud M DGT Arctic (No Fan)_EN49866 (M-ATX, Case 2 Mặt Kính, Màu Trắng)",
+        "slug": "case-xigmatek-cloud-m-dgt-arctic-no-fan_en49866-m-atx-case-2-mat-kinh-mau-trang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdui008v0uodqxh2ucsi"
+    },
+    {
+      "sourceStt": 323,
+      "wordpressPostId": "5379",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-gaming-pano-m-nano-3if_en49347-matx-case-be-ca-mau-den/",
+      "payload": {
+        "name": "Case Xigmatek Gaming Pano M Nano 3IF_EN49347 (MATX, Case Bể Cá Màu Đen )",
+        "slug": "case-xigmatek-gaming-pano-m-nano-3if_en49347-matx-case-be-ca-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduj008w0uod709rxwbp"
+    },
+    {
+      "sourceStt": 324,
+      "wordpressPostId": "5388",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-view-ii-3f-3-fan-_en49187-m-atx-san-3-fan-rgb-mau-den/",
+      "payload": {
+        "name": "Case Xigmatek View II 3F (3 Fan) _EN49187 (M-ATX, Sẵn 3 Fan RGB, Màu Đen )",
+        "slug": "case-xigmatek-view-ii-3f-3-fan-_en49187-m-atx-san-3-fan-rgb-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdul008x0uod8mxtbhdb"
+    },
+    {
+      "sourceStt": 325,
+      "wordpressPostId": "5397",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-pro-mp251-e14l-24-5-fhd-ips-144hz-1ms/",
+      "payload": {
+        "name": "Màn Hình LCD MSI PRO MP251 E14L (24.5” / FHD / IPS / 144Hz / 1ms)",
+        "slug": "man-hinh-lcd-msi-pro-mp251-e14l-24-5-fhd-ips-144hz-1ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdum008y0uod9wyc8dti"
+    },
+    {
+      "sourceStt": 326,
+      "wordpressPostId": "5404",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-pro-mp273l-e14-27-inch-ips-fhd-144hz-1ms/",
+      "payload": {
+        "name": "Màn Hình LCD MSI PRO MP273L E14 (27 inch - IPS - FHD - 144Hz - 1ms)",
+        "slug": "man-hinh-lcd-msi-pro-mp273l-e14-27-inch-ips-fhd-144hz-1ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdun008z0uodtzzfzj5j"
+    },
+    {
+      "sourceStt": 327,
+      "wordpressPostId": "5411",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-g275l-e1427-inch-fhd-ips-144h-1ms-hdmi-dp/",
+      "payload": {
+        "name": "Màn Hình LCD MSI G275L E14(27 inch / FHD/ IPS / 144H  / 1Ms / HDMI / DP)",
+        "slug": "man-hinh-lcd-msi-g275l-e1427-inch-fhd-ips-144h-1ms-hdmi-dp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduo00900uodw8m4y5rh"
+    },
+    {
+      "sourceStt": 328,
+      "wordpressPostId": "5418",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-tuf-gaming-b760m-e-ddr4/",
+      "payload": {
+        "name": "Mainboard Asus TUF GAMING B760M-E DDR4",
+        "slug": "mainboard-asus-tuf-gaming-b760m-e-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdup00910uodkfrszim4"
+    },
+    {
+      "sourceStt": 329,
+      "wordpressPostId": "5426",
+      "sourceUrl": "https://vnxtech.vn/mainboard-asus-tuf-gaming-b760m-plus-wf-ii-ddr5/",
+      "payload": {
+        "name": "Mainboard Asus TUF GAMING B760M PLUS WF II DDR5",
+        "slug": "mainboard-asus-tuf-gaming-b760m-plus-wf-ii-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduq00920uodahxl65bj"
+    },
+    {
+      "sourceStt": 330,
+      "wordpressPostId": "5433",
+      "sourceUrl": "https://vnxtech.vn/ram-corsair-16gb-6000mhz-ddr5-vengeance-rgb-grey-heatspreadercmh16gx5m1e6000z36/",
+      "payload": {
+        "name": "Ram Corsair 16GB 6000Mhz DDR5 Vengeance RGB Grey Heatspreader(CMH16GX5M1E6000Z36)",
+        "slug": "ram-corsair-16gb-6000mhz-ddr5-vengeance-rgb-grey-heatspreadercmh16gx5m1e6000z36",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdus00930uod2g0he0cr"
+    },
+    {
+      "sourceStt": 331,
+      "wordpressPostId": "5439",
+      "sourceUrl": "https://vnxtech.vn/ram-corsair-32gb-6000mhz-2x16gb-ddr5-vengeance-rgb-black-heatspreadercmh32gx5m2e6000c36/",
+      "payload": {
+        "name": "Ram Corsair 32GB 6000Mhz (2x16GB) DDR5 Vengeance RGB Black Heatspreader(CMH32GX5M2E6000C36)",
+        "slug": "ram-corsair-32gb-6000mhz-2x16gb-ddr5-vengeance-rgb-black-heatspreadercmh32gx5m2e6000c36",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdut00940uodkppdi2uq"
+    },
+    {
+      "sourceStt": 332,
+      "wordpressPostId": "5440",
+      "sourceUrl": "https://vnxtech.vn/ram-corsair-32gb-6000mhz-2x16gb-ddr5-vengeance-rgb-white-heatspreadercmh32gx5m2e6000c36w/",
+      "payload": {
+        "name": "Ram Corsair 32GB 6000Mhz (2x16GB) DDR5 Vengeance RGB White Heatspreader(CMH32GX5M2E6000C36W)",
+        "slug": "ram-corsair-32gb-6000mhz-2x16gb-ddr5-vengeance-rgb-white-heatspreadercmh32gx5m2e6000c36w",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduu00950uoder7xk1yu"
+    },
+    {
+      "sourceStt": 333,
+      "wordpressPostId": "5444",
+      "sourceUrl": "https://vnxtech.vn/ram-kingston-8gb-3200mhz-fury-beast-black-ddr4-kf432c16bb-8/",
+      "payload": {
+        "name": "RAM Kingston 8GB 3200Mhz FURY Beast Black DDR4 (KF432C16BB/8)",
+        "slug": "ram-kingston-8gb-3200mhz-fury-beast-black-ddr4-kf432c16bb-8",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduv00960uod9hs3l4cv"
+    },
+    {
+      "sourceStt": 334,
+      "wordpressPostId": "5448",
+      "sourceUrl": "https://vnxtech.vn/ram-kingston-16gb-3200mhz-fury-beast-black-ddr4-kf432c16bb-16/",
+      "payload": {
+        "name": "RAM Kingston 16GB 3200Mhz FURY Beast Black DDR4 (KF432C16BB/16)",
+        "slug": "ram-kingston-16gb-3200mhz-fury-beast-black-ddr4-kf432c16bb-16",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduw00970uodl88s73lo"
+    },
+    {
+      "sourceStt": 335,
+      "wordpressPostId": "5454",
+      "sourceUrl": "https://vnxtech.vn/ssd-lexar-500gb-nm610-m-2-pcie-gen3-x4-nvme-lnm610-500rb/",
+      "payload": {
+        "name": "SSD Lexar 500GB NM610 M.2 PCIe Gen3 x4 NVMe( LNM610-500RB)",
+        "slug": "ssd-lexar-500gb-nm610-m-2-pcie-gen3-x4-nvme-lnm610-500rb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdux00980uoddy0wkn77"
+    },
+    {
+      "sourceStt": 336,
+      "wordpressPostId": "5458",
+      "sourceUrl": "https://vnxtech.vn/ssd-lexar-m2-500gb-nm710-nvme-pcie-gen4x4/",
+      "payload": {
+        "name": "SSD Lexar M2 500GB NM710 NVMe PCIe Gen4x4",
+        "slug": "ssd-lexar-m2-500gb-nm710-nvme-pcie-gen4x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduy00990uodr1bk253m"
+    },
+    {
+      "sourceStt": 337,
+      "wordpressPostId": "5463",
+      "sourceUrl": "https://vnxtech.vn/ssd-lexar-m2-500gb-nq710-nvme-pcie-gen4x4/",
+      "payload": {
+        "name": "SSD Lexar M2 500GB NQ710 NVMe PCIe Gen4x4",
+        "slug": "ssd-lexar-m2-500gb-nq710-nvme-pcie-gen4x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrduz009a0uodrxod9vi0"
+    },
+    {
+      "sourceStt": 338,
+      "wordpressPostId": "5469",
+      "sourceUrl": "https://vnxtech.vn/ssd-patriot-512gb-p300-nvme-gen34-m-2-2280/",
+      "payload": {
+        "name": "SSD Patriot 512GB P300 NVMe Gen3*4  M.2 2280",
+        "slug": "ssd-patriot-512gb-p300-nvme-gen34-m-2-2280",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv0009b0uod1rzu2rpx"
+    },
+    {
+      "sourceStt": 339,
+      "wordpressPostId": "5473",
+      "sourceUrl": "https://vnxtech.vn/ssd-hiksemi-wave-512gb-m-2-2280-pcie-3-0-nvme/",
+      "payload": {
+        "name": "SSD Hiksemi Wave 512GB M.2 2280 PCIe 3.0 NVMe",
+        "slug": "ssd-hiksemi-wave-512gb-m-2-2280-pcie-3-0-nvme",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv2009c0uodfp8k6vh5"
+    },
+    {
+      "sourceStt": 340,
+      "wordpressPostId": "5478",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-pano-m-no-fan_-en46193-micro-atx-mini-itx-case-be-ca-mau-den/",
+      "payload": {
+        "name": "Case Xigmatek Pano M (No Fan)_ EN46193 (Micro-ATX, Mini ITX ,Case Bể Cá Màu Đen)",
+        "slug": "case-xigmatek-pano-m-no-fan_-en46193-micro-atx-mini-itx-case-be-ca-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv3009d0uodjvxdswm8"
+    },
+    {
+      "sourceStt": 341,
+      "wordpressPostId": "5483",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-alphard-m-3if-3-fan_en48814-matx-mid-tower-3-fan-vo-cuc-mau-den/",
+      "payload": {
+        "name": "Case Xigmatek Alphard M 3IF (3 Fan)_EN48814 (mATX/Mid Tower/3 Fan Vô Cực) Màu Đen",
+        "slug": "case-xigmatek-alphard-m-3if-3-fan_en48814-matx-mid-tower-3-fan-vo-cuc-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv4009e0uodddvoydxk"
+    },
+    {
+      "sourceStt": 342,
+      "wordpressPostId": "5493",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-pura-ms-no-fan_en48487-matx-mau-den-kinh-cuong-luc/",
+      "payload": {
+        "name": "Case Xigmatek Pura MS (No Fan)_EN48487 (MATX, Màu Đen, Kính Cường Lực)",
+        "slug": "case-xigmatek-pura-ms-no-fan_en48487-matx-mau-den-kinh-cuong-luc",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv5009f0uoda329gaf2"
+    },
+    {
+      "sourceStt": 343,
+      "wordpressPostId": "5499",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-pura-ml-no-fan_en48463-matx-mau-den-kinh-cuong-luc/",
+      "payload": {
+        "name": "Case Xigmatek Pura ML (No Fan)_EN48463 (MATX, Màu Đen, Kính Cường Lực)",
+        "slug": "case-xigmatek-pura-ml-no-fan_en48463-matx-mau-den-kinh-cuong-luc",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv6009g0uodg7zryokl"
+    },
+    {
+      "sourceStt": 344,
+      "wordpressPostId": "5505",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-blast-m-no-fan_en46179-micro-atx-mini-itx-mau-den/",
+      "payload": {
+        "name": "Case Xigmatek Blast M (No Fan)_EN46179 (Micro-ATX, mini ITX ) - Màu Đen",
+        "slug": "case-xigmatek-blast-m-no-fan_en46179-micro-atx-mini-itx-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv7009h0uodxrjnks6p"
+    },
+    {
+      "sourceStt": 345,
+      "wordpressPostId": "5510",
+      "sourceUrl": "https://vnxtech.vn/case-xigmatek-meta-no-fan_en45004-e-atx-atx-micro-atx-itx-mau-den/",
+      "payload": {
+        "name": "Case Xigmatek Meta (No Fan)_EN45004 (E-ATX, ATX, Micro-ATX, ITX)- Màu Đen",
+        "slug": "case-xigmatek-meta-no-fan_en45004-e-atx-atx-micro-atx-itx-mau-den",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv8009i0uodpoxzym5e"
+    },
+    {
+      "sourceStt": 346,
+      "wordpressPostId": "5523",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-245f-x24-fhd-rapid-ips-240hz-0-5ms/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 245F X24 (FHD/Rapid IPS/240Hz/0.5ms)",
+        "slug": "man-hinh-lcd-msi-mag-245f-x24-fhd-rapid-ips-240hz-0-5ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdv9009j0uodel9la1zt"
+    },
+    {
+      "sourceStt": 347,
+      "wordpressPostId": "5530",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-255f-e20-24-5-fhd-ips-200hz-0-5ms/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 255F E20 (24.5” / FHD / IPS / 200Hz / 0.5ms)",
+        "slug": "man-hinh-lcd-msi-mag-255f-e20-24-5-fhd-ips-200hz-0-5ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdva009k0uod0bhaf8se"
+    },
+    {
+      "sourceStt": 348,
+      "wordpressPostId": "5531",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-255xf-24-5-fhd-ips-300hz-0-5ms/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 255XF (24.5” / FHD / IPS / 300Hz / 0.5ms)",
+        "slug": "man-hinh-lcd-msi-mag-255xf-24-5-fhd-ips-300hz-0-5ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvb009l0uodbk3wltho"
+    },
+    {
+      "sourceStt": 349,
+      "wordpressPostId": "5536",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-274f-27-fhd-ips-200hz-0-5ms-g-sync-phang/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 274F (27” / FHD / IPS / 200Hz / 0.5ms / G-Sync / Phẳng)",
+        "slug": "man-hinh-lcd-msi-mag-274f-27-fhd-ips-200hz-0-5ms-g-sync-phang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvd009m0uodllxm95qt"
+    },
+    {
+      "sourceStt": 350,
+      "wordpressPostId": "5541",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-275cf-x24-27-fhd-va-240hz-0-5ms-cong/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 275CF X24( 27” / FHD / VA / 240Hz / 0.5ms / Cong)",
+        "slug": "man-hinh-lcd-msi-mag-275cf-x24-27-fhd-va-240hz-0-5ms-cong",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdve009n0uodtu0iqdul"
+    },
+    {
+      "sourceStt": 351,
+      "wordpressPostId": "5549",
+      "sourceUrl": "https://vnxtech.vn/ssd-adata-512gb-legend-710-nvme-m-2-pcie-gen-3x4/",
+      "payload": {
+        "name": "SSD Adata 512GB Legend 710 NVMe M.2 PCIe Gen 3x4",
+        "slug": "ssd-adata-512gb-legend-710-nvme-m-2-pcie-gen-3x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvf009o0uod3fno561p"
+    },
+    {
+      "sourceStt": 352,
+      "wordpressPostId": "5554",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-kingmax-512gb-m2-nvme-gen-34-pq3480/",
+      "payload": {
+        "name": "Ổ Cứng SSD Kingmax 512GB M2 (NVMe GEN 3*4) ( PQ3480)",
+        "slug": "o-cung-ssd-kingmax-512gb-m2-nvme-gen-34-pq3480",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvg009p0uodkjcehfpg"
+    },
+    {
+      "sourceStt": 353,
+      "wordpressPostId": "5558",
+      "sourceUrl": "https://vnxtech.vn/ssd-corsair-1tb-mp600-core-xt-gen4-pcle-x4-mvme/",
+      "payload": {
+        "name": "SSD Corsair 1TB MP600 Core XT Gen4 PCLe X4 MVMe",
+        "slug": "ssd-corsair-1tb-mp600-core-xt-gen4-pcle-x4-mvme",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvh009q0uodw2oa3w68"
+    },
+    {
+      "sourceStt": 354,
+      "wordpressPostId": "5562",
+      "sourceUrl": "https://vnxtech.vn/ssd-adata-1tb-legend-860-nvme-m-2-pcle-gen-4x4-6-000mbs-5-000mbs/",
+      "payload": {
+        "name": "SSD Adata 1TB Legend 860 NVME M.2 PCle Gen 4x4 (6.000MBS/5.000MBS)",
+        "slug": "ssd-adata-1tb-legend-860-nvme-m-2-pcle-gen-4x4-6-000mbs-5-000mbs",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvi009r0uodc0jyetil"
+    },
+    {
+      "sourceStt": 355,
+      "wordpressPostId": "5570",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-lexar-m2-1tb-nq780-nvme-pcie-gen4-x4/",
+      "payload": {
+        "name": "Ổ Cứng SSD Lexar M2 1TB NQ780 Nvme PCIE Gen4 x4",
+        "slug": "o-cung-ssd-lexar-m2-1tb-nq780-nvme-pcie-gen4-x4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvj009s0uodfzlx2yxb"
+    },
+    {
+      "sourceStt": 356,
+      "wordpressPostId": "5574",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-x-power-iii-550-500w-230v_en45983/",
+      "payload": {
+        "name": "Nguồn Xigmatek X-Power III 550 (500W, 230V)_EN45983",
+        "slug": "nguon-xigmatek-x-power-iii-550-500w-230v_en45983",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvl009t0uod84m0oog0"
+    },
+    {
+      "sourceStt": 357,
+      "wordpressPostId": "5579",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-x-power-iii-650-600w-230v_en45990/",
+      "payload": {
+        "name": "Nguồn Xigmatek X-Power III 650 (600W, 230V)_EN45990",
+        "slug": "nguon-xigmatek-x-power-iii-650-600w-230v_en45990",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvm009u0uod884t1unn"
+    },
+    {
+      "sourceStt": 358,
+      "wordpressPostId": "5585",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-hyper-h750-700w-80plus-bronze-en48555/",
+      "payload": {
+        "name": "Nguồn Xigmatek Hyper H750 (700W, 80Plus Bronze) - EN48555",
+        "slug": "nguon-xigmatek-hyper-h750-700w-80plus-bronze-en48555",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvn009v0uodj84d5gog"
+    },
+    {
+      "sourceStt": 359,
+      "wordpressPostId": "5590",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-thor-t650-v3-650w-80plus-bronze-pcie-gen-5-1-atx-3-1_en45998/",
+      "payload": {
+        "name": "Nguồn Xigmatek Thor T650 V3 (650W, 80Plus Bronze) (PCIE Gen 5.1, ATX 3.1)_EN45998",
+        "slug": "nguon-xigmatek-thor-t650-v3-650w-80plus-bronze-pcie-gen-5-1-atx-3-1_en45998",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvo009w0uod5f3eaw57"
+    },
+    {
+      "sourceStt": 360,
+      "wordpressPostId": "5594",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-thor-t750-v3-750w-80plus-bronze-pcie-gen-5-1-atx-3-1-_en43130/",
+      "payload": {
+        "name": "Nguồn Xigmatek Thor T750 V3 (750W, 80Plus Bronze) (PCIE Gen 5.1, ATX 3.1) _EN43130",
+        "slug": "nguon-xigmatek-thor-t750-v3-750w-80plus-bronze-pcie-gen-5-1-atx-3-1-_en43130",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvp009x0uodbo3zz7e1"
+    },
+    {
+      "sourceStt": 361,
+      "wordpressPostId": "5602",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-14-dc14250-core-7-150u-16gd5-512gb-2gd6_mx570a-14-w11sl-office-bac-f0ftk7/",
+      "payload": {
+        "name": "Laptop Dell 14 DC14250 Core 7-150U/16GD5/512GB",
+        "slug": "laptop-dell-14-dc14250-core-7-150u-16gd5-512gb-2gd6_mx570a-14-w11sl-office-bac-f0ftk7",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvq009y0uodhvn9ztxt"
+    },
+    {
+      "sourceStt": 362,
+      "wordpressPostId": "5608",
+      "sourceUrl": "https://vnxtech.vn/laptop-moi-dell-latitude-3340-i3-1315u-8gb-256gb-13-3fhd-uhd-graphics-w11-pro-titan-gray-nk/",
+      "payload": {
+        "name": "Laptop Mới Dell Latitude 3340 i3-1315U /8GB / 256GB / 13.3FHD UHD /Graphics W11 Pro /Titan Gray (NK)",
+        "slug": "laptop-moi-dell-latitude-3340-i3-1315u-8gb-256gb-13-3fhd-uhd-graphics-w11-pro-titan-gray-nk",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvs009z0uod3i7f4h8s"
+    },
+    {
+      "sourceStt": 363,
+      "wordpressPostId": "5614",
+      "sourceUrl": "https://vnxtech.vn/laptop-moi-dell-16-dc16251-i5-120u-8gb-512gb-ssd-16inch-touchscreen-w-11-silver-nk/",
+      "payload": {
+        "name": "Laptop Mới Dell 16 DC16251 i5-120U / 8GB / 512GB SSD / 16Inch / TOUCHSCREEN W 11 / SILVER (NK)",
+        "slug": "laptop-moi-dell-16-dc16251-i5-120u-8gb-512gb-ssd-16inch-touchscreen-w-11-silver-nk",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvt00a00uodtx952mgx"
+    },
+    {
+      "sourceStt": 364,
+      "wordpressPostId": "5620",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-14-dc14250-core-5-120u-16gd5-1tb-14-ips-300nits-4c54w-w11sloffice/",
+      "payload": {
+        "name": "Laptop Dell 14 DC14250 Core 5-120U/16GD5/1TB",
+        "slug": "laptop-dell-14-dc14250-core-5-120u-16gd5-1tb-14-ips-300nits-4c54w-w11sloffice",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvw00a10uodez3so79x"
+    },
+    {
+      "sourceStt": 365,
+      "wordpressPostId": "5627",
+      "sourceUrl": "https://vnxtech.vn/laptop-moi-dell-pro-15-essential-pv15250-i7-1355u-8gb-512gb-15-6-ubuntu-black/",
+      "payload": {
+        "name": "Laptop Mới Dell Pro 15 Essential PV15250 i7-1355U/8GB/512GB 15.6/ Ubuntu Black",
+        "slug": "laptop-moi-dell-pro-15-essential-pv15250-i7-1355u-8gb-512gb-15-6-ubuntu-black",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvx00a20uodr4umywt7"
+    },
+    {
+      "sourceStt": 366,
+      "wordpressPostId": "5645",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-275qf-e20-27-2k-wqhd-ips-200hz-0-5ms-phang/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 275QF E20 (27” / 2K / WQHD / IPS / 200Hz / 0.5ms / Phẳng)",
+        "slug": "man-hinh-lcd-msi-mag-275qf-e20-27-2k-wqhd-ips-200hz-0-5ms-phang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdvy00a30uodi6887wfq"
+    },
+    {
+      "sourceStt": 367,
+      "wordpressPostId": "5651",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-32c6x-32-fhd-va-250hz-cong/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 32C6X (32” / FHD / VA / 250Hz / Cong)",
+        "slug": "man-hinh-lcd-msi-mag-32c6x-32-fhd-va-250hz-cong",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw000a40uoduuxo5ivp"
+    },
+    {
+      "sourceStt": 368,
+      "wordpressPostId": "5657",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-32cq6f-32-2k-va-180hz-0-5ms-cong/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 32CQ6F (32” / 2K / VA / 180Hz / 0.5ms / Cong)",
+        "slug": "man-hinh-lcd-msi-mag-32cq6f-32-2k-va-180hz-0-5ms-cong",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw000a50uodfkm9vrvg"
+    },
+    {
+      "sourceStt": 369,
+      "wordpressPostId": "5664",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-mag-342cqr-e2-va-uwqhd-180hz-curve-1500r/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MAG 342CQR E2 (VA /UWQHD 180Hz Curve 1500R)",
+        "slug": "man-hinh-lcd-msi-mag-342cqr-e2-va-uwqhd-180hz-curve-1500r",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw100a60uod32ngg6pi"
+    },
+    {
+      "sourceStt": 370,
+      "wordpressPostId": "5670",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-msi-md-342cqpw-34-ultrawide-uwqhd-va-120hz-1-ms/",
+      "payload": {
+        "name": "Màn Hình LCD MSI MD 342CQPW 34\" (UltraWide /UWQHD/ VA/ 120Hz/ 1 ms)",
+        "slug": "man-hinh-lcd-msi-md-342cqpw-34-ultrawide-uwqhd-va-120hz-1-ms",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw200a70uod0uw4xi4u"
+    },
+    {
+      "sourceStt": 371,
+      "wordpressPostId": "5686",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-kingston-1000gb-gen-4x4-nvme-pcie-snv3s-1000g/",
+      "payload": {
+        "name": "Ổ Cứng SSD Kingston 1000GB Gen 4x4 NVMe PCIe (SNV3S/1000G)",
+        "slug": "o-cung-ssd-kingston-1000gb-gen-4x4-nvme-pcie-snv3s-1000g",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw300a80uod455r2sh4"
+    },
+    {
+      "sourceStt": 372,
+      "wordpressPostId": "5690",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-samsung-980-500gb-m-2-nvme-pcie-gen-3-0-x4-mz-v8v500bw/",
+      "payload": {
+        "name": "Ổ Cứng SSD Samsung 980 500GB M.2 NVMe PCIe Gen 3.0 x4 MZ-V8V500BW",
+        "slug": "o-cung-ssd-samsung-980-500gb-m-2-nvme-pcie-gen-3-0-x4-mz-v8v500bw",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw400a90uodrg9tpeoa"
+    },
+    {
+      "sourceStt": 373,
+      "wordpressPostId": "5693",
+      "sourceUrl": "https://vnxtech.vn/o-cung-ssd-samsung-1tb-870-evo-mz-77e1t0bw/",
+      "payload": {
+        "name": "Ổ Cứng SSD Samsung 1TB - 870 EVO ( MZ-77E1T0BW )",
+        "slug": "o-cung-ssd-samsung-1tb-870-evo-mz-77e1t0bw",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw500aa0uodypqnskzv"
+    },
+    {
+      "sourceStt": 374,
+      "wordpressPostId": "5701",
+      "sourceUrl": "https://vnxtech.vn/mainboard-gigabyte-b760m-ds3h-ax-ddr5/",
+      "payload": {
+        "name": "Mainboard Gigabyte B760M DS3H AX DDR5",
+        "slug": "mainboard-gigabyte-b760m-ds3h-ax-ddr5",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw600ab0uod524aag4e"
+    },
+    {
+      "sourceStt": 375,
+      "wordpressPostId": "5706",
+      "sourceUrl": "https://vnxtech.vn/mainboard-colorful-ch510m-k-m-2-v21-ddr4/",
+      "payload": {
+        "name": "Mainboard Colorful CH510M-K M.2 V21 DDR4",
+        "slug": "mainboard-colorful-ch510m-k-m-2-v21-ddr4",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw700ac0uod5vv65377"
+    },
+    {
+      "sourceStt": 376,
+      "wordpressPostId": "5717",
+      "sourceUrl": "https://vnxtech.vn/laptop-moi-dell-dc15250-i7-1355u-ram-16gb-ssd-1tb-15-6inch-touchscreen-win-11-black-nk/",
+      "payload": {
+        "name": "Laptop Mới Dell DC15250 (i7 1355U /Ram 16GB / SSD 1TB / 15.6inch / TOUCHSCREEN / Win 11, Black) (NK)",
+        "slug": "laptop-moi-dell-dc15250-i7-1355u-ram-16gb-ssd-1tb-15-6inch-touchscreen-win-11-black-nk",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw800ad0uodwrs3yss1"
+    },
+    {
+      "sourceStt": 377,
+      "wordpressPostId": "5722",
+      "sourceUrl": "https://vnxtech.vn/laptop-moi-dell-dc15250-i5-1334u-ram-8gb-ssd-512gb-15-6-fhd-touchscreen-wn11-carbon-black-nk/",
+      "payload": {
+        "name": "Laptop Mới Dell DC15250 i5-1334U /Ram 8GB /SSD 512GB / 15.6 FHD/ TOUCHSCREEN / WIN11 / CARBON BLACK (NK)",
+        "slug": "laptop-moi-dell-dc15250-i5-1334u-ram-8gb-ssd-512gb-15-6-fhd-touchscreen-wn11-carbon-black-nk",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdw900ae0uodytwtqioy"
+    },
+    {
+      "sourceStt": 378,
+      "wordpressPostId": "5727",
+      "sourceUrl": "https://vnxtech.vn/laptop-moi-hp-14-ep1178tu-c89zrpa-core-5-120u-16gb-1tb-intel-graphics-14-fhd-win-11-bac/",
+      "payload": {
+        "name": "Laptop Mới HP 14-ep1178TU C89ZRPA Core 5 120U | 16GB | 1TB | Intel Graphics | 14 FHD | Win 11 | Bạc",
+        "slug": "laptop-moi-hp-14-ep1178tu-c89zrpa-core-5-120u-16gb-1tb-intel-graphics-14-fhd-win-11-bac",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwa00af0uod7rhq18x8"
+    },
+    {
+      "sourceStt": 379,
+      "wordpressPostId": "5733",
+      "sourceUrl": "https://vnxtech.vn/laptop-moi-hp-240-g10-i5-1334u-16gb-512gb-14-1inch-fhd-win-11-bac-b93gzat/",
+      "payload": {
+        "name": "Laptop Mới HP 240 G10 i5 1334U 16GB 512GB 14.1inch FHD Win 11 Bạc (B93GZAT)",
+        "slug": "laptop-moi-hp-240-g10-i5-1334u-16gb-512gb-14-1inch-fhd-win-11-bac-b93gzat",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwb00ag0uodibmrcq6m"
+    },
+    {
+      "sourceStt": 380,
+      "wordpressPostId": "5739",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-latitude-3450-i3-1315u-ram-8gb-ssd-256gb-14inch-w11-pro-black-p169g003-nk/",
+      "payload": {
+        "name": "Laptop Dell Latitude 3450 i3-1315U /Ram 8GB /SSD 256GB /14inch / W11 Pro / Black (P169G003) (NK)",
+        "slug": "laptop-dell-latitude-3450-i3-1315u-ram-8gb-ssd-256gb-14inch-w11-pro-black-p169g003-nk",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwc00ah0uod8rrd9q11"
+    },
+    {
+      "sourceStt": 381,
+      "wordpressPostId": "5745",
+      "sourceUrl": "https://vnxtech.vn/ssd-enterprise-samsung-pm1725b-3-2tb-pcie-nvme/",
+      "payload": {
+        "name": "Ổ Cứng SSD Enterprise Samsung PM1725b 3.2TB PCIe NVMe Mới 95%",
+        "slug": "ssd-enterprise-samsung-pm1725b-3-2tb-pcie-nvme",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwd00ai0uodhftb8tnc"
+    },
+    {
+      "sourceStt": 382,
+      "wordpressPostId": "5748",
+      "sourceUrl": "https://vnxtech.vn/bo-nguon-server-chuyen-dung-hphpe-650w-gpr650b-12a1h/",
+      "payload": {
+        "name": "Bộ Nguồn Server Chuyên Dụng HPHPE 650W GPR650B-12A1H Mới 90%",
+        "slug": "bo-nguon-server-chuyen-dung-hphpe-650w-gpr650b-12a1h",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwe00aj0uodswweg428"
+    },
+    {
+      "sourceStt": 383,
+      "wordpressPostId": "5751",
+      "sourceUrl": "https://vnxtech.vn/bo-nguon-bitmain-apw3-12-1600-a3-hang-zin-thao-may/",
+      "payload": {
+        "name": "Bộ Nguồn Bitmain APW3++-12-1600-A3 Hàng Zin Tháo Máy",
+        "slug": "bo-nguon-bitmain-apw3-12-1600-a3-hang-zin-thao-may",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwf00ak0uod289mi2yc"
+    },
+    {
+      "sourceStt": 384,
+      "wordpressPostId": "5758",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-va1903h-2-hdmi/",
+      "payload": {
+        "name": "Màn Hình LCD Viewsonic VA1903H-2 (HDMI)",
+        "slug": "man-hinh-lcd-viewsonic-va1903h-2-hdmi",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwf00al0uodeq4m7rwn"
+    },
+    {
+      "sourceStt": 385,
+      "wordpressPostId": "5767",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-va2215-h-va-100hz-fhd-full-vien/",
+      "payload": {
+        "name": "Màn Hình LCD Viewsonic VA2215-H (VA/100Hz FHD Full viền)",
+        "slug": "man-hinh-lcd-viewsonic-va2215-h-va-100hz-fhd-full-vien",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwg00am0uodmziv24st"
+    },
+    {
+      "sourceStt": 386,
+      "wordpressPostId": "5778",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-va2214-h-ips-100hz/",
+      "payload": {
+        "name": "Màn Hình LCD Viewsonic VA2214-H (IPS/ 100hz)",
+        "slug": "man-hinh-lcd-viewsonic-va2214-h-ips-100hz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwh00an0uodg6d30ujj"
+    },
+    {
+      "sourceStt": 387,
+      "wordpressPostId": "5784",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-va2432-h-2-ips-100hz-full-vien/",
+      "payload": {
+        "name": "Màn Hình LCD ViewSonic VA2432-H-2 (IPS 100Hz Full Viền)",
+        "slug": "man-hinh-lcd-viewsonic-va2432-h-2-ips-100hz-full-vien",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwi00ao0uod3pvyyxcd"
+    },
+    {
+      "sourceStt": 388,
+      "wordpressPostId": "5790",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-va2432-h-w-2-ips-100hz-full-vien-white/",
+      "payload": {
+        "name": "Màn Hình LCD ViewSonic VA2432-H-W-2 (IPS 100Hz Full Viền) (White)",
+        "slug": "man-hinh-lcd-viewsonic-va2432-h-w-2-ips-100hz-full-vien-white",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwj00ap0uodth3fs56z"
+    },
+    {
+      "sourceStt": 389,
+      "wordpressPostId": "5822",
+      "sourceUrl": "https://vnxtech.vn/ram-kingston-16gb-6000mhz-cl36-dimm-fury-beast-black-expo-kf560c36bbe2-16wp/",
+      "payload": {
+        "name": "Ram Kingston 16GB 6000Mhz CL36 DIMM FURY Beast Black EXPO (KF560C36BBE2-16WP)",
+        "slug": "ram-kingston-16gb-6000mhz-cl36-dimm-fury-beast-black-expo-kf560c36bbe2-16wp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwk00aq0uodl8aggo6i"
+    },
+    {
+      "sourceStt": 390,
+      "wordpressPostId": "5827",
+      "sourceUrl": "https://vnxtech.vn/ram-gskill-aegis-8gb-1600mhz-ddr3-udimm-f3-1600c11s-8gis/",
+      "payload": {
+        "name": "Ram Gskill Aegis 8Gb 1600Mhz DDR3 Udimm (F3-1600C11S-8GIS)",
+        "slug": "ram-gskill-aegis-8gb-1600mhz-ddr3-udimm-f3-1600c11s-8gis",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwl00ar0uodyy3zh4xj"
+    },
+    {
+      "sourceStt": 391,
+      "wordpressPostId": "5831",
+      "sourceUrl": "https://vnxtech.vn/ram-gskill-aegis-8gb-3200mhz-ddr4-udimm-f4-3200c16s-8gis/",
+      "payload": {
+        "name": "Ram Gskill Aegis 8GB 3200Mhz DDR4 Udimm (F4-3200C16S-8GIS)",
+        "slug": "ram-gskill-aegis-8gb-3200mhz-ddr4-udimm-f4-3200c16s-8gis",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwl00as0uodg7nj9bpn"
+    },
+    {
+      "sourceStt": 392,
+      "wordpressPostId": "5834",
+      "sourceUrl": "https://vnxtech.vn/ram-gskill-ripjaw-v-8gb-3200mhz-ddr4-udimm-f4-3200c16s-8gvkb/",
+      "payload": {
+        "name": "Ram Gskill Ripjaw V 8GB 3200Mhz DDR4 Udimm (F4-3200C16S-8GVKB)",
+        "slug": "ram-gskill-ripjaw-v-8gb-3200mhz-ddr4-udimm-f4-3200c16s-8gvkb",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwm00at0uod23dbc54c"
+    },
+    {
+      "sourceStt": 393,
+      "wordpressPostId": "5837",
+      "sourceUrl": "https://vnxtech.vn/ram-gskill-aegis-16gb-320mhz-ddr4-udimm-f4-3200c16s-16gis/",
+      "payload": {
+        "name": "Ram Gskill Aegis 16GB 3200Mhz DDR4 Udimm (F4-3200C16S-16GIS)",
+        "slug": "ram-gskill-aegis-16gb-320mhz-ddr4-udimm-f4-3200c16s-16gis",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwn00au0uod7gtqmo8o"
+    },
+    {
+      "sourceStt": 394,
+      "wordpressPostId": "5843",
+      "sourceUrl": "https://vnxtech.vn/ram-laptop-adata-16gb-5600mhz-ddr5-so-dimm/",
+      "payload": {
+        "name": "Ram Laptop Adata 16GB 5600Mhz DDR5 SO-DIMM",
+        "slug": "ram-laptop-adata-16gb-5600mhz-ddr5-so-dimm",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwo00av0uodff0euso1"
+    },
+    {
+      "sourceStt": 395,
+      "wordpressPostId": "5871",
+      "sourceUrl": "https://vnxtech.vn/apple-imac-21-inch-late-2012-core-i7-ram-8gb-hdd-1tb-moi-90/",
+      "payload": {
+        "name": "Apple iMac 21 Inch Late 2012 Core i7 RAM 8GB HDD 1TB Mới 90%",
+        "slug": "apple-imac-21-inch-late-2012-core-i7-ram-8gb-hdd-1tb-moi-90",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwp00aw0uodvwgf0mfp"
+    },
+    {
+      "sourceStt": 396,
+      "wordpressPostId": "5898",
+      "sourceUrl": "https://vnxtech.vn/laptop-hp-14-ep0220tu-b73vwpa-i3-1315u-8g-512gssd-14-0fhd-wl-bt-3c-win11sl-bac/",
+      "payload": {
+        "name": "Laptop HP 14-ep0220TU B73VWPA i3-1315U/8G/512GSSD/14.0FHD/WL/BT/3C/WIN11SL/BẠC",
+        "slug": "laptop-hp-14-ep0220tu-b73vwpa-i3-1315u-8g-512gssd-14-0fhd-wl-bt-3c-win11sl-bac",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwq00ax0uodyny9ejas"
+    },
+    {
+      "sourceStt": 397,
+      "wordpressPostId": "5902",
+      "sourceUrl": "https://vnxtech.vn/laptop-hp-250-g9-ag2k7at-intel-core-i5-1235u-16gb-512gb-intel-graphics-15-6-inch-fhd-win-11-bac/",
+      "payload": {
+        "name": "Laptop HP 250 G9 AG2K7AT Intel Core i5-1235U | 16GB | 512GB | Intel Graphics | 15.6 inch FHD | Win 11 | Bạc",
+        "slug": "laptop-hp-250-g9-ag2k7at-intel-core-i5-1235u-16gb-512gb-intel-graphics-15-6-inch-fhd-win-11-bac",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwr00ay0uodo8ef77yk"
+    },
+    {
+      "sourceStt": 398,
+      "wordpressPostId": "5909",
+      "sourceUrl": "https://vnxtech.vn/laptop-asus-expertbook-p1503cva-c5h16-63ws-core-5-210h-16gb-512gb-ssd-15-6-inch-fhd-win-11-office-grey/",
+      "payload": {
+        "name": "Laptop Asus ExpertBook P1503CVA-C5H16-63WS (Core 5 210H/ 16GB/ 512GB SSD/ 15.6 inch FHD/ Win 11/ Office/ Grey)",
+        "slug": "laptop-asus-expertbook-p1503cva-c5h16-63ws-core-5-210h-16gb-512gb-ssd-15-6-inch-fhd-win-11-office-grey",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwr00az0uodi77lr79i"
+    },
+    {
+      "sourceStt": 399,
+      "wordpressPostId": "5918",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-pro-15-essential-pv15250-core-3-100u-8gb-512gb-15-6fhd-ubuntu-den-nk/",
+      "payload": {
+        "name": "Laptop Dell Pro 15 Essential PV15250 Core 3-100U / 8GB / 512GB / 15.6FHD / Ubuntu / Đen (NK)",
+        "slug": "laptop-dell-pro-15-essential-pv15250-core-3-100u-8gb-512gb-15-6fhd-ubuntu-den-nk",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdws00b00uodgl6wsm3d"
+    },
+    {
+      "sourceStt": 400,
+      "wordpressPostId": "5954",
+      "sourceUrl": "https://vnxtech.vn/tam-pin-nang-luong-mat-troi-aiko-650w-1-mat-kinh/",
+      "payload": {
+        "name": "Tấm Pin Năng Lượng Mặt Trời AIKO 650W, 1 Mặt Kính",
+        "slug": "tam-pin-nang-luong-mat-troi-aiko-650w-1-mat-kinh",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwt00b10uod8flm3fcq"
+    },
+    {
+      "sourceStt": 401,
+      "wordpressPostId": "5963",
+      "sourceUrl": "https://vnxtech.vn/tam-pin-nang-luong-mat-troi-ae-solar-720w-2-mat-kinh/",
+      "payload": {
+        "name": "Tấm Pin Năng Lượng Mặt Trời AE Solar 720W, 2 Mặt Kính",
+        "slug": "tam-pin-nang-luong-mat-troi-ae-solar-720w-2-mat-kinh",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwu00b20uodx7cxy6jy"
+    },
+    {
+      "sourceStt": 402,
+      "wordpressPostId": "5972",
+      "sourceUrl": "https://vnxtech.vn/tam-pin-nang-luong-mat-troi-ae-solar-630w-2-mat-kinh/",
+      "payload": {
+        "name": "Tấm Pin Năng Lượng Mặt Trời AE Solar 630W 2 Mặt Kính",
+        "slug": "tam-pin-nang-luong-mat-troi-ae-solar-630w-2-mat-kinh",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwv00b30uod16tn088n"
+    },
+    {
+      "sourceStt": 403,
+      "wordpressPostId": "5981",
+      "sourceUrl": "https://vnxtech.vn/tam-pin-nang-luong-mat-troi-longi-650w-hi-mo-x10/",
+      "payload": {
+        "name": "Tấm Pin Năng Lượng Mặt Trời LONGi 650W Hi-MO X10",
+        "slug": "tam-pin-nang-luong-mat-troi-longi-650w-hi-mo-x10",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdww00b40uodon7l05nr"
+    },
+    {
+      "sourceStt": 404,
+      "wordpressPostId": "5991",
+      "sourceUrl": "https://vnxtech.vn/tam-pin-nang-luong-mat-troi-ja-solar-630w-2-mat-kinh/",
+      "payload": {
+        "name": "Tấm Pin Năng Lượng Mặt Trời JA Solar 630W 2 Mặt Kính",
+        "slug": "tam-pin-nang-luong-mat-troi-ja-solar-630w-2-mat-kinh",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwx00b50uodgt2qwu0u"
+    },
+    {
+      "sourceStt": 405,
+      "wordpressPostId": "6001",
+      "sourceUrl": "https://vnxtech.vn/bien-tan-inverter-solax-120-kw-3-pha-x3-forth-120k/",
+      "payload": {
+        "name": "Biến Tần Inverter SolaX 120 kW 3 Pha – X3-FORTH-120K",
+        "slug": "bien-tan-inverter-solax-120-kw-3-pha-x3-forth-120k",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwy00b60uod4eqx9ri9"
+    },
+    {
+      "sourceStt": 406,
+      "wordpressPostId": "6012",
+      "sourceUrl": "https://vnxtech.vn/bien-tan-inverter-solax-100-kw-3-pha-x3-forth-100k/",
+      "payload": {
+        "name": "Biến Tần Inverter SolaX 100 kW 3 Pha – X3-FORTH-100K",
+        "slug": "bien-tan-inverter-solax-100-kw-3-pha-x3-forth-100k",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwy00b70uodqlkrqyuy"
+    },
+    {
+      "sourceStt": 407,
+      "wordpressPostId": "6021",
+      "sourceUrl": "https://vnxtech.vn/bien-tan-inverter-solax-12kw-3-phase-hybrid-x3-neo-12k-lv/",
+      "payload": {
+        "name": "Biến Tần Inverter SolaX 12KW 3 Phase Hybrid – X3-NEO-12K-LV",
+        "slug": "bien-tan-inverter-solax-12kw-3-phase-hybrid-x3-neo-12k-lv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdwz00b80uod32smhflz"
+    },
+    {
+      "sourceStt": 408,
+      "wordpressPostId": "6032",
+      "sourceUrl": "https://vnxtech.vn/bien-tan-inverter-hybrid-senergy-6k-eco-6kw/",
+      "payload": {
+        "name": "Biến Tần Inverter Hybrid Senergy 6K ECO 6kW",
+        "slug": "bien-tan-inverter-hybrid-senergy-6k-eco-6kw",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx000b90uodni8g4did"
+    },
+    {
+      "sourceStt": 409,
+      "wordpressPostId": "6044",
+      "sourceUrl": "https://vnxtech.vn/bien-tan-inverter-solax-60kw-3-phase-hybrid-x3-aelio-60k/",
+      "payload": {
+        "name": "Biến Tần Inverter SolaX 60KW 3 Phase Hybrid – X3-AELIO-60K",
+        "slug": "bien-tan-inverter-solax-60kw-3-phase-hybrid-x3-aelio-60k",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx100ba0uodox3pl1it"
+    },
+    {
+      "sourceStt": 410,
+      "wordpressPostId": "6076",
+      "sourceUrl": "https://vnxtech.vn/phan-mem-windows-11-pro-64bit-eng-lntl-1pk-dsp-oei-dvd-fqc-10528/",
+      "payload": {
+        "name": "Phần Mềm Windows 11 Pro 64bit Eng Lntl 1pk DSP Oei DVD (FQC-10528)",
+        "slug": "phan-mem-windows-11-pro-64bit-eng-lntl-1pk-dsp-oei-dvd-fqc-10528",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx200bb0uodnifmow3u"
+    },
+    {
+      "sourceStt": 411,
+      "wordpressPostId": "6083",
+      "sourceUrl": "https://vnxtech.vn/camera-hdtvi-2mp-dual-light-hikvision-ds-2ce16d0t-exlpf/",
+      "payload": {
+        "name": "Camera HDTVI 2MP Dual Light HIKVISION DS-2CE16D0T-EXLPF",
+        "slug": "camera-hdtvi-2mp-dual-light-hikvision-ds-2ce16d0t-exlpf",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx300bc0uodp09qliq2"
+    },
+    {
+      "sourceStt": 412,
+      "wordpressPostId": "6088",
+      "sourceUrl": "https://vnxtech.vn/camera-hdtvi-2mp-dome-dual-light-hikvision-ds-2ce76d0t-exlpf/",
+      "payload": {
+        "name": "Camera HDTVI 2MP Dome Dual Light HIKVISION DS-2CE76D0T-EXLPF",
+        "slug": "camera-hdtvi-2mp-dome-dual-light-hikvision-ds-2ce76d0t-exlpf",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx400bd0uodo6o5o56q"
+    },
+    {
+      "sourceStt": 413,
+      "wordpressPostId": "6092",
+      "sourceUrl": "https://vnxtech.vn/camera-hdtvi-2mp-dual-light-hikvision-ds-2ce17d0t-exlf/",
+      "payload": {
+        "name": "Camera HDTVI 2MP Dual Light HIKVISION DS-2CE17D0T-EXLF",
+        "slug": "camera-hdtvi-2mp-dual-light-hikvision-ds-2ce17d0t-exlf",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx500be0uodet30onnk"
+    },
+    {
+      "sourceStt": 414,
+      "wordpressPostId": "6096",
+      "sourceUrl": "https://vnxtech.vn/camera-hdtvi-5mp-co-mic-hikvision-ds-2ce16h0t-itfs/",
+      "payload": {
+        "name": "Camera HDTVI 5MP Có Mic HIKVISION DS-2CE16H0T-ITFS",
+        "slug": "camera-hdtvi-5mp-co-mic-hikvision-ds-2ce16h0t-itfs",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx600bf0uodp6b1d305"
+    },
+    {
+      "sourceStt": 415,
+      "wordpressPostId": "6119",
+      "sourceUrl": "https://vnxtech.vn/day-noi-dai-den-nang-luong-mat-troi-5-met/",
+      "payload": {
+        "name": "Dây Nối Dài Đèn Năng Lượng Mặt Trời 5 Mét",
+        "slug": "day-noi-dai-den-nang-luong-mat-troi-5-met",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx700bg0uod149054o2"
+    },
+    {
+      "sourceStt": 416,
+      "wordpressPostId": "6146",
+      "sourceUrl": "https://vnxtech.vn/tam-pin-nlmt-mono-40w-cho-den-300w-tc-energy/",
+      "payload": {
+        "name": "Tấm Pin NLMT Mono 40W Cho Đèn 300W TC Energy",
+        "slug": "tam-pin-nlmt-mono-40w-cho-den-300w-tc-energy",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx700bh0uodx9mvfnnj"
+    },
+    {
+      "sourceStt": 417,
+      "wordpressPostId": "6153",
+      "sourceUrl": "https://vnxtech.vn/tam-pin-nlmt-mono-35w-cho-den-200w-tc-energy/",
+      "payload": {
+        "name": "Tấm Pin NLMT Mono 35W Cho Đèn 200W TC Energy",
+        "slug": "tam-pin-nlmt-mono-35w-cho-den-200w-tc-energy",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx800bi0uodaanu9egr"
+    },
+    {
+      "sourceStt": 418,
+      "wordpressPostId": "6165",
+      "sourceUrl": "https://vnxtech.vn/tam-pin-nlmt-mono-30w-cho-den-100w-tc-energy/",
+      "payload": {
+        "name": "Tấm Pin NLMT Mono 30W Cho Đèn 100W TC Energy",
+        "slug": "tam-pin-nlmt-mono-30w-cho-den-100w-tc-energy",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdx900bj0uodgpls9245"
+    },
+    {
+      "sourceStt": 419,
+      "wordpressPostId": "6178",
+      "sourceUrl": "https://vnxtech.vn/den-op-tran-nang-luong-mat-troi-400w-solar-light-tc-energy/",
+      "payload": {
+        "name": "Đèn Ốp Trần Năng Lượng Mặt Trời 400W Solar Light TC Energy",
+        "slug": "den-op-tran-nang-luong-mat-troi-400w-solar-light-tc-energy",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxa00bk0uodd67ve9uw"
+    },
+    {
+      "sourceStt": 420,
+      "wordpressPostId": "6191",
+      "sourceUrl": "https://vnxtech.vn/den-op-tran-nang-luong-mat-troi-300w-solar-light-tc-energy/",
+      "payload": {
+        "name": "Đèn Ốp Trần Năng Lượng Mặt Trời 300W Solar Light TC Energy",
+        "slug": "den-op-tran-nang-luong-mat-troi-300w-solar-light-tc-energy",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxb00bl0uod0up2baq2"
+    },
+    {
+      "sourceStt": 421,
+      "wordpressPostId": "6200",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-va2732-h-2ips-100hz-full-vien/",
+      "payload": {
+        "name": "Màn Hình LCD ViewSonic VA2732-H-2(IPS 100Hz Full Viền)",
+        "slug": "man-hinh-lcd-viewsonic-va2732-h-2ips-100hz-full-vien",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxc00bm0uod8huyzqso"
+    },
+    {
+      "sourceStt": 422,
+      "wordpressPostId": "6208",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-va270a-h-27inch-full-hd-1ms-120hz-250cd-m2-ips/",
+      "payload": {
+        "name": "Màn Hình LCD Viewsonic VA270A-H (27Inch/ Full HD/ 1ms/ 120Hz/ 250cd/m2/ IPS)",
+        "slug": "man-hinh-lcd-viewsonic-va270a-h-27inch-full-hd-1ms-120hz-250cd-m2-ips",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxd00bn0uodrb80y8qf"
+    },
+    {
+      "sourceStt": 423,
+      "wordpressPostId": "6218",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-va3209-mh-32-fhd-ips-75hz-hdmi-vga-phang/",
+      "payload": {
+        "name": "Màn Hình LCD ViewSonic VA3209-MH 32\" FHD IPS 75Hz (HDMI, VGA / phẳng)",
+        "slug": "man-hinh-lcd-viewsonic-va3209-mh-32-fhd-ips-75hz-hdmi-vga-phang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxd00bo0uod441vq61v"
+    },
+    {
+      "sourceStt": 424,
+      "wordpressPostId": "6227",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-vx2528-24-5-inch-fhd-ips-180hz-0-5ms-freesync-superclear-hdr10/",
+      "payload": {
+        "name": "Màn Hình LCD Viewsonic VX2528 (24.5 inch - FHD - IPS - 180Hz - 0.5ms - FreeSync - SuperClear - HDR10)",
+        "slug": "man-hinh-lcd-viewsonic-vx2528-24-5-inch-fhd-ips-180hz-0-5ms-freesync-superclear-hdr10",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxe00bp0uodo7c1au35"
+    },
+    {
+      "sourceStt": 425,
+      "wordpressPostId": "6234",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-vx2780-2k-shdj-2-27-2k-ips-100hz/",
+      "payload": {
+        "name": "Màn Hình LCD ViewSonic VX2780-2K-SHDJ-2 27\" 2K IPS 100Hz",
+        "slug": "man-hinh-lcd-viewsonic-vx2780-2k-shdj-2-27-2k-ips-100hz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxf00bq0uodt211bz2e"
+    },
+    {
+      "sourceStt": 426,
+      "wordpressPostId": "6241",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-viewsonic-vg3208u-4k-31-5-inch-4k-va-60hz-4ms-loa/",
+      "payload": {
+        "name": "Màn Hình LCD Viewsonic VG3208U-4K (31.5 inch - 4K - VA - 60Hz - 4ms - Loa)",
+        "slug": "man-hinh-lcd-viewsonic-vg3208u-4k-31-5-inch-4k-va-60hz-4ms-loa",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxg00br0uodniqayjre"
+    },
+    {
+      "sourceStt": 427,
+      "wordpressPostId": "6254",
+      "sourceUrl": "https://vnxtech.vn/cb-dong-ngat-ac-3p-chint-32a-nxb-63-chinh-hang/",
+      "payload": {
+        "name": "CB Đóng Ngắt AC 3P CHINT 32A – NXB-63 Chính Hãng",
+        "slug": "cb-dong-ngat-ac-3p-chint-32a-nxb-63-chinh-hang",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxh00bs0uodm3tj85pk"
+    },
+    {
+      "sourceStt": 428,
+      "wordpressPostId": "6259",
+      "sourceUrl": "https://vnxtech.vn/cb-dong-ngat-ac-2p-schneider-63a-easy9-mcb-ez9f34363/",
+      "payload": {
+        "name": "CB Đóng Ngắt AC 2P Schneider 63A – Easy9 MCB EZ9F34363",
+        "slug": "cb-dong-ngat-ac-2p-schneider-63a-easy9-mcb-ez9f34363",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxi00bt0uod1g6r4vs8"
+    },
+    {
+      "sourceStt": 429,
+      "wordpressPostId": "6268",
+      "sourceUrl": "https://vnxtech.vn/cb-dong-ngat-ac-2p-vega-32a-vgcb7-63/",
+      "payload": {
+        "name": "CB Đóng Ngắt AC 2P Vega 32A – VGCB7-63",
+        "slug": "cb-dong-ngat-ac-2p-vega-32a-vgcb7-63",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxj00bu0uodvappwlwm"
+    },
+    {
+      "sourceStt": 430,
+      "wordpressPostId": "6275",
+      "sourceUrl": "https://vnxtech.vn/cb-dong-ngat-dc-2p-vega-63a-hycb8-63h/",
+      "payload": {
+        "name": "CB Đóng Ngắt DC 2P Vega 63A – HYCB8-63H",
+        "slug": "cb-dong-ngat-dc-2p-vega-63a-hycb8-63h",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxk00bv0uod3wvenyw6"
+    },
+    {
+      "sourceStt": 431,
+      "wordpressPostId": "6287",
+      "sourceUrl": "https://vnxtech.vn/cb-dong-ngat-dc-2p-vega-20a-hycb7-63pv/",
+      "payload": {
+        "name": "CB Đóng Ngắt DC 2P Vega 20A – HYCB7-63PV",
+        "slug": "cb-dong-ngat-dc-2p-vega-20a-hycb7-63pv",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxl00bw0uod5g9clfoe"
+    },
+    {
+      "sourceStt": 432,
+      "wordpressPostId": "6320",
+      "sourceUrl": "https://vnxtech.vn/ram-adata-8gb-5600mhz-ddr5-lancer-blade-rgb-black/",
+      "payload": {
+        "name": "Ram Adata 8GB 5600Mhz DDR5 Lancer Blade RGB Black",
+        "slug": "ram-adata-8gb-5600mhz-ddr5-lancer-blade-rgb-black",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxm00bx0uoderb40gg6"
+    },
+    {
+      "sourceStt": 433,
+      "wordpressPostId": "6327",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-lexar-8gb-ddr4-3200mhz/",
+      "payload": {
+        "name": "Ram PC Lexar 8GB DDR4 3200MHz",
+        "slug": "ram-pc-lexar-8gb-ddr4-3200mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxn00by0uodv9n7o1wu"
+    },
+    {
+      "sourceStt": 434,
+      "wordpressPostId": "6332",
+      "sourceUrl": "https://vnxtech.vn/ram-lexar-8gb-3200mhz-ddr4-thor-u-dimm-cl22-tan-nhiet/",
+      "payload": {
+        "name": "Ram Lexar 8GB 3200Mhz DDR4 Thor U-DIMM CL22  - Tản nhiệt",
+        "slug": "ram-lexar-8gb-3200mhz-ddr4-thor-u-dimm-cl22-tan-nhiet",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxo00bz0uod9gzvki8b"
+    },
+    {
+      "sourceStt": 435,
+      "wordpressPostId": "6338",
+      "sourceUrl": "https://vnxtech.vn/ram-pc-lexar-16gb-3200mhz/",
+      "payload": {
+        "name": "Ram PC Lexar 16GB 3200Mhz",
+        "slug": "ram-pc-lexar-16gb-3200mhz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxp00c00uod9jqnaidd"
+    },
+    {
+      "sourceStt": 436,
+      "wordpressPostId": "6355",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-aoc-22b15h2-21-5-inch-ips-120hz/",
+      "payload": {
+        "name": "Màn Hình LCD AOC 22B15H2 21.5 inch IPS 120Hz",
+        "slug": "man-hinh-lcd-aoc-22b15h2-21-5-inch-ips-120hz",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxq00c10uod6n5dv39f"
+    },
+    {
+      "sourceStt": 437,
+      "wordpressPostId": "6359",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-aoc-24b15h3-23-8inch-full-hd-1ms-120hz-250cd-m2-ips/",
+      "payload": {
+        "name": "Màn Hình LCD AOC 24B15H3 (23.8Inch/ Full HD/ 1ms/ 120Hz/ 250cd/m2/ IPS)",
+        "slug": "man-hinh-lcd-aoc-24b15h3-23-8inch-full-hd-1ms-120hz-250cd-m2-ips",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxq00c20uodu2wifhyd"
+    },
+    {
+      "sourceStt": 438,
+      "wordpressPostId": "6365",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-aoc-27b30h-27inch-full-hd-1ms-120hz-250cd-m2-ips/",
+      "payload": {
+        "name": "Màn Hình LCD AOC 27B30H (27Inch/ Full HD/ 1ms/ 120Hz/ 250cd/m2/ IPS)",
+        "slug": "man-hinh-lcd-aoc-27b30h-27inch-full-hd-1ms-120hz-250cd-m2-ips",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxr00c30uodwbf06jr6"
+    },
+    {
+      "sourceStt": 439,
+      "wordpressPostId": "6370",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-aoc-24b36x-23-8inch-full-hd-05ms-144hz-300cd-m2-ips/",
+      "payload": {
+        "name": "Màn Hình LCD AOC 24B36X (23.8Inch/ Full HD/ 0,5ms/ 144Hz/ 300cd/m2/ IPS)",
+        "slug": "man-hinh-lcd-aoc-24b36x-23-8inch-full-hd-05ms-144hz-300cd-m2-ips",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxs00c40uod4v8x48qn"
+    },
+    {
+      "sourceStt": 440,
+      "wordpressPostId": "6377",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-aoc-25b36x-24-5inch-full-hd-05ms-144hz-300cd-m2-ips/",
+      "payload": {
+        "name": "Màn Hình LCD AOC 25B36X (24.5Inch/ Full HD/ 0,5ms/ 144Hz/ 300cd/m2/ IPS)",
+        "slug": "man-hinh-lcd-aoc-25b36x-24-5inch-full-hd-05ms-144hz-300cd-m2-ips",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxt00c50uod3hg9l65p"
+    },
+    {
+      "sourceStt": 441,
+      "wordpressPostId": "6405",
+      "sourceUrl": "https://vnxtech.vn/quat-nang-luong-mat-troi-tc-energy/",
+      "payload": {
+        "name": "Quạt Năng Lượng Mặt Trời TC Energy",
+        "slug": "quat-nang-luong-mat-troi-tc-energy",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxu00c60uod4vggsves"
+    },
+    {
+      "sourceStt": 442,
+      "wordpressPostId": "6412",
+      "sourceUrl": "https://vnxtech.vn/ram-lexar-16gb-3200mhz-ddr4-so-dimmlaptop/",
+      "payload": {
+        "name": "Ram Lexar 16GB 3200Mhz DDR4 SO-DIMM(Laptop)",
+        "slug": "ram-lexar-16gb-3200mhz-ddr4-so-dimmlaptop",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxv00c70uoddrbu4ah1"
+    },
+    {
+      "sourceStt": 443,
+      "wordpressPostId": "6415",
+      "sourceUrl": "https://vnxtech.vn/ram-lexar-8gb-4800mhz-ddr5-so-dimm-laptop/",
+      "payload": {
+        "name": "RAM Lexar 8GB 4800MHz DDR5 SO-DIMM Laptop",
+        "slug": "ram-lexar-8gb-4800mhz-ddr5-so-dimm-laptop",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxv00c80uodi0z2kz2c"
+    },
+    {
+      "sourceStt": 444,
+      "wordpressPostId": "6419",
+      "sourceUrl": "https://vnxtech.vn/ram-lexar-16gb-4800mhz-ddr5-so-dimm/",
+      "payload": {
+        "name": "Ram Lexar 16GB 4800MHz DDR5 SO-DIMM",
+        "slug": "ram-lexar-16gb-4800mhz-ddr5-so-dimm",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxw00c90uodqw4cys0p"
+    },
+    {
+      "sourceStt": 445,
+      "wordpressPostId": "6423",
+      "sourceUrl": "https://vnxtech.vn/ram-lexar-16gb-5600mhz-ddr5-so-dimm-laptop/",
+      "payload": {
+        "name": "RAM Lexar 16GB 5600MHz DDR5 SO-DIMM Laptop",
+        "slug": "ram-lexar-16gb-5600mhz-ddr5-so-dimm-laptop",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxx00ca0uodci1oec4o"
+    },
+    {
+      "sourceStt": 446,
+      "wordpressPostId": "6427",
+      "sourceUrl": "https://vnxtech.vn/ram-lexar-32gb-6000mhz-2x16gb-ddr5-thor-rgb-black/",
+      "payload": {
+        "name": "RAM Lexar 32GB 6000MHz (2x16GB) DDR5 THOR RGB Black",
+        "slug": "ram-lexar-32gb-6000mhz-2x16gb-ddr5-thor-rgb-black",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxy00cb0uodflw35pq2"
+    },
+    {
+      "sourceStt": 447,
+      "wordpressPostId": "6448",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-thor-t850m-v3-850w-modular-80plus-bronze-pcie-gen-5-1-atx-3-1/",
+      "payload": {
+        "name": "Nguồn Xigmatek Thor T850M V3 (850W, Modular, 80Plus Bronze) (PCIE Gen 5.1, ATX 3.1)",
+        "slug": "nguon-xigmatek-thor-t850m-v3-850w-modular-80plus-bronze-pcie-gen-5-1-atx-3-1",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdxz00cc0uodeov60esv"
+    },
+    {
+      "sourceStt": 448,
+      "wordpressPostId": "6458",
+      "sourceUrl": "https://vnxtech.vn/nguon-xigmatek-prime-m-pro-850w-8modular-80plus-gold-en48043/",
+      "payload": {
+        "name": "Nguồn Xigmatek Prime M Pro 850W (8Modular, 80Plus Gold)-EN48043",
+        "slug": "nguon-xigmatek-prime-m-pro-850w-8modular-80plus-gold-en48043",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy000cd0uodd8su56r3"
+    },
+    {
+      "sourceStt": 449,
+      "wordpressPostId": "6466",
+      "sourceUrl": "https://vnxtech.vn/lcd-aoc-24g50z-23-8-fhd-ips-240hz260hz-oc-0-5ms-hdmi-dp/",
+      "payload": {
+        "name": "Màn Hình LCD AOC 24G50Z (23.8” / FHD / IPS / 240Hz~260Hz OC / 0.5ms / HDMI / DP)",
+        "slug": "lcd-aoc-24g50z-23-8-fhd-ips-240hz260hz-oc-0-5ms-hdmi-dp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy100ce0uodtjp11vee"
+    },
+    {
+      "sourceStt": 450,
+      "wordpressPostId": "6473",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-aoc-27g50z-27-fhd-ips-260hz-oc-0-5ms-hdmi-dp/",
+      "payload": {
+        "name": "Màn Hình LCD AOC 27G50Z (27” / FHD / IPS / 260Hz OC / 0.5ms / HDMI / DP)",
+        "slug": "man-hinh-lcd-aoc-27g50z-27-fhd-ips-260hz-oc-0-5ms-hdmi-dp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy100cf0uodry7djgt4"
+    },
+    {
+      "sourceStt": 451,
+      "wordpressPostId": "6480",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-aoc-c32g42ze-31-5-fhd-va-240hz-0-3ms-mprt-curved-1500r-hdmi-dp/",
+      "payload": {
+        "name": "Màn Hình LCD AOC C32G42ZE (31.5” / FHD / VA / 240Hz / 0.3ms MPRT / Curved 1500R / HDMI / DP)",
+        "slug": "man-hinh-lcd-aoc-c32g42ze-31-5-fhd-va-240hz-0-3ms-mprt-curved-1500r-hdmi-dp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy200cg0uodblvuw9cg"
+    },
+    {
+      "sourceStt": 452,
+      "wordpressPostId": "6489",
+      "sourceUrl": "https://vnxtech.vn/lcd-aoc-q27g40e-27-qhd-ips-180hz-300nits-hdmi-dp/",
+      "payload": {
+        "name": "LCD AOC Q27G40E (27” / QHD / IPS / 180Hz / 300nits / HDMI / DP)",
+        "slug": "lcd-aoc-q27g40e-27-qhd-ips-180hz-300nits-hdmi-dp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy300ch0uod7f5esnbi"
+    },
+    {
+      "sourceStt": 453,
+      "wordpressPostId": "6499",
+      "sourceUrl": "https://vnxtech.vn/man-hinh-lcd-aoc-q27g42ze-27-qhd-ips-260hz-hdr10-hdmi-dp/",
+      "payload": {
+        "name": "Màn Hình LCD AOC Q27G42ZE (27” / QHD / IPS / 260Hz / HDR10 / HDMI / DP)",
+        "slug": "man-hinh-lcd-aoc-q27g42ze-27-qhd-ips-260hz-hdr10-hdmi-dp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy400ci0uodxyoca64i"
+    },
+    {
+      "sourceStt": 454,
+      "wordpressPostId": "6526",
+      "sourceUrl": "https://vnxtech.vn/camera-wifi-imou-ipc-a32ep-l-3mp/",
+      "payload": {
+        "name": "Camera WIFI IMOU IPC-A32EP-L 3MP",
+        "slug": "camera-wifi-imou-ipc-a32ep-l-3mp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy500cj0uod2mkh54rl"
+    },
+    {
+      "sourceStt": 455,
+      "wordpressPostId": "6532",
+      "sourceUrl": "https://vnxtech.vn/camera-ip-wifi-imou-ranger-ipc-a52p-3k-5mp-quay-quet/",
+      "payload": {
+        "name": "Camera IP Wifi IMOU Ranger IPC-A52P (3K 5MP/ Quay quét)",
+        "slug": "camera-ip-wifi-imou-ranger-ipc-a52p-3k-5mp-quay-quet",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy600ck0uodwhqyd8e3"
+    },
+    {
+      "sourceStt": 456,
+      "wordpressPostId": "6537",
+      "sourceUrl": "https://vnxtech.vn/camera-ip-wifi-imou-ipc-s2xp-6m0wed-dual-2k-3mp-quay-quet/",
+      "payload": {
+        "name": "Camera IP WIFI IMOU IPC-S2XP-6M0WED (Dual 2K 3MP/ Quay quét)",
+        "slug": "camera-ip-wifi-imou-ipc-s2xp-6m0wed-dual-2k-3mp-quay-quet",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy700cl0uodb4znq5sa"
+    },
+    {
+      "sourceStt": 457,
+      "wordpressPostId": "6543",
+      "sourceUrl": "https://vnxtech.vn/camera-imou-ipc-k2mp-3h1we-ranger-mini-3mp/",
+      "payload": {
+        "name": "Camera IMOU IPC-K2MP-3H1WE (Ranger Mini, 3MP)",
+        "slug": "camera-imou-ipc-k2mp-3h1we-ranger-mini-3mp",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy800cm0uodty8pcho4"
+    },
+    {
+      "sourceStt": 458,
+      "wordpressPostId": "6547",
+      "sourceUrl": "https://vnxtech.vn/camera-wi-fi-imou-ipc-c32sp-2k-3mp-dam-thoai-2-chieu/",
+      "payload": {
+        "name": "Camera Wi-Fi Imou IPC-C32SP 2K 3MP Đàm Thoại 2 Chiều",
+        "slug": "camera-wi-fi-imou-ipc-c32sp-2k-3mp-dam-thoai-2-chieu",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy900cn0uodp1bzw9yg"
+    },
+    {
+      "sourceStt": 459,
+      "wordpressPostId": "6572",
+      "sourceUrl": "https://vnxtech.vn/laptop-hp-probook-440-g11-a74bhpt-ultra-7-155u-16gb-512gb-ssd-14-inch-wuxga-win11-silver-vo-nhom/",
+      "payload": {
+        "name": "Laptop HP ProBook 440 G11 A74BHPT (Ultra 7 155U/ 16GB/ 512GB SSD/ 14 inch WUXGA/ Win11/ Silver/ Vỏ nhôm)",
+        "slug": "laptop-hp-probook-440-g11-a74bhpt-ultra-7-155u-16gb-512gb-ssd-14-inch-wuxga-win11-silver-vo-nhom",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdy900co0uodc1vvtaqz"
+    },
+    {
+      "sourceStt": 460,
+      "wordpressPostId": "6580",
+      "sourceUrl": "https://vnxtech.vn/laptop-hp-elitebook-640-g11-a7lb4pt-ultra-7-165u-16gb-512gb-ssd-14-inch-wuxga-win11-silver-vo-nhom/",
+      "payload": {
+        "name": "Laptop HP EliteBook 640 G11 A7LB4PT (Ultra 7 165U/ 16GB/ 512GB SSD/ 14 inch WUXGA/ Win11/ Silver/ Vỏ nhôm)",
+        "slug": "laptop-hp-elitebook-640-g11-a7lb4pt-ultra-7-165u-16gb-512gb-ssd-14-inch-wuxga-win11-silver-vo-nhom",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdya00cp0uodklnoqleo"
+    },
+    {
+      "sourceStt": 461,
+      "wordpressPostId": "6586",
+      "sourceUrl": "https://vnxtech.vn/laptop-asus-b3405cva-i7-1355u-16gd5-512g-ssd-tpm-14-0wuxga-fp-3c63whr-wf6e-bt-w11h-3yoss-xam/",
+      "payload": {
+        "name": "Laptop ASUS B3405CVA i7-1355U/16GD5/512G-SSD/TPM/14.0WUXGA/FP/3C63WHr/WF6E/BT/W11H/3YOSS/Xám",
+        "slug": "laptop-asus-b3405cva-i7-1355u-16gd5-512g-ssd-tpm-14-0wuxga-fp-3c63whr-wf6e-bt-w11h-3yoss-xam",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdyb00cq0uodkqp7z6gy"
+    },
+    {
+      "sourceStt": 462,
+      "wordpressPostId": "6588",
+      "sourceUrl": "https://vnxtech.vn/laptop-dell-15-dc15250-i5u085w11slu-2y-i5-1334u-8gb-512gb-ssd-15-6-inch-fhd-120hz-win-11-office-silver-2y/",
+      "payload": {
+        "name": "Laptop Dell 15 DC15250 i5U085W11SLU-2Y (i5 1334U/ 8GB/ 512GB SSD/ 15.6 inch FHD/ 120Hz/ Win 11/ Office/ Silver/ 2Y)",
+        "slug": "laptop-dell-15-dc15250-i5u085w11slu-2y-i5-1334u-8gb-512gb-ssd-15-6-inch-fhd-120hz-win-11-office-silver-2y",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdyc00cr0uodsrfe4vel"
+    },
+    {
+      "sourceStt": 463,
+      "wordpressPostId": "6610",
+      "sourceUrl": "https://vnxtech.vn/pc-dell-tower-ect1250-i3-14100-8gb-512gb-ssd-wifi-bt-key-mouse-win11-1y/",
+      "payload": {
+        "name": "PC Dell Tower ECT1250 (I3 14100/ 8GB/ 512GB SSD/ Wifi + BT/ Key/ Mouse/ Win11/ 1Y)",
+        "slug": "pc-dell-tower-ect1250-i3-14100-8gb-512gb-ssd-wifi-bt-key-mouse-win11-1y",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdyd00cs0uodof23ul5p"
+    },
+    {
+      "sourceStt": 464,
+      "wordpressPostId": "6617",
+      "sourceUrl": "https://vnxtech.vn/pc-dell-pro-slim-essential-qvs1260-71085899-i3-14100-8gb-512gb-ssd-wifi-bt-key-mouse-win11-1y/",
+      "payload": {
+        "name": "PC Dell Pro Slim Essential QVS1260 71085899 (I3 14100/ 8GB/ 512GB SSD/ Wifi + BT/ Key/ Mouse/ Win11/ 1Y)",
+        "slug": "pc-dell-pro-slim-essential-qvs1260-71085899-i3-14100-8gb-512gb-ssd-wifi-bt-key-mouse-win11-1y",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdye00ct0uoda5wspfrg"
+    },
+    {
+      "sourceStt": 465,
+      "wordpressPostId": "6622",
+      "sourceUrl": "https://vnxtech.vn/pc-dell-pro-tower-essential-qvt1260-14100-08512w-i3-14100-8gb-512gb-ssd-wifi-bt-key-mouse-win11-1y/",
+      "payload": {
+        "name": "PC Dell Pro Tower Essential QVT1260 14100 08512W (I3 14100/ 8GB/ 512GB SSD/ Wifi + BT/ Key/ Mouse/ Win11/ 1Y)",
+        "slug": "pc-dell-pro-tower-essential-qvt1260-14100-08512w-i3-14100-8gb-512gb-ssd-wifi-bt-key-mouse-win11-1y",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdye00cu0uodgjghny11"
+    },
+    {
+      "sourceStt": 466,
+      "wordpressPostId": "6627",
+      "sourceUrl": "https://vnxtech.vn/pc-dell-slim-ecs1250-i5-14400-8gb-512gb-ssd-wifi-bt-key-mouse-win11-1y/",
+      "payload": {
+        "name": "PC Dell Slim ECS1250 (I5 14400/ 8GB/ 512GB SSD/ Wifi + BT/ Key/ Mouse/ Win11/ 1Y)",
+        "slug": "pc-dell-slim-ecs1250-i5-14400-8gb-512gb-ssd-wifi-bt-key-mouse-win11-1y",
+        "status": "DRAFT"
+      },
+      "productId": "cmuosrdyf00cv0uod04mckqwe"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+model SpecificationGroup {
+  id        String @id @default(cuid())
+  name      String
+  sortOrder Int    @default(0) @map("sort_order")
+
+  productTypeId String      @map("product_type_id")
+  productType   ProductType @relation(fields: [productTypeId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  definitions SpecificationDefinition[]
+
+  @@unique([productTypeId, name])
+  @@index([productTypeId])
+  @@index([productTypeId, sortOrder])
+  @@map("specification_groups")
+}
+
+model SpecificationDefinition {
+  id             String                @id @default(cuid())
+  key            String
+  label          String
+  dataType       SpecificationDataType @map("data_type")
+  validationRule Json?                 @map("validation_rule")
+  unit           String?
+  sortOrder      Int                   @default(0) @map("sort_order")
+
+  isRequired   Boolean @default(false) @map("is_required")
+  isFilterable Boolean @default(false) @map("is_filterable")
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  groupId String             @map("group_id")
+  group   SpecificationGroup @relation(fields: [groupId], references: [id], onDelete: Restrict)
+
+  options               SpecificationOption[]
+  productSpecifications ProductSpecification[]
+  variantSpecifications VariantSpecification[]
+
+  @@unique([groupId, key])
+  @@index([groupId])
+  @@index([groupId, sortOrder])
+  @@index([isFilterable])
+  @@map("specification_definitions")
+}
+
+model SpecificationOption {
+  id        String       @id @default(cuid())
+  value     String
+  label     String
+  sortOrder Int          @default(0) @map("sort_order")
+  status    CommonStatus @default(ACTIVE)
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  specificationDefinitionId String                  @map("specification_definition_id")
+  definition                SpecificationDefinition @relation(fields: [specificationDefinitionId], references: [id], onDelete: Cascade)
+
+  productSpecifications ProductSpecification[]
+  productOptionValues   ProductSpecificationOptionValue[]
+  variantSpecifications VariantSpecification[]
+  variantOptionValues   VariantSpecificationOptionValue[]
+
+  @@unique([specificationDefinitionId, value])
+  @@index([specificationDefinitionId])
+  @@map("specification_options")
+}
+
+model ProductSpecification {
+  id String @id @default(cuid())
+
+  valueText    String?  @map("value_text")
+  valueNumber  Decimal? @map("value_number") @db.Decimal(18, 4)
+  valueBoolean Boolean? @map("value_boolean")
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  productId String  @map("product_id")
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  specificationDefinitionId String                  @map("specification_definition_id")
+  definition                SpecificationDefinition @relation(fields: [specificationDefinitionId], references: [id], onDelete: Restrict)
+
+  specificationOptionId String?                           @map("specification_option_id")
+  selectOption          SpecificationOption?              @relation(fields: [specificationOptionId], references: [id], onDelete: Restrict)
+  optionValues          ProductSpecificationOptionValue[]
+
+  @@unique([productId, specificationDefinitionId])
+  @@index([productId])
+  @@index([specificationDefinitionId])
+  @@map("product_specifications")
+}
+
+model ProductSpecificationOptionValue {
+  productSpecificationId String @map("product_specification_id")
+  specificationOptionId  String @map("specification_option_id")
+
+  productSpecification ProductSpecification @relation(fields: [productSpecificationId], references: [id], onDelete: Cascade)
+  specificationOption  SpecificationOption  @relation(fields: [specificationOptionId], references: [id], onDelete: Restrict)
+
+  @@id([productSpecificationId, specificationOptionId])
+  @@map("product_specification_option_values")
+}
+
+model VariantSpecification {
+  id String @id @default(cuid())
+
+  valueText    String?  @map("value_text")
+  valueNumber  Decimal? @map("value_number") @db.Decimal(18, 4)
+  valueBoolean Boolean? @map("value_boolean")
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  variantId String         @map("variant_id")
+  variant   ProductVariant @relation(fields: [variantId], references: [id], onDelete: Cascade)
+
+  specificationDefinitionId String                  @map("specification_definition_id")
+  definition                SpecificationDefinition @relation(fields: [specificationDefinitionId], references: [id], onDelete: Restrict)
+
+  specificationOptionId String?                           @map("specification_option_id")
+  selectOption          SpecificationOption?              @relation(fields: [specificationOptionId], references: [id], onDelete: Restrict)
+  optionValues          VariantSpecificationOptionValue[]
+
+  @@unique([variantId, specificationDefinitionId])
+  @@index([variantId])
+  @@index([specificationDefinitionId])
+  @@map("variant_specifications")
+}
+
+model VariantSpecificationOptionValue {
+  variantSpecificationId String @map("variant_specification_id")
+  specificationOptionId  String @map("specification_option_id")
+
+  variantSpecification VariantSpecification @relation(fields: [variantSpecificationId], references: [id], onDelete: Cascade)
+  specificationOption  SpecificationOption  @relation(fields: [specificationOptionId], references: [id], onDelete: Restrict)
+
+  @@id([variantSpecificationId, specificationOptionId])
+  @@map("variant_specification_option_values")
+}

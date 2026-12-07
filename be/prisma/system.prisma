@@ -1,0 +1,173 @@
+model OutboxEvent {
+  id            String              @id @default(cuid())
+  eventType     OutboxEventType     @map("event_type")
+  aggregateType OutboxAggregateType @map("aggregate_type")
+  aggregateId   String              @map("aggregate_id")
+  payload       Json
+  status        OutboxStatus        @default(PENDING)
+  attempts      Int                 @default(0)
+  lastError     String?             @map("last_error")
+  availableAt   DateTime            @default(now()) @map("available_at")
+  createdAt     DateTime            @default(now()) @map("created_at")
+  processedAt   DateTime?           @map("processed_at")
+
+  @@index([status, availableAt])
+  @@index([aggregateType, aggregateId])
+  @@index([createdAt])
+  @@map("outbox_events")
+}
+
+model EmailDelivery {
+  id String @id @default(cuid())
+
+  eventKey  String              @unique @map("event_key")
+  orderId   String?             @map("order_id")
+  recipient String
+  template  String
+  status    EmailDeliveryStatus @default(PENDING)
+  attempts  Int                 @default(0)
+
+  sentAt    DateTime? @map("sent_at")
+  lastError String?   @map("last_error")
+  createdAt DateTime  @default(now()) @map("created_at")
+  updatedAt DateTime  @updatedAt @map("updated_at")
+
+  @@index([orderId])
+  @@index([status])
+  @@map("email_deliveries")
+}
+
+model ConsultationRequest {
+  id                 String                  @id @default(cuid())
+  name               String                  @db.VarChar(120)
+  email              String                  @db.VarChar(254)
+  phone              String                  @db.VarChar(25)
+  company            String?                 @db.VarChar(160)
+  serviceSlug        String?                 @map("service_slug") @db.VarChar(80)
+  serviceName        String                  @map("service_name") @db.VarChar(120)
+  needs              String                  @db.Text
+  status             ConsultationStatus      @default(NEW)
+  internalNote       String?                 @map("internal_note") @db.Text
+  emailStatus        ConsultationEmailStatus @default(PENDING) @map("email_status")
+  emailError         String?                 @map("email_error") @db.VarChar(500)
+  emailSentAt        DateTime?               @map("email_sent_at") @db.Timestamptz(3)
+  lastEmailAttemptAt DateTime?               @map("last_email_attempt_at") @db.Timestamptz(3)
+  updatedByAdminId   String?                 @map("updated_by_admin_id")
+  createdAt          DateTime                @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt          DateTime                @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([status, createdAt])
+  @@index([emailStatus, createdAt])
+  @@index([email])
+  @@map("consultation_requests")
+}
+
+model AuditLog {
+  id           String  @id @default(cuid())
+  action       String
+  resourceType String  @map("resource_type")
+  resourceId   String? @map("resource_id")
+  before       Json?
+  after        Json?
+  ip           String?
+
+  createdAt DateTime @default(now()) @map("created_at")
+
+  userId String? @map("user_id")
+  user   User?   @relation(fields: [userId], references: [id])
+
+  @@index([userId])
+  @@index([resourceType, resourceId])
+  @@index([createdAt])
+  @@map("audit_logs")
+}
+
+model IntegrationSettings {
+  id                            String    @id @default("default")
+  lowStockThreshold             Int       @default(5) @map("low_stock_threshold")
+  googleClientId                String    @map("google_client_id")
+  smtpHost                      String    @map("smtp_host")
+  smtpPort                      Int       @map("smtp_port")
+  smtpSecure                    Boolean   @default(false) @map("smtp_secure")
+  smtpUser                      String    @map("smtp_user")
+  smtpPasswordCiphertext        String    @map("smtp_password_ciphertext")
+  smtpPasswordIv                String    @map("smtp_password_iv")
+  smtpPasswordAuthTag           String    @map("smtp_password_auth_tag")
+  smtpFrom                      String    @map("smtp_from")
+  smtpVerifiedAt                DateTime? @map("smtp_verified_at") @db.Timestamptz(3)
+  vnpayManaged                  Boolean   @default(false) @map("vnpay_managed")
+  vnpayEnabled                  Boolean   @default(false) @map("vnpay_enabled")
+  vnpayTmnCode                  String    @default("") @map("vnpay_tmn_code")
+  vnpayHashSecretCiphertext     String?   @map("vnpay_hash_secret_ciphertext")
+  vnpayHashSecretIv             String?   @map("vnpay_hash_secret_iv")
+  vnpayHashSecretAuthTag        String?   @map("vnpay_hash_secret_auth_tag")
+  vnpayPaymentUrl               String    @default("https://sandbox.vnpayment.vn/paymentv2/vpcpay.html") @map("vnpay_payment_url")
+  vnpayReturnUrl                String    @default("") @map("vnpay_return_url")
+  vnpayIpnUrl                   String    @default("") @map("vnpay_ipn_url")
+  facebookEnabled               Boolean   @default(false) @map("facebook_enabled")
+  facebookPageId                String?   @map("facebook_page_id")
+  facebookPageName              String?   @map("facebook_page_name")
+  facebookPageTokenCiphertext   String?   @map("facebook_page_token_ciphertext")
+  facebookPageTokenIv           String?   @map("facebook_page_token_iv")
+  facebookPageTokenAuthTag      String?   @map("facebook_page_token_auth_tag")
+  facebookAppSecretCiphertext   String?   @map("facebook_app_secret_ciphertext")
+  facebookAppSecretIv           String?   @map("facebook_app_secret_iv")
+  facebookAppSecretAuthTag      String?   @map("facebook_app_secret_auth_tag")
+  facebookVerifyTokenCiphertext String?   @map("facebook_verify_token_ciphertext")
+  facebookVerifyTokenIv         String?   @map("facebook_verify_token_iv")
+  facebookVerifyTokenAuthTag    String?   @map("facebook_verify_token_auth_tag")
+  facebookVerifiedAt            DateTime? @map("facebook_verified_at") @db.Timestamptz(3)
+  facebookWebhookVerifiedAt     DateTime? @map("facebook_webhook_verified_at") @db.Timestamptz(3)
+  aiManaged                     Boolean   @default(false) @map("ai_managed")
+  aiEnabled                     Boolean   @default(false) @map("ai_enabled")
+  aiProvider                    String    @default("openrouter") @map("ai_provider") @db.VarChar(32)
+  aiModel                       String    @default("") @map("ai_model") @db.VarChar(160)
+  aiApiKeyCiphertext            String?   @map("ai_api_key_ciphertext")
+  aiApiKeyIv                    String?   @map("ai_api_key_iv")
+  aiApiKeyAuthTag               String?   @map("ai_api_key_auth_tag")
+  updatedByAdminId              String?   @map("updated_by_admin_id")
+  createdAt                     DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt                     DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@map("integration_settings")
+}
+
+model LogisticsIntegrationSettings {
+  id                             String   @id @default("default")
+  shippingFallbackFees           Json     @default("[]") @map("shipping_fallback_fees")
+  vietmapKeyCiphertext           String?  @map("vietmap_key_ciphertext")
+  vietmapKeyIv                   String?  @map("vietmap_key_iv")
+  vietmapKeyAuthTag              String?  @map("vietmap_key_auth_tag")
+  ghnTokenCiphertext             String?  @map("ghn_token_ciphertext")
+  ghnTokenIv                     String?  @map("ghn_token_iv")
+  ghnTokenAuthTag                String?  @map("ghn_token_auth_tag")
+  ghnWebhookSecretCiphertext     String?  @map("ghn_webhook_secret_ciphertext")
+  ghnWebhookSecretIv             String?  @map("ghn_webhook_secret_iv")
+  ghnWebhookSecretAuthTag        String?  @map("ghn_webhook_secret_auth_tag")
+  ghnShopId                      String?  @map("ghn_shop_id")
+  ghnEnvironment                 String   @default("STAGING") @map("ghn_environment")
+  ghnOriginProvinceId            Int?     @map("ghn_origin_province_id")
+  ghnOriginProvinceName          String?  @map("ghn_origin_province_name")
+  ghnOriginWardId                Int?     @map("ghn_origin_ward_id")
+  ghnOriginWardName              String?  @map("ghn_origin_ward_name")
+  ahamoveApiKeyCiphertext        String?  @map("ahamove_api_key_ciphertext")
+  ahamoveApiKeyIv                String?  @map("ahamove_api_key_iv")
+  ahamoveApiKeyAuthTag           String?  @map("ahamove_api_key_auth_tag")
+  ahamoveMobile                  String?  @map("ahamove_mobile")
+  ahamovePartnerId               String?  @map("ahamove_partner_id")
+  ahamoveRegisteredName          String?  @map("ahamove_registered_name")
+  ahamoveApiDomain               String?  @map("ahamove_api_domain")
+  ahamovePickupName              String?  @map("ahamove_pickup_name")
+  ahamovePickupMobile            String?  @map("ahamove_pickup_mobile")
+  ahamovePickupAddress           String?  @map("ahamove_pickup_address")
+  ahamovePickupLat               Float?   @map("ahamove_pickup_lat")
+  ahamovePickupLng               Float?   @map("ahamove_pickup_lng")
+  ahamoveWebhookSecretCiphertext String?  @map("ahamove_webhook_secret_ciphertext")
+  ahamoveWebhookSecretIv         String?  @map("ahamove_webhook_secret_iv")
+  ahamoveWebhookSecretAuthTag    String?  @map("ahamove_webhook_secret_auth_tag")
+  updatedByAdminId               String?  @map("updated_by_admin_id")
+  createdAt                      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt                      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@map("logistics_integration_settings")
+}
