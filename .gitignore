@@ -8,6 +8,9 @@
 /be/.pntech-run-tsconfig.json
 /docs/
 /deploy/
+/AGENTS.md
+/docker-compose.local.yml
+/docker-compose.yml
 
 # Environment variables
 .env.staging
