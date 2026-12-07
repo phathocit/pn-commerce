@@ -6,6 +6,8 @@
 **/.next/
 /.fe-build-check-*/
 /be/.pntech-run-tsconfig.json
+/docs/
+/deploy/
 
 # Environment variables
 .env.staging
