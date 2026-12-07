@@ -133,14 +133,6 @@ FE và BE Docker build của commit bàn giao thành công; BE beta healthy, hom
 - Replaced the storefront accent palette with forest green, terracotta, warm ivory and charcoal. Shared storefront tokens/header and chat launcher follow the new palette; interface corner radii on home and About are kept at 4px (with no computed radii above 6px in the checked page content).
 - Orca browser visual review at 1440x900 and 390x844 confirmed both pages render without horizontal overflow; measured document width matched viewport width at 390px. Browser console showed no page errors. FE TypeScript check (`pnpm exec tsc --noEmit --incremental false`) succeeded. This was a visual/code verification pass, not a full purchase-flow acceptance test.
 
-## Local Ollama AI infrastructure (2026-11-25)
-
-- `ai-infra/compose.yml` runs locally available `alpine/ollama:latest`, whose image metadata identifies it as CPU-only, for local checks. It publishes the API only on `127.0.0.1:11434`, sets `OLLAMA_NUM_PARALLEL=1` and `OLLAMA_MAX_LOADED_MODELS=1`, and persists models in the named Docker volume `pntech-ai-local_ollama_models`.
-- Start from repository root with `docker compose -f ai-infra/compose.yml up -d`; check `http://127.0.0.1:11434/api/tags`. Pull models with `docker compose -f ai-infra/compose.yml exec ollama ollama pull <model>`.
-- `qwen3:1.7b` is downloaded in the volume. Inference via `/api/generate` was verified on CPU with thinking disabled; a short `2 + 2` prompt returned `4`.
-- `docker compose -f ai-infra/compose.yml down` keeps the model volume. Avoid `down --volumes` when models must be preserved.
-- The standalone stack is for a backend running on the Windows host. A backend in a separate Compose project needs explicit network integration; the localhost port is deliberately not exposed to the LAN.
-
 ## Website chat OpenRouter integration (2026-11-26)
 
 - Website customer text messages can receive an asynchronous AI reply through `ChatAiService`; the reply is stored as `AI_ASSISTANT` and emitted through the existing `/chat` Socket.IO gateway to the customer and admin conversation. Guest REST sends and authenticated Socket.IO/REST sends are wired. Images, product-advice cards, admin messages and external Facebook/Telegram channels do not trigger the AI.

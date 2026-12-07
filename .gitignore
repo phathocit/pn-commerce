@@ -5,7 +5,6 @@
 **/dist/
 **/.next/
 /.fe-build-check-*/
-/app/
 /be/.pntech-run-tsconfig.json
 
 # Environment variables
