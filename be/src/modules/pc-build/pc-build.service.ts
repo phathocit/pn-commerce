@@ -5,10 +5,7 @@ import { ErrorCode } from 'src/common/constants/error-code.constant';
 import { PrismaService } from 'src/infrastructure/database/prisma.service';
 import { getEffectivePrice } from '../product/product-pricing';
 import { PcBuildBudgetRangeDto, PcBuildGroupDto, PcBuildPresetDto } from './pc-build.dto';
-
-const partTypes: Record<PcBuildPartKey, string> = {
-  CPU: 'cpu', MAINBOARD: 'mainboard', RAM: 'ram', SSD: 'ssd', CASE: 'case', PSU: 'nguon-may-tinh', GPU: 'vga', COOLER: 'tan-nhiet-cpu',
-};
+import { hasPcBuildPartType, pcBuildCatalogPartTypes } from './pc-build-part-types';
 const requiredParts = [PcBuildPartKey.CPU, PcBuildPartKey.MAINBOARD, PcBuildPartKey.RAM, PcBuildPartKey.SSD, PcBuildPartKey.CASE, PcBuildPartKey.PSU];
 
 @Injectable()
@@ -39,7 +36,7 @@ export class PcBuildService {
     });
     return presets.map((preset) => {
       const items = preset.items.map(({ partKey, displayName, variant }) => {
-        const valid = variant.status === CommonStatus.ACTIVE && !variant.deletedAt && variant.product.status === ProductStatus.PUBLISHED && !variant.product.deletedAt && variant.product.productType?.slug === partTypes[partKey] && variant.pricingMode === PricingMode.FIXED && variant.price != null;
+        const valid = variant.status === CommonStatus.ACTIVE && !variant.deletedAt && variant.product.status === ProductStatus.PUBLISHED && !variant.product.deletedAt && hasPcBuildPartType(partKey, variant.product.productType?.slug) && variant.pricingMode === PricingMode.FIXED && variant.price != null;
         const price = valid ? getEffectivePrice(variant) : null;
         return {
           partKey,
@@ -146,7 +143,7 @@ export class PcBuildService {
     const term = q.trim().slice(0, 100);
     return this.prisma.productVariant.findMany({
       where: { deletedAt: null, status: CommonStatus.ACTIVE, pricingMode: PricingMode.FIXED, price: { not: null }, product: {
-        status: ProductStatus.PUBLISHED, deletedAt: null, productType: { slug: partTypes[partKey] },
+        status: ProductStatus.PUBLISHED, deletedAt: null, productType: { slug: { in: [...pcBuildCatalogPartTypes[partKey]] } },
         ...(term ? { OR: [{ name: { contains: term, mode: 'insensitive' } }, { variants: { some: { sku: { contains: term, mode: 'insensitive' } } } }] } : {}),
       } },
       select: { id: true, sku: true, price: true, optionValues: { include: { value: { include: { option: { select: { name: true } } } } } }, product: { select: { name: true, slug: true } } },
@@ -162,7 +159,7 @@ export class PcBuildService {
     const byId = new Map(variants.map((variant) => [variant.id, variant]));
     const invalid = items.find((item) => {
       const variant = byId.get(item.variantId);
-      return !variant || variant.status !== CommonStatus.ACTIVE || variant.pricingMode !== PricingMode.FIXED || variant.price == null || variant.product.status !== ProductStatus.PUBLISHED || variant.product.deletedAt || variant.product.productType?.slug !== partTypes[item.partKey];
+      return !variant || variant.status !== CommonStatus.ACTIVE || variant.pricingMode !== PricingMode.FIXED || variant.price == null || variant.product.status !== ProductStatus.PUBLISHED || variant.product.deletedAt || !hasPcBuildPartType(item.partKey, variant.product.productType?.slug);
     });
     if (invalid) throw new BadRequestAppException(ErrorCode.SYS_VALIDATION_ERROR, [{ field: 'items', message: 'Có phiên bản không còn bán, chưa có giá cố định hoặc không thuộc đúng loại linh kiện.' }]);
     return variants.reduce((total, variant) => total + Number(variant.price), 0);

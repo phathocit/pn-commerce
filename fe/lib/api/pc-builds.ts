@@ -4,6 +4,7 @@ export type PcBuildCategory = string;
 export type PcBuildBudgetRange = { id: string; groupId: string; name: string; minBudget: number | string; maxBudget: number | string; status: "ACTIVE" | "INACTIVE"; sortOrder: number };
 export type PcBuildGroup = { id: string; name: string; requiresBudget: boolean; status: "ACTIVE" | "INACTIVE"; sortOrder: number; budgetRanges?: PcBuildBudgetRange[]; _count?: { presets: number } };
 export type PcBuildPartKey = "CPU" | "MAINBOARD" | "RAM" | "SSD" | "CASE" | "PSU" | "GPU" | "COOLER";
+export type PcBuildCatalogPartKey = PcBuildPartKey | "HDD" | "MONITOR" | "KEYBOARD_MOUSE" | "WINDOWS";
 export type PcBuildPart = { partKey: PcBuildPartKey; variantId: string; displayName: string | null; productName: string; productSlug: string; sku: string | null; variantLabel: string; price: number | null; availableQuantity: number | null; inventoryMode: "TRACKED" | "ORDER_ON_REQUEST"; valid: boolean };
 export type PcBuildPreset = { id: string; categoryId: string; category: PcBuildGroup; budgetRangeId: string | null; budgetRange: PcBuildBudgetRange | null; name: string; description: string | null; imageStorageKey: string | null; minBudget: number | null; maxBudget: number | null; totalPrice: number; usable: boolean; items: PcBuildPart[] };
 export type AdminPcBuildPreset = { id: string; categoryId: string; category: PcBuildGroup; budgetRangeId: string | null; budgetRange: PcBuildBudgetRange | null; name: string; description: string | null; imageStorageKey: string | null; minBudget: string | number | null; maxBudget: string | number | null; status: "ACTIVE" | "INACTIVE"; sortOrder: number; items: Array<{ id: string; partKey: PcBuildPartKey; variantId: string; displayName: string | null; variant: { id: string; sku: string | null; price: string | number | null; product: { name: string; slug: string; status: string; productType: { slug: string } | null }; optionValues: { value: { value: string; option: { name: string } } }[] } }> };
@@ -47,6 +48,8 @@ function getCachedPresets(key: string) {
 }
 
 export const getPcBuildGroups = () => browserApi<PcBuildGroup[]>("/pc-builds/groups", { skipAuth: true, cache: "no-store" });
+export const getPcBuildProducts = (partKey: PcBuildCatalogPartKey, params: URLSearchParams) =>
+  browserApi<ProductListResponse>(`/pc-builds/products?${new URLSearchParams({ ...Object.fromEntries(params), partKey })}`, { skipAuth: true, preserveMeta: true, cache: "no-store" });
 export function getPcBuildPresets(categoryId?: PcBuildCategory) {
   const key = categoryId ?? "all";
   const cached = getCachedPresets(key);

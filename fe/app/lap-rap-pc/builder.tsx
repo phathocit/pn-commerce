@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { browserApi } from '@/lib/http/browser-api';
-import { getMediaUrl, type ApiProduct, type ApiVariant, type ProductListResponse } from '@/lib/api/products';
+import { getAvailableQuantity, getMediaUrl, type ApiProduct, type ApiVariant, type ProductListResponse } from '@/lib/api/products';
 import { useCartStore, type CartProduct } from '@/store/use-cart-store';
 import { useAuthStore } from '@/features/auth/stores/auth.store';
 import { toast } from '@/components/shared/toast';
@@ -16,22 +16,22 @@ import { Breadcrumb } from '@/components/shared/breadcrumb';
 import { PageContainer } from '@/components/shared/page-container';
 import { Carousel, CarouselContent, CarouselItem, type CarouselApi } from '@/components/ui/carousel';
 import { createUuid } from '@/lib/utils/uuid';
-import { getPcBuildGroups, getPcBuildPresets, type PcBuildCategory, type PcBuildGroup, type PcBuildPreset } from '@/lib/api/pc-builds';
+import { getPcBuildGroups, getPcBuildPresets, getPcBuildProducts, type PcBuildCatalogPartKey, type PcBuildCategory, type PcBuildGroup, type PcBuildPreset } from '@/lib/api/pc-builds';
 import { ArrowDown, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight, CircleAlert, CircuitBoard, ClipboardList, Computer, Cpu, Fan, FileDown, FolderOpen, Gpu, HardDrive, Keyboard, LoaderCircle, MemoryStick, Monitor, Pencil, Plus, Power, Search, ShoppingCart, Trash2, X, CreditCard, PanelsTopLeft } from 'lucide-react';
 
-const PARTS: { key: PcPartKey; type: string; title: string; short: string; hint: string; image: string; required: boolean; icon: typeof Cpu; iconTone: string; iconTile: string }[] = [
-  { key: 'cpu', type: 'cpu', title: 'Bộ xử lý (CPU)', short: 'CPU', hint: 'Chọn CPU làm nền tảng cho cấu hình của bạn.', image: '/cate/cpu.png', required: true, icon: Cpu, iconTone: 'text-blue-700', iconTile: 'from-blue-100 to-sky-50 ring-blue-200/70' },
-  { key: 'mainboard', type: 'mainboard', title: 'Bo mạch chủ', short: 'Mainboard', hint: 'Cần tương thích với socket CPU và chuẩn RAM.', image: '/cate/main.png', required: true, icon: CircuitBoard, iconTone: 'text-cyan-700', iconTile: 'from-cyan-100 to-teal-50 ring-cyan-200/70' },
-  { key: 'ram', type: 'ram', title: 'Bộ nhớ RAM', short: 'RAM', hint: 'Đối chiếu thế hệ RAM với khả năng hỗ trợ của mainboard.', image: '/cate/ram.png', required: true, icon: MemoryStick, iconTone: 'text-violet-700', iconTile: 'from-violet-100 to-fuchsia-50 ring-violet-200/70' },
-  { key: 'ssd', type: 'ssd', title: 'Ổ lưu trữ', short: 'SSD', hint: 'Chọn dung lượng và chuẩn kết nối phù hợp nhu cầu.', image: '/cate/ocung.jpg', required: true, icon: HardDrive, iconTone: 'text-indigo-700', iconTile: 'from-indigo-100 to-blue-50 ring-indigo-200/70' },
-  { key: 'hdd', type: 'hdd', title: 'Ổ cứng HDD', short: 'HDD', hint: 'Thêm HDD để tăng dung lượng lưu trữ dữ liệu.', image: '/cate/ocung.jpg', required: false, icon: HardDrive, iconTone: 'text-indigo-700', iconTile: 'from-indigo-100 to-blue-50 ring-indigo-200/70' },
-  { key: 'case', type: 'case', title: 'Thùng máy (Case)', short: 'Case', hint: 'Kiểm tra kích thước mainboard và không gian lắp linh kiện.', image: '/cate/case.jpg', required: true, icon: Computer, iconTone: 'text-slate-700', iconTile: 'from-slate-200 to-slate-50 ring-slate-300/70' },
-  { key: 'psu', type: 'nguon-may-tinh', title: 'Nguồn máy tính', short: 'Nguồn', hint: 'Chọn công suất phù hợp với CPU và card đồ họa.', image: '/cate/nguon.jpg', required: true, icon: Power, iconTone: 'text-amber-700', iconTile: 'from-amber-100 to-orange-50 ring-amber-200/70' },
-  { key: 'gpu', type: 'vga', title: 'Card đồ họa (VGA)', short: 'VGA', hint: 'Thêm VGA nếu bạn cần chơi game, thiết kế hoặc xử lý đồ họa.', image: '/cate/card.png', required: false, icon: Gpu, iconTone: 'text-fuchsia-700', iconTile: 'from-fuchsia-100 to-pink-50 ring-fuchsia-200/70' },
-  { key: 'cooler', type: 'tan-nhiet-cpu', title: 'Tản nhiệt CPU', short: 'Tản nhiệt', hint: 'Có thể nâng cấp tản nhiệt theo nhu cầu làm mát.', image: '/cate/tannhiet.png', required: false, icon: Fan, iconTone: 'text-teal-700', iconTile: 'from-teal-100 to-emerald-50 ring-teal-200/70' },
-  { key: 'monitor', type: 'man-hinh', title: 'Màn hình', short: 'Màn hình', hint: 'Chọn màn hình phù hợp nhu cầu làm việc hoặc giải trí.', image: '/cate/manhinh.jpg', required: false, icon: Monitor, iconTone: 'text-sky-700', iconTile: 'from-sky-100 to-cyan-50 ring-sky-200/70' },
-  { key: 'keyboardMouse', type: 'keyboard-mouse', title: 'Bàn phím và chuột', short: 'Phím + chuột', hint: 'Chọn bộ bàn phím và chuột để hoàn thiện góc máy.', image: '/cate/banphim.jpg', required: false, icon: Keyboard, iconTone: 'text-violet-700', iconTile: 'from-violet-100 to-fuchsia-50 ring-violet-200/70' },
-  { key: 'windows', type: 'ban-quyen-phan-mem', title: 'Bản quyền Windows', short: 'Windows', hint: 'Chọn giấy phép Windows chính hãng cho máy tính.', image: '/cate/key.jpg', required: false, icon: PanelsTopLeft, iconTone: 'text-blue-700', iconTile: 'from-blue-100 to-sky-50 ring-blue-200/70' },
+const PARTS: { key: PcPartKey; partKey: PcBuildCatalogPartKey; title: string; short: string; hint: string; image: string; required: boolean; icon: typeof Cpu; iconTone: string; iconTile: string }[] = [
+  { key: 'cpu', partKey: 'CPU', title: 'Bộ xử lý (CPU)', short: 'CPU', hint: 'Chọn CPU làm nền tảng cho cấu hình của bạn.', image: '/cate/cpu.png', required: true, icon: Cpu, iconTone: 'text-blue-700', iconTile: 'from-blue-100 to-sky-50 ring-blue-200/70' },
+  { key: 'mainboard', partKey: 'MAINBOARD', title: 'Bo mạch chủ', short: 'Mainboard', hint: 'Cần tương thích với socket CPU và chuẩn RAM.', image: '/cate/main.png', required: true, icon: CircuitBoard, iconTone: 'text-cyan-700', iconTile: 'from-cyan-100 to-teal-50 ring-cyan-200/70' },
+  { key: 'ram', partKey: 'RAM', title: 'Bộ nhớ RAM', short: 'RAM', hint: 'Đối chiếu thế hệ RAM với khả năng hỗ trợ của mainboard.', image: '/cate/ram.png', required: true, icon: MemoryStick, iconTone: 'text-violet-700', iconTile: 'from-violet-100 to-fuchsia-50 ring-violet-200/70' },
+  { key: 'ssd', partKey: 'SSD', title: 'Ổ lưu trữ', short: 'SSD', hint: 'Chọn dung lượng và chuẩn kết nối phù hợp nhu cầu.', image: '/cate/ocung.jpg', required: true, icon: HardDrive, iconTone: 'text-indigo-700', iconTile: 'from-indigo-100 to-blue-50 ring-indigo-200/70' },
+  { key: 'hdd', partKey: 'HDD', title: 'Ổ cứng HDD', short: 'HDD', hint: 'Thêm HDD để tăng dung lượng lưu trữ dữ liệu.', image: '/cate/ocung.jpg', required: false, icon: HardDrive, iconTone: 'text-indigo-700', iconTile: 'from-indigo-100 to-blue-50 ring-indigo-200/70' },
+  { key: 'case', partKey: 'CASE', title: 'Thùng máy (Case)', short: 'Case', hint: 'Kiểm tra kích thước mainboard và không gian lắp linh kiện.', image: '/cate/case.jpg', required: true, icon: Computer, iconTone: 'text-slate-700', iconTile: 'from-slate-200 to-slate-50 ring-slate-300/70' },
+  { key: 'psu', partKey: 'PSU', title: 'Nguồn máy tính', short: 'Nguồn', hint: 'Chọn công suất phù hợp với CPU và card đồ họa.', image: '/cate/nguon.jpg', required: true, icon: Power, iconTone: 'text-amber-700', iconTile: 'from-amber-100 to-orange-50 ring-amber-200/70' },
+  { key: 'gpu', partKey: 'GPU', title: 'Card đồ họa (VGA)', short: 'VGA', hint: 'Thêm VGA nếu bạn cần chơi game, thiết kế hoặc xử lý đồ họa.', image: '/cate/card.png', required: false, icon: Gpu, iconTone: 'text-fuchsia-700', iconTile: 'from-fuchsia-100 to-pink-50 ring-pink-200/70' },
+  { key: 'cooler', partKey: 'COOLER', title: 'Tản nhiệt CPU', short: 'Tản nhiệt', hint: 'Có thể nâng cấp tản nhiệt theo nhu cầu làm mát.', image: '/cate/tannhiet.png', required: false, icon: Fan, iconTone: 'text-teal-700', iconTile: 'from-teal-100 to-emerald-50 ring-teal-200/70' },
+  { key: 'monitor', partKey: 'MONITOR', title: 'Màn hình', short: 'Màn hình', hint: 'Chọn màn hình phù hợp nhu cầu làm việc hoặc giải trí.', image: '/cate/manhinh.jpg', required: false, icon: Monitor, iconTone: 'text-sky-700', iconTile: 'from-sky-100 to-cyan-50 ring-sky-200/70' },
+  { key: 'keyboardMouse', partKey: 'KEYBOARD_MOUSE', title: 'Bàn phím và chuột', short: 'Phím + chuột', hint: 'Chọn bộ bàn phím và chuột để hoàn thiện góc máy.', image: '/cate/banphim.jpg', required: false, icon: Keyboard, iconTone: 'text-violet-700', iconTile: 'from-violet-100 to-fuchsia-50 ring-fuchsia-200/70' },
+  { key: 'windows', partKey: 'WINDOWS', title: 'Bản quyền Windows', short: 'Windows', hint: 'Chọn giấy phép Windows chính hãng cho máy tính.', image: '/cate/key.jpg', required: false, icon: PanelsTopLeft, iconTone: 'text-blue-700', iconTile: 'from-blue-100 to-sky-50 ring-blue-200/70' },
 ];
 const REQUIRED_PARTS = PARTS.filter((part) => part.required);
 const OPTIONAL_PARTS = PARTS.filter((part) => !part.required);
@@ -128,7 +128,7 @@ function variantLabel(variant: ApiVariant) {
 
 function stockLabel(variant: ApiVariant) {
   if (variant.inventoryMode === 'ORDER_ON_REQUEST') return { label: 'Đặt theo yêu cầu', className: 'bg-amber-50 text-amber-800' };
-  const quantity = variant.inventories?.reduce((sum, item) => sum + item.quantity, 0) ?? 0;
+  const quantity = getAvailableQuantity(variant);
   return quantity > 0
     ? { label: 'Còn hàng', className: 'bg-emerald-50 text-emerald-700' }
     : { label: 'Tạm hết hàng', className: 'bg-slate-100 text-slate-500' };
@@ -290,9 +290,9 @@ export function PcBuilder() {
     for (const key of loadedSuggestionParts) {
       if (requestedSuggestions.current.has(key)) continue;
       requestedSuggestions.current.add(key);
-      const type = PARTS.find((part) => part.key === key)!.type;
-      const params = new URLSearchParams({ productType: type, page: '1', limit: '24', sort: 'newest' });
-      browserApi<ProductListResponse>(`/catalog/products?${params}`, { skipAuth: true, preserveMeta: true, cache: 'no-store' })
+      const partKey = PARTS.find((part) => part.key === key)!.partKey;
+      const params = new URLSearchParams({ page: '1', limit: '24', sort: 'newest' });
+      getPcBuildProducts(partKey, params)
         .then((result) => setSuggestionProducts((current) => ({ ...current, [key]: result.data })))
         .catch(() => setSuggestionProducts((current) => ({ ...current, [key]: [] })));
     }
@@ -359,9 +359,9 @@ export function PcBuilder() {
     const timer = window.setTimeout(() => {
       setLoading(true);
       setLoadError('');
-      const params = new URLSearchParams({ productType: PARTS.find((item) => item.key === activePart)!.type, page: String(page), limit: '100' });
+      const params = new URLSearchParams({ page: String(page), limit: '100' });
       if (query.trim()) params.set('q', query.trim());
-      browserApi<ProductListResponse>(`/catalog/products?${params}`, { skipAuth: true, preserveMeta: true, cache: 'no-store' })
+      getPcBuildProducts(PARTS.find((item) => item.key === activePart)!.partKey, params)
         .then((result) => {
           if (!current) return;
           setProducts((existing) => page > 1 ? [...existing, ...result.data] : result.data);

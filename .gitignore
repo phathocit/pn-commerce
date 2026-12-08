@@ -8,8 +8,15 @@
 /.fe-build-check-*/
 /be/.pntech-run-tsconfig.json
 /docs/
+!/docs/
+!/docs/note/
+!/docs/note/COOLIFY_SECURITY_BASELINE.md
 /deploy/
+/AGENT.md
 /AGENTS.md
+**/AGENT.md
+**/AGENTS.md
+**/.agents/
 /docker-compose.local.yml
 /docker-compose.yml
 

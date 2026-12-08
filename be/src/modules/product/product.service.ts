@@ -1155,7 +1155,14 @@ export class ProductService {
       });
     }
 
-    if (query.productType) {
+    if (Array.isArray(query.productTypes) && query.productTypes.length) {
+      andConditions.push({
+        productType: {
+          slug: { in: query.productTypes },
+          deletedAt: null,
+        },
+      });
+    } else if (query.productType) {
       andConditions.push({
         productType: {
           OR: [{ slug: query.productType }, { id: query.productType }],

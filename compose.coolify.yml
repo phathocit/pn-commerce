@@ -1,0 +1,214 @@
+name: pntech-coolify
+
+# Coolify Git-based Docker Compose resource.
+# Route https://<PNTECH_DOMAIN>/ to service "fe" port 3000.
+# Route https://<PNTECH_DOMAIN>/socket.io to service "be" port 3000 for Socket.IO.
+# Do not publish PostgreSQL, Redis, MinIO, or BE ports on the host.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: pntech
+      POSTGRES_USER: pntech_owner
+      POSTGRES_PASSWORD: ${POSTGRES_ADMIN_PASSWORD:?Set POSTGRES_ADMIN_PASSWORD in Coolify}
+      POSTGRES_APP_USER: pntech_app
+      POSTGRES_APP_PASSWORD: ${POSTGRES_APP_PASSWORD:?Set URL-safe POSTGRES_APP_PASSWORD in Coolify}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./ops/coolify/postgres-app-role.sql:/docker-entrypoint-initdb.d/10-pntech-app-role.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pntech_owner -d pntech"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    networks: [internal]
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    networks: [internal]
+
+  minio:
+    image: ghcr.io/coollabsio/minio:RELEASE.2025-10-15T17-29-55Z
+    restart: unless-stopped
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Set MINIO_ROOT_USER in Coolify}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in Coolify}
+      MC_HOST_local: http://${MINIO_ROOT_USER:?Set MINIO_ROOT_USER in Coolify}:${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in Coolify}@127.0.0.1:9000
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 15s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    networks: [internal]
+
+  minio-init:
+    image: ghcr.io/coollabsio/mx:0.1.0
+    restart: "no"
+    entrypoint: ["/bin/sh", "/bootstrap/minio-bootstrap.sh"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Set MINIO_ROOT_USER in Coolify}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in Coolify}
+      MINIO_APP_ACCESS_KEY: ${MINIO_APP_ACCESS_KEY:?Set MINIO_APP_ACCESS_KEY in Coolify}
+      MINIO_APP_SECRET_KEY: ${MINIO_APP_SECRET_KEY:?Set MINIO_APP_SECRET_KEY in Coolify}
+      MINIO_BUCKET: pntech
+    volumes:
+      - ./ops/coolify/minio-bootstrap.sh:/bootstrap/minio-bootstrap.sh:ro
+      - ./ops/coolify/minio-app-policy.json:/bootstrap/minio-app-policy.json:ro
+    depends_on:
+      minio:
+        condition: service_healthy
+    networks: [internal]
+
+  db-migrate:
+    build:
+      context: ./be
+      dockerfile: Dockerfile
+      target: builder
+    restart: "no"
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: postgresql://pntech_app:${POSTGRES_APP_PASSWORD:?Set URL-safe POSTGRES_APP_PASSWORD in Coolify}@postgres:5432/pntech?schema=public
+    command: ["npx", "prisma", "migrate", "deploy"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [internal]
+
+  seed-admin:
+    profiles: [bootstrap]
+    build:
+      context: ./be
+      dockerfile: Dockerfile
+      target: builder
+    restart: "no"
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: postgresql://pntech_app:${POSTGRES_APP_PASSWORD:?Set URL-safe POSTGRES_APP_PASSWORD in Coolify}@postgres:5432/pntech?schema=public
+      SEED_ADMIN_EMAIL: ${SEED_ADMIN_EMAIL:-}
+      SEED_ADMIN_PASSWORD: ${SEED_ADMIN_PASSWORD:-}
+      SEED_TEST_CATALOG: ${SEED_TEST_CATALOG:-false}
+    command: ["npm", "run", "db:seed"]
+    depends_on:
+      db-migrate:
+        condition: service_completed_successfully
+    networks: [internal]
+
+  be:
+    build:
+      context: ./be
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    expose: ["3000"]
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      AUTH_COOKIE_SECURE: "true"
+      PNTECH_DEMO_MODE: "false"
+      DATABASE_URL: postgresql://pntech_app:${POSTGRES_APP_PASSWORD:?Set URL-safe POSTGRES_APP_PASSWORD in Coolify}@postgres:5432/pntech?schema=public
+      FRONTEND_URL: ${PUBLIC_SITE_URL:?Set PUBLIC_SITE_URL in Coolify}
+      CORS_ORIGINS: ${PUBLIC_SITE_URL:?Set PUBLIC_SITE_URL in Coolify}
+      AI_PROVIDER: ${AI_PROVIDER:-disabled}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openai/gpt-4o-mini}
+      OPENROUTER_BASE_URL: ${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      MINIO_ENDPOINT: minio
+      MINIO_PORT: 9000
+      MINIO_USE_SSL: "false"
+      MINIO_ACCESS_KEY: ${MINIO_APP_ACCESS_KEY:?Set MINIO_APP_ACCESS_KEY in Coolify}
+      MINIO_SECRET_KEY: ${MINIO_APP_SECRET_KEY:?Set MINIO_APP_SECRET_KEY in Coolify}
+      MINIO_BUCKET: pntech
+      MINIO_PUBLIC_URL: ${PUBLIC_SITE_URL:?Set PUBLIC_SITE_URL in Coolify}/media
+      JWT_ACCESS_SECRET: ${JWT_ACCESS_SECRET:?Set JWT_ACCESS_SECRET (32+ chars) in Coolify}
+      JWT_ACCESS_EXPIRES_IN_SECONDS: ${JWT_ACCESS_EXPIRES_IN_SECONDS:-900}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:?Set JWT_REFRESH_SECRET (32+ chars) in Coolify}
+      JWT_REFRESH_EXPIRES_IN_SECONDS: ${JWT_REFRESH_EXPIRES_IN_SECONDS:-604800}
+      PASSWORD_RESET_EXPIRES_SECONDS: ${PASSWORD_RESET_EXPIRES_SECONDS:-900}
+      AUTH_REFRESH_GRACE_SECONDS: ${AUTH_REFRESH_GRACE_SECONDS:-10}
+      AUTH_REFRESH_GRACE_MAX_TOKENS: ${AUTH_REFRESH_GRACE_MAX_TOKENS:-3}
+      MAIL_HOST: ${MAIL_HOST:-smtp.gmail.com}
+      MAIL_PORT: ${MAIL_PORT:-465}
+      MAIL_SECURE: ${MAIL_SECURE:-true}
+      MAIL_USER: ${MAIL_USER:?Set production MAIL_USER in Coolify}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:?Set production MAIL_PASSWORD in Coolify}
+      MAIL_FROM: ${MAIL_FROM:?Set production MAIL_FROM in Coolify}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:?Set production GOOGLE_CLIENT_ID in Coolify}
+      GOOGLE_CLIENT_CALLBACK_URL: ${GOOGLE_CLIENT_CALLBACK_URL:-${PUBLIC_SITE_URL:?Set PUBLIC_SITE_URL in Coolify}/api/auth/callback/google}
+      TELEGRAM_CONFIG_ENCRYPTION_KEY: ${TELEGRAM_CONFIG_ENCRYPTION_KEY:?Set a stable 64-hex TELEGRAM_CONFIG_ENCRYPTION_KEY in Coolify}
+      META_GRAPH_API_VERSION: ${META_GRAPH_API_VERSION:-v26.0}
+    depends_on:
+      db-migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+      minio-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/v1').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    networks: [application, internal]
+
+  fe:
+    build:
+      context: ./fe
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_SITE_URL: ${PUBLIC_SITE_URL:?Set PUBLIC_SITE_URL in Coolify}
+        NEXT_PUBLIC_LEGACY_CATEGORY_REDIRECT_STATUS: ${LEGACY_CATEGORY_REDIRECT_STATUS:-}
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+      - /app/.next/cache:rw,noexec,nosuid,size=256m,uid=1000,gid=1000
+    expose: ["3000"]
+    environment:
+      NODE_ENV: production
+      API_INTERNAL_URL: http://be:3000/api/v1
+    depends_on:
+      be:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 20s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    networks: [application]
+
+networks:
+  application: {}
+  internal:
+    internal: true
+
+volumes:
+  postgres_data:
+  redis_data:
+  minio_data:

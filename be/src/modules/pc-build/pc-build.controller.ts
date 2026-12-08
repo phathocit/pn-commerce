@@ -12,11 +12,27 @@ import { RolesGuard } from 'src/common/guards/roles.guard';
 import { PcBuildBudgetRangeDto, PcBuildGroupDto, PcBuildPresetDto } from './pc-build.dto';
 import { PcBuildService } from './pc-build.service';
 import { PublicProductCatalogRateLimitGuard } from '../product/public-product-catalog-rate-limit.guard';
+import { ProductService } from '../product/product.service';
+import { isPcBuildCatalogPartKey, pcBuildCatalogPartTypes } from './pc-build-part-types';
 
 @ApiTags('PC Builds')
 @Controller('pc-builds')
 export class PcBuildController {
-  constructor(private readonly pcBuilds: PcBuildService) {}
+  constructor(private readonly pcBuilds: PcBuildService, private readonly products: ProductService) {}
+
+  @Get('products')
+  @UseGuards(PublicProductCatalogRateLimitGuard)
+  @ApiOperation({ summary: 'Danh sách sản phẩm theo khóa linh kiện PC Builder' })
+  productsByPart(@Query() query: Record<string, string>) {
+    const partKey = query.partKey?.toUpperCase();
+    if (!partKey || !isPcBuildCatalogPartKey(partKey)) throw new BadRequestAppException(ErrorCode.SYS_VALIDATION_ERROR, [{ field: 'partKey', message: 'Loại linh kiện không hợp lệ.' }]);
+    return this.products.findAllPublic({
+      ...query,
+      productTypes: [...pcBuildCatalogPartTypes[partKey]],
+      productType: undefined,
+      sort: query.sort ?? 'newest',
+    });
+  }
 
   @Get('groups')
   @UseGuards(PublicProductCatalogRateLimitGuard)
