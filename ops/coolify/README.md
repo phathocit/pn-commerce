@@ -30,7 +30,7 @@ The Compose file sets `PNTECH_DEMO_MODE=false`; do not change it for production.
 ## First deployment
 
 1. Enter all required Coolify variables and confirm the HTTPS hostname, Git branch, repository root, and new empty database volume.
-2. Deploy the Compose resource. PostgreSQL initializes the app role on first volume creation; `db-migrate` applies Prisma migrations; `minio-init` creates the private bucket and scoped app account before BE starts.
+2. Deploy the Compose resource. `postgres-init` creates or updates the app role after PostgreSQL is healthy; `db-migrate` applies Prisma migrations; `minio-init` creates the private bucket and scoped app account before BE starts.
 3. Create the initial administrator once. Set `SEED_ADMIN_EMAIL` and `SEED_ADMIN_PASSWORD` (at least 16 characters), then run `seed-admin` with the `bootstrap` profile from the Coolify resource's deployment directory. Do not run it on every deploy: the seed updates the admin password to the configured value.
 4. Verify the storefront, sign-in, API requests, image upload/read/delete, and Socket.IO over WebSocket. Configure and test regular PostgreSQL and MinIO backups before storing real business data.
 
