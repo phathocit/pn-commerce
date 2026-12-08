@@ -96,16 +96,49 @@ services:
   minio-init:
     image: ghcr.io/coollabsio/mx:0.1.0
     restart: "no"
-    entrypoint: ["/bin/sh", "/bootstrap/minio-bootstrap.sh"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        mc alias set pntech http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD"
+        echo "MinIO bootstrap: root connection ready"
+        mc mb --ignore-existing "pntech/$$MINIO_BUCKET"
+        echo "MinIO bootstrap: bucket '$$MINIO_BUCKET' is ready"
+
+        cat > /tmp/minio-app-policy.json <<'POLICY'
+        {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Action": ["s3:ListBucket", "s3:GetBucketLocation"],
+              "Resource": ["arn:aws:s3:::pntech"]
+            },
+            {
+              "Effect": "Allow",
+              "Action": ["s3:GetObject", "s3:PutObject", "s3:DeleteObject"],
+              "Resource": ["arn:aws:s3:::pntech/*"]
+            }
+          ]
+        }
+        POLICY
+
+        if ! mc admin policy info pntech pntech-app >/dev/null 2>&1; then
+          mc admin policy create pntech pntech-app /tmp/minio-app-policy.json
+        fi
+        echo "MinIO bootstrap: app policy is ready"
+
+        if ! mc admin user info pntech "$$MINIO_APP_ACCESS_KEY" >/dev/null 2>&1; then
+          mc admin user add pntech "$$MINIO_APP_ACCESS_KEY" "$$MINIO_APP_SECRET_KEY"
+        fi
+
+        mc admin policy attach pntech pntech-app --user "$$MINIO_APP_ACCESS_KEY"
+        echo "MinIO bootstrap: app user policy attached"
     environment:
       MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Set MINIO_ROOT_USER in Coolify}
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in Coolify}
       MINIO_APP_ACCESS_KEY: ${MINIO_APP_ACCESS_KEY:?Set MINIO_APP_ACCESS_KEY in Coolify}
       MINIO_APP_SECRET_KEY: ${MINIO_APP_SECRET_KEY:?Set MINIO_APP_SECRET_KEY in Coolify}
       MINIO_BUCKET: pntech
-    volumes:
-      - ./ops/coolify/minio-bootstrap.sh:/bootstrap/minio-bootstrap.sh:ro
-      - ./ops/coolify/minio-app-policy.json:/bootstrap/minio-app-policy.json:ro
     depends_on:
       minio:
         condition: service_healthy
