@@ -94,7 +94,7 @@ services:
     networks: [internal]
 
   minio-init:
-    image: ghcr.io/coollabsio/mx:0.1.0
+    image: ghcr.io/coollabsio/mx:0.2.1
     restart: "no"
     entrypoint: ["/bin/sh", "-ec"]
     command:
