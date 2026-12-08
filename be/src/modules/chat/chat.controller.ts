@@ -241,6 +241,30 @@ export class ChatController {
     return this.telegram.adminSettings();
   }
 
+  @Post('admin/telegram/group-pairing')
+  @Roles('ADMIN')
+  async createTelegramGroupPairing(
+    @CurrentUser() user: AuthUser,
+    @Body() body: { botToken?: string },
+  ) {
+    await this.chat.assertAdminRole(user.userId);
+    if (body?.botToken !== undefined && (typeof body.botToken !== 'string' || body.botToken.length > 256))
+      throw new BadRequestException('Bot Token Telegram không hợp lệ.');
+    return this.telegram.createGroupPairingCode(body ?? {});
+  }
+
+  @Post('admin/telegram/group-pairing/discover')
+  @Roles('ADMIN')
+  async discoverTelegramGroupPairing(
+    @CurrentUser() user: AuthUser,
+    @Body() body: { code: string },
+  ) {
+    await this.chat.assertAdminRole(user.userId);
+    if (typeof body?.code !== 'string' || !/^[A-Fa-f0-9]{12}$/.test(body.code.trim()))
+      throw new BadRequestException('Mã ghép nhóm Telegram không hợp lệ.');
+    return this.telegram.discoverGroupPairing(body.code);
+  }
+
   @Post('admin/telegram/test')
   @Roles('ADMIN')
   async testTelegramSettings(

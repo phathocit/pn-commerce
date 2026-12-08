@@ -54,6 +54,7 @@ type TelegramTest = {
   groupTitle: string;
   groupChatId: string;
 };
+type TelegramGroupPairing = { code: string; commandText: string; expiresAt: string };
 type TelegramTopicKey = "CONSULTATIONS" | "ORDERS" | "PAYMENTS" | "SHIPPING" | "SYSTEM" | "REVIEWS";
 type TelegramNotifications = {
   enabled: boolean;
@@ -104,6 +105,8 @@ export default function AdminSettingsPage() {
   const [telegramGroupId, setTelegramGroupId] = useState("");
   const [telegramToken, setTelegramToken] = useState("");
   const [telegramMode, setTelegramMode] = useState<TelegramStatus["mode"]>("WEBHOOK");
+  const [telegramGroupPairing, setTelegramGroupPairing] = useState<TelegramGroupPairing | null>(null);
+  const [telegramGroupPairingBusy, setTelegramGroupPairingBusy] = useState(false);
   const [telegramLinkCode, setTelegramLinkCode] = useState("");
   const [telegramLinkBusy, setTelegramLinkBusy] = useState(false);
   const [telegramTest, setTelegramTest] = useState<TelegramTest | null>(null);
@@ -399,6 +402,54 @@ export default function AdminSettingsPage() {
     } finally { setSmtpTesting(false); }
   };
 
+  const createTelegramGroupPairing = async () => {
+    setTelegramGroupPairingBusy(true); setError(""); setNotice(""); setTelegramTest(null);
+    try {
+      const result = await browserApi<TelegramGroupPairing>("/chat/admin/telegram/group-pairing", {
+        method: "POST",
+        body: JSON.stringify(telegramToken.trim() ? { botToken: telegramToken.trim() } : {}),
+      });
+      setTelegramGroupPairing(result);
+      setNotice("Đã tạo mã ghép. Gửi lệnh vào đúng nhóm rồi bấm Tìm nhóm đã ghép.");
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Không tạo được mã ghép nhóm Telegram.");
+    } finally { setTelegramGroupPairingBusy(false); }
+  };
+
+  const discoverTelegramGroup = async () => {
+    if (!telegramGroupPairing) return;
+    setTelegramGroupPairingBusy(true); setError(""); setNotice("");
+    try {
+      const result = await browserApi<{
+        found: boolean;
+        valid?: boolean;
+        botName?: string;
+        botUsername?: string | null;
+        groupTitle?: string;
+        groupChatId?: string;
+        expiresAt?: string;
+      }>("/chat/admin/telegram/group-pairing/discover", {
+        method: "POST",
+        body: JSON.stringify({ code: telegramGroupPairing.code }),
+      });
+      if (!result.found || !result.groupChatId || !result.groupTitle) {
+        setNotice("Chưa tìm thấy lệnh trong nhóm. Hãy gửi lệnh hiển thị bên dưới rồi thử lại.");
+        return;
+      }
+      setTelegramGroupId(result.groupChatId);
+      setTelegramTest({
+        botName: result.botName ?? "Telegram Bot",
+        botUsername: result.botUsername ?? null,
+        groupTitle: result.groupTitle,
+        groupChatId: result.groupChatId,
+      });
+      setTelegramGroupPairing(null);
+      setNotice(`Đã nhận diện nhóm ${result.groupTitle}. Group ID đã được điền tự động.`);
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Không tìm thấy nhóm Telegram.");
+    } finally { setTelegramGroupPairingBusy(false); }
+  };
+
   const testTelegram = async () => {
     setTelegramTesting(true); setError(""); setNotice(""); setTelegramTest(null);
     try {
@@ -429,6 +480,7 @@ export default function AdminSettingsPage() {
       setTelegramToken(""); setTelegramTest(null); setTelegramLinkCode("");
       const updated = await browserApi<TelegramStatus>("/chat/admin/telegram/link", { cache: "no-store" });
       setTelegram(updated); setTelegramGroupId(updated.groupChatId ?? "");
+      setTelegramGroupPairing(null);
       setTelegramMode(updated.mode);
       setNotice(groupChanged
         ? "Đã chuyển Telegram sang nhóm mới. Lịch sử vẫn còn trên web; các hội thoại cũ sẽ được tạo topic mới trong nhóm này."
@@ -444,7 +496,7 @@ export default function AdminSettingsPage() {
     try {
       await browserApi("/chat/admin/telegram/settings", { method: "DELETE" });
       setTelegram(await browserApi<TelegramStatus>("/chat/admin/telegram/link", { cache: "no-store" }));
-      setTelegramGroupId(""); setTelegramLinkCode(""); setNotice("Đã ngắt kết nối Telegram.");
+      setTelegramGroupPairing(null); setTelegramLinkCode(""); setNotice("Đã ngắt kết nối Telegram.");
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Không ngắt được Telegram.");
     } finally { setTelegramSaving(false); }
@@ -508,7 +560,7 @@ export default function AdminSettingsPage() {
     settings.facebookPageId !== savedSettings.facebookPageId ||
     facebookPageToken.length > 0 || facebookAppSecret.length > 0 || facebookVerifyToken.length > 0
   ));
-  const telegramDirty = Boolean(telegramToken.trim() || telegramGroupId.trim() !== (telegram?.groupChatId ?? "") || telegramMode !== telegram?.mode);
+  const telegramDirty = Boolean(telegramToken.trim() || telegramGroupId.trim() !== (telegram?.groupChatId ?? "") || telegramMode !== telegram?.mode || telegramGroupPairing);
   const telegramNotificationsDirty = Boolean(telegramNotificationDraft && telegramNotifications && (Object.keys(telegramTopicLabels) as TelegramTopicKey[]).some((key) => telegramNotificationDraft[key] !== telegramNotifications.preferences[key]));
 
   return (
@@ -638,9 +690,31 @@ export default function AdminSettingsPage() {
               <ChevronDown size={18} className="mt-2 shrink-0 text-slate-400 transition-transform group-open:rotate-180" aria-hidden="true" />
             </summary>
             <div className="grid gap-4 sm:grid-cols-2">
-              <label className={labelClass}>Bot Token<input className={inputClass} type="password" autoComplete="new-password" value={telegramToken} onChange={(e) => { setTelegramToken(e.target.value); setTelegramTest(null); }} placeholder={telegram?.configured ? "Đã lưu · nhập token mới để thay" : "Nhập token từ BotFather"} /></label>
-              <label className={labelClass}>Group ID<input className={inputClass} inputMode="numeric" value={telegramGroupId} onChange={(e) => { setTelegramGroupId(e.target.value); setTelegramTest(null); }} placeholder="Ví dụ: -1001234567890" /></label>
+              <label className={labelClass}>Bot Token<input className={inputClass} type="password" autoComplete="new-password" value={telegramToken} onChange={(e) => { setTelegramToken(e.target.value); setTelegramTest(null); setTelegramGroupPairing(null); }} placeholder={telegram?.configured ? "Đã lưu · nhập token mới để thay" : "Nhập token từ BotFather"} /></label>
+              <div className="grid gap-1.5 text-sm font-medium text-slate-700">
+                <span>Nhóm Telegram</span>
+                <div className="flex min-h-10 items-center rounded-[2px] border border-slate-300 bg-slate-50 px-3 text-sm font-normal text-slate-700">
+                  {telegramGroupId ? `${telegramTest?.groupTitle ?? "Đã ghép nhóm"} · ${telegramGroupId}` : "Chưa ghép nhóm"}
+                </div>
+                <p className="text-xs font-normal text-slate-500">Group ID sẽ được nhận diện tự động từ lệnh ghép; bạn không cần tìm hoặc nhập thủ công.</p>
+              </div>
             </div>
+            {telegram?.enabled && <p className="mt-3 text-xs text-amber-700">Muốn ghép sang nhóm khác, hãy ngắt kết nối Telegram hiện tại trước.</p>}
+            <div className="mt-4 flex flex-wrap items-center gap-2">
+              <button type="button" onClick={() => void createTelegramGroupPairing()} disabled={telegramGroupPairingBusy || telegram?.enabled || (!telegram?.configured && !telegramToken.trim())} className="h-9 cursor-pointer rounded-[2px] border border-slate-300 px-3 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50">{telegramGroupPairingBusy ? "Đang tạo mã…" : "Tạo mã ghép nhóm"}</button>
+              {telegramGroupId && <button type="button" onClick={() => void testTelegram()} disabled={telegramTesting || telegramGroupPairingBusy} className="h-9 cursor-pointer rounded-[2px] border border-slate-300 px-3 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50">{telegramTesting ? "Đang kiểm tra…" : "Kiểm tra Telegram"}</button>}
+              {telegramGroupId && <button type="button" onClick={() => void saveTelegram()} disabled={telegramSaving || telegramGroupPairingBusy} className="h-9 cursor-pointer rounded-[2px] bg-vnx-primary px-4 text-sm font-semibold text-white hover:bg-vnx-primary-hover disabled:opacity-50">{telegramSaving ? "Đang lưu…" : "Lưu Telegram"}</button>}
+              {telegram?.enabled && <button onClick={() => void disconnectTelegram()} disabled={telegramSaving} className="h-9 cursor-pointer rounded-[2px] border border-red-200 px-3 text-sm font-medium text-red-700 hover:bg-red-50 disabled:opacity-50">Ngắt kết nối</button>}
+            </div>
+            {telegramGroupPairing && <div className="mt-3 rounded-[2px] border border-blue-200 bg-blue-50 p-4">
+              <p className="text-sm font-semibold text-slate-900">Gửi lệnh này trong nhóm Telegram muốn ghép</p>
+              <div className="mt-2 flex flex-wrap items-center gap-2">
+                <code className="rounded-[2px] bg-white px-3 py-2 text-sm font-semibold text-vnx-primary">{telegramGroupPairing.commandText}</code>
+                <button type="button" onClick={() => void navigator.clipboard.writeText(telegramGroupPairing.commandText)} className="inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-[2px] border border-slate-200 bg-white px-3 text-xs font-semibold text-slate-700 hover:bg-slate-50"><Copy size={14} />Sao chép</button>
+                <button type="button" onClick={() => void discoverTelegramGroup()} disabled={telegramGroupPairingBusy} className="h-9 cursor-pointer rounded-[2px] bg-vnx-primary px-4 text-sm font-semibold text-white hover:bg-vnx-primary-hover disabled:opacity-50">{telegramGroupPairingBusy ? "Đang tìm nhóm…" : "Tìm nhóm đã ghép"}</button>
+              </div>
+              <p className="mt-2 text-xs text-slate-600">Mã chỉ dùng một lần và hết hạn sau 10 phút. Nhóm cần bật Topics; bot cần quyền quản lý Topics và gửi tin.</p>
+            </div>}
             <fieldset className="mt-4 rounded-[2px] border border-slate-200 p-4">
               <legend className="px-1 text-sm font-semibold text-slate-800">Cách nhận tin từ Telegram</legend>
               <div className="grid gap-3 sm:grid-cols-2">
@@ -653,11 +727,6 @@ export default function AdminSettingsPage() {
               <p className="mt-2 text-xs text-slate-500">Chọn một chế độ rồi bấm Lưu Telegram để áp dụng. Hệ thống tự gỡ webhook khi chuyển sang long polling.</p>
             </fieldset>
             {telegramTest && <p className="mt-3 flex items-center gap-2 text-sm text-emerald-700"><CheckCircle2 size={16} />Bot kết nối được với nhóm {telegramTest.groupTitle}{telegramTest.botUsername ? ` · @${telegramTest.botUsername}` : ""}.</p>}
-            <div className="mt-4 flex flex-wrap items-center gap-2">
-              <button onClick={() => void testTelegram()} disabled={telegramTesting || !telegramGroupId.trim()} className="h-9 cursor-pointer rounded-[2px] border border-slate-300 px-3 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50">{telegramTesting ? "Đang kiểm tra…" : "Kiểm tra Telegram"}</button>
-              <button onClick={() => void saveTelegram()} disabled={telegramSaving || !telegramGroupId.trim()} className="h-9 cursor-pointer rounded-[2px] bg-vnx-primary px-4 text-sm font-semibold text-white hover:bg-vnx-primary-hover disabled:opacity-50">{telegramSaving ? "Đang lưu…" : "Lưu Telegram"}</button>
-              {telegram?.enabled && <button onClick={() => void disconnectTelegram()} disabled={telegramSaving} className="h-9 cursor-pointer rounded-[2px] border border-red-200 px-3 text-sm font-medium text-red-700 hover:bg-red-50 disabled:opacity-50">Ngắt kết nối</button>}
-            </div>
             <div className="mt-5 rounded-[2px] border border-slate-200 bg-slate-50 p-4">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div><p className="text-sm font-semibold text-slate-900">Liên kết Telegram của Admin</p><p className="mt-1 text-xs text-slate-600">{telegram?.linked ? `Đã liên kết với Telegram ID ${telegram.telegramUserId}.` : "Chưa liên kết tài khoản Telegram."}</p></div>
@@ -675,7 +744,7 @@ export default function AdminSettingsPage() {
               </div>
               <div className="mt-3 flex flex-wrap gap-2"><button type="button" onClick={() => void saveTelegramNotifications()} disabled={!telegramNotifications?.enabled || !telegramNotificationsDirty || telegramNotificationsSaving} className="h-9 cursor-pointer rounded-[2px] bg-vnx-primary px-4 text-sm font-semibold text-white hover:bg-vnx-primary-hover disabled:cursor-not-allowed disabled:opacity-50">{telegramNotificationsSaving ? "Đang lưu…" : "Lưu nhóm thông báo"}</button>{Boolean(telegramNotifications?.failedDeliveries) && <button type="button" onClick={() => void retryTelegramNotifications()} disabled={telegramRetrying} className="h-9 cursor-pointer rounded-[2px] border border-slate-300 bg-white px-3 text-sm font-medium text-slate-700 hover:bg-slate-100 disabled:opacity-50">{telegramRetrying ? "Đang gửi lại…" : "Gửi lại thông báo lỗi"}</button>}</div>
             </div>
-            <details className={guideClass}><summary className="cursor-pointer font-semibold text-slate-800">Hướng dẫn tạo bot và kết nối nhóm</summary><ol className="mt-3 grid gap-2 text-sm leading-6 text-slate-700 md:grid-cols-3"><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">1</span><span>Tạo bot qua <code>@BotFather</code> và dán Bot Token vào ô trên. Bot Token được xem như mật khẩu.</span></li><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">2</span><span>Thêm bot vào nhóm hỗ trợ, bật Topics, cấp quyền gửi tin và quản lý topic.</span></li><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">3</span><span>Nhập Group ID dạng số âm, thường bắt đầu bằng <code>-100</code>. Kiểm tra kết nối và chọn Webhook nếu site có HTTPS công khai, hoặc Long polling nếu chưa có.</span></li><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">4</span><span>Lưu cấu hình, tạo mã liên kết ngay phía trên rồi gửi lệnh <code>/link MÃ</code> trong chat riêng với bot. Trả lời khách bằng Reply trong topic; tin không Reply là ghi chú nội bộ.</span></li><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">5</span><span>Mỗi bot chỉ dùng một chế độ nhận tin tại một thời điểm. Đổi chế độ tại đây và bấm Lưu; lựa chọn được giữ sau khi khởi động lại.</span></li></ol><p className="mt-4">Tham khảo <a className="inline-flex cursor-pointer items-center gap-1.5 rounded-[2px] border border-blue-200 bg-white px-3 py-2 text-xs font-semibold text-vnx-primary transition-colors hover:bg-[#edf7dc]" href="https://core.telegram.org/bots/api" target="_blank" rel="noreferrer">Telegram Bot API <ExternalLink className="inline" size={13} /></a>.</p></details>
+            <details className={guideClass}><summary className="cursor-pointer font-semibold text-slate-800">Hướng dẫn tạo bot và kết nối nhóm</summary><ol className="mt-3 grid gap-2 text-sm leading-6 text-slate-700 md:grid-cols-3"><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">1</span><span>Tạo bot qua <code>@BotFather</code> và nhập Bot Token ở trên. Hãy giữ token riêng tư.</span></li><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">2</span><span>Thêm bot vào nhóm hỗ trợ, bật Topics, cấp quyền gửi tin và quản lý topic.</span></li><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">3</span><span>Bấm <b>Tạo mã ghép nhóm</b>, gửi nguyên lệnh được cấp vào đúng nhóm, rồi bấm <b>Tìm nhóm đã ghép</b>. PNTECH sẽ tự nhận diện Group ID và kiểm tra quyền của bot.</span></li><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">4</span><span>Chọn Webhook nếu website có HTTPS công khai hoặc Long polling nếu chưa có, rồi bấm Lưu Telegram. Tạo mã liên kết riêng bên dưới và gửi lệnh <code>/link MÃ</code> trong chat riêng với bot để liên kết tài khoản Admin.</span></li><li className="flex gap-2.5"><span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-[2px] bg-vnx-primary text-xs font-bold text-white">5</span><span>Trả lời khách bằng Reply trong topic; tin không Reply là ghi chú nội bộ. Mỗi bot chỉ dùng một chế độ nhận tin tại một thời điểm.</span></li></ol><p className="mt-4">Tham khảo <a className="inline-flex cursor-pointer items-center gap-1.5 rounded-[2px] border border-blue-200 bg-white px-3 py-2 text-xs font-semibold text-vnx-primary transition-colors hover:bg-[#edf7dc]" href="https://core.telegram.org/bots/api" target="_blank" rel="noreferrer">Telegram Bot API <ExternalLink className="inline" size={13} /></a>.</p></details>
           </details>
         </>}
         <AiSettingsSection />

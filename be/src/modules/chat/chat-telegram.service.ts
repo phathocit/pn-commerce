@@ -26,9 +26,10 @@ type TelegramUser = {
 type TelegramMessage = {
   message_id: number;
   message_thread_id?: number;
+  date?: number;
   text?: string;
   from?: TelegramUser;
-  chat: { id: number; type: string };
+  chat: { id: number; type: string; title?: string };
   reply_to_message?: { message_id: number };
 };
 type TelegramUpdate = { update_id: number; message?: TelegramMessage };
@@ -526,6 +527,132 @@ export class ChatTelegramService implements OnModuleInit, OnModuleDestroy {
     };
   }
 
+  async createGroupPairingCode(input: { botToken?: string }) {
+    const stored = await this.prisma.chatTelegramSettings.findUnique({
+      where: { id: 'default' },
+    });
+    const token = input.botToken?.trim()
+      ? input.botToken.trim()
+      : stored
+        ? this.decrypt({
+            ciphertext: stored.botTokenCiphertext,
+            iv: stored.botTokenIv,
+            authTag: stored.botTokenAuthTag,
+          })
+        : '';
+    if (!token) throw new BadRequestException('Nh?p Bot Token tru?c khi gh?p nh?m.');
+    if (this.runtime?.token === token && !this.stopped)
+      throw new BadRequestException('Hãy ngắt kết nối Telegram trước khi ghép sang nhóm khác.');
+    this.encryptionKey();
+
+    const bot = await this.callWith<TelegramBotInfo>(token, 'getMe');
+    if (!bot.username)
+      throw new BadRequestException('Bot Telegram chưa có username để tạo lệnh ghép nhóm.');
+    const webhook = await this.callWith<{ url?: string }>(token, 'getWebhookInfo');
+    if (webhook.url)
+      throw new BadRequestException('Bot đang bật webhook. Hãy ngắt kết nối hiện tại rồi tạo mã ghép nhóm mới.');
+
+    const code = randomBytes(6).toString('hex').toUpperCase();
+    const expiresAt = new Date(Date.now() + 10 * 60_000);
+    const encryptedToken = this.encrypt(token);
+    await this.prisma.chatTelegramGroupPairing.deleteMany();
+    await this.prisma.chatTelegramGroupPairing.create({
+      data: {
+        codeHash: createHash('sha256').update(code).digest('hex'),
+        botTokenCiphertext: encryptedToken.ciphertext,
+        botTokenIv: encryptedToken.iv,
+        botTokenAuthTag: encryptedToken.authTag,
+        botUsername: bot.username,
+        expiresAt,
+      },
+    });
+
+    return {
+      code,
+      commandText: `/connect@${bot.username} ${code}`,
+      expiresAt: expiresAt.toISOString(),
+    };
+  }
+
+  async discoverGroupPairing(code: string) {
+    const normalizedCode = code.trim().toUpperCase();
+    if (!/^[A-F0-9]{12}$/.test(normalizedCode))
+      throw new BadRequestException('Mã ghép nhóm Telegram không hợp lệ.');
+
+    const codeHash = createHash('sha256').update(normalizedCode).digest('hex');
+    const pairing = await this.prisma.chatTelegramGroupPairing.findUnique({
+      where: { codeHash },
+    });
+    if (!pairing)
+      throw new BadRequestException('Mã ghép nhóm không tồn tại hoặc đã được sử dụng.');
+    if (pairing.expiresAt <= new Date()) {
+      await this.prisma.chatTelegramGroupPairing.deleteMany({ where: { id: pairing.id } });
+      throw new BadRequestException('Mã ghép nhóm đã hết hạn. Hãy tạo mã mới.');
+    }
+
+    const token = this.decrypt({
+      ciphertext: pairing.botTokenCiphertext,
+      iv: pairing.botTokenIv,
+      authTag: pairing.botTokenAuthTag,
+    });
+    const webhook = await this.callWith<{ url?: string }>(token, 'getWebhookInfo');
+    if (webhook.url)
+      throw new BadRequestException('Bot đang bật webhook. Hãy ngắt kết nối hiện tại rồi tạo mã ghép nhóm mới.');
+
+    const updates = await this.callWith<TelegramUpdate[]>(
+      token,
+      'getUpdates',
+      {
+        offset: Number(pairing.updateOffset),
+        timeout: 0,
+        limit: 100,
+        allowed_updates: ['message'],
+      },
+    );
+    const nextOffset = (updates ?? []).reduce(
+      (max, update) => Number.isSafeInteger(update.update_id)
+        ? Math.max(max, update.update_id + 1)
+        : max,
+      Number(pairing.updateOffset),
+    );
+    if (nextOffset > Number(pairing.updateOffset)) {
+      await this.prisma.chatTelegramGroupPairing.updateMany({
+        where: { id: pairing.id, codeHash },
+        data: { updateOffset: BigInt(nextOffset) },
+      });
+    }
+
+    const candidateChatIds = new Map<string, string>();
+    for (const update of updates ?? []) {
+      const message = update.message;
+      const text = message?.text?.trim();
+      if (!message || !text || !['group', 'supergroup'].includes(message.chat.type)) continue;
+      const match = text.match(/^\/connect(?:@([A-Za-z0-9_]+))?\s+([A-Fa-f0-9]{12})\s*$/);
+      if (!match || match[2].toUpperCase() !== normalizedCode) continue;
+      if (match[1] && match[1].toLowerCase() !== pairing.botUsername.toLowerCase()) continue;
+      candidateChatIds.set(String(message.chat.id), message.chat.title ?? String(message.chat.id));
+    }
+
+    if (candidateChatIds.size === 0)
+      return { found: false, expiresAt: pairing.expiresAt.toISOString() };
+    if (candidateChatIds.size > 1) {
+      await this.prisma.chatTelegramGroupPairing.deleteMany({ where: { id: pairing.id } });
+      throw new BadRequestException('Mã ghép đã được gửi vào nhiều nhóm. Tạo mã mới và chỉ gửi lệnh trong một nhóm.');
+    }
+
+    const [groupChatId, groupTitle] = candidateChatIds.entries().next().value as [string, string];
+    const { bot, chat } = await this.validateBotAndGroup(token, groupChatId);
+    await this.prisma.chatTelegramGroupPairing.deleteMany({ where: { id: pairing.id } });
+    return {
+      found: true,
+      valid: true,
+      botName: bot.first_name,
+      botUsername: bot.username ?? null,
+      groupTitle: chat.title ?? groupTitle,
+      groupChatId: String(chat.id),
+    };
+  }
+
   private async pollLoop(runtime: RuntimeConfig, signal: AbortSignal) {
     if (this.polling) return;
     this.polling = true;
@@ -571,6 +698,10 @@ export class ChatTelegramService implements OnModuleInit, OnModuleDestroy {
     const sender = message?.from;
     const text = message?.text?.trim();
     if (!message || !sender || !text || !update.update_id) return;
+
+    // A pairing update may be replayed after the bridge starts. It must not
+    // become a customer conversation message or an internal note.
+    if (/^\/connect(?:@[A-Za-z0-9_]+)?\s+[A-Fa-f0-9]{12}\s*$/.test(text)) return;
 
     if (message.chat.type === 'private' && text.startsWith('/link')) {
       const code = text.split(/\s+/)[1]?.toUpperCase();

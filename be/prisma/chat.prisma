@@ -82,6 +82,21 @@ model ChatTelegramSettings {
   @@map("chat_telegram_settings")
 }
 
+model ChatTelegramGroupPairing {
+  id                  String   @id @default(cuid())
+  codeHash            String   @unique @map("code_hash")
+  botTokenCiphertext  String   @map("bot_token_ciphertext")
+  botTokenIv          String   @map("bot_token_iv")
+  botTokenAuthTag     String   @map("bot_token_auth_tag")
+  botUsername         String   @map("bot_username")
+  updateOffset        BigInt   @default(0) @map("update_offset")
+  expiresAt           DateTime @map("expires_at") @db.Timestamptz(3)
+  createdAt           DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@index([expiresAt])
+  @@map("chat_telegram_group_pairings")
+}
+
 model AdminTelegramDelivery {
   id          String                      @id @default(cuid())
   dedupeKey   String                      @unique @map("dedupe_key") @db.VarChar(200)
