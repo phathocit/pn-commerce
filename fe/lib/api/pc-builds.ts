@@ -1,4 +1,5 @@
 import { browserApi } from "@/lib/http/browser-api";
+import type { ProductListResponse } from "@/lib/api/products";
 
 export type PcBuildCategory = string;
 export type PcBuildBudgetRange = { id: string; groupId: string; name: string; minBudget: number | string; maxBudget: number | string; status: "ACTIVE" | "INACTIVE"; sortOrder: number };
