@@ -50,7 +50,24 @@ export class StorageService implements OnModuleInit {
   }
 
   async onModuleInit() {
-    const exists = await this.client.bucketExists(this.bucket);
+    let exists: boolean;
+    try {
+      exists = await this.client.bucketExists(this.bucket);
+    } catch (error) {
+      const s3Error = error as {
+        code?: string;
+        message?: string;
+        statusCode?: number;
+        resource?: string;
+        requestid?: string;
+      };
+      Logger.error(
+        `MinIO bucket check failed (bucket=${this.bucket}, code=${s3Error.code ?? 'unknown'}, status=${s3Error.statusCode ?? 'unknown'}, resource=${s3Error.resource ?? 'unknown'}, requestId=${s3Error.requestid ?? 'unknown'}): ${s3Error.message ?? 'unknown error'}`,
+        undefined,
+        StorageService.name,
+      );
+      throw error;
+    }
 
     if (!exists) {
       throw new Error(`Configured storage bucket "${this.bucket}" does not exist`);
