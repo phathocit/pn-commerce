@@ -1,5 +1,6 @@
 # Dependencies
 **/node_modules/
+/be/generated/prisma/
 
 # Build outputs
 **/dist/
