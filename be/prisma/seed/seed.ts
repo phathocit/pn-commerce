@@ -189,7 +189,7 @@ async function main() {
       throw new Error('Set both SEED_ADMIN_EMAIL and SEED_ADMIN_PASSWORD to seed an administrator.');
     }
     if (seedAdminEmail && seedAdminPassword) {
-      const minimumPasswordLength = process.env.NODE_ENV === 'production' ? 16 : 8;
+      const minimumPasswordLength = 6;
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(seedAdminEmail)) {
         throw new Error('SEED_ADMIN_EMAIL must be a valid email address.');
       }

@@ -6,8 +6,8 @@ import * as argon2 from 'argon2';
 async function bootstrap() {
   const email = process.env.SEED_ADMIN_EMAIL?.trim().toLowerCase();
   const password = process.env.SEED_ADMIN_PASSWORD;
-  if (!email || !password || password.length < 16) {
-    throw new Error('Set SEED_ADMIN_EMAIL and a SEED_ADMIN_PASSWORD of at least 16 characters before running this script.');
+  if (!email || !password || password.length < 6) {
+    throw new Error('Set SEED_ADMIN_EMAIL and a SEED_ADMIN_PASSWORD of at least 6 characters before running this script.');
   }
 
   const app = await NestFactory.createApplicationContext(AppModule);

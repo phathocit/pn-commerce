@@ -31,7 +31,7 @@ The Compose file sets `PNTECH_DEMO_MODE=false`; do not change it for production.
 
 1. Enter all required Coolify variables and confirm the HTTPS hostname, Git branch, repository root, and new empty database volume.
 2. Deploy the Compose resource. `postgres-init` creates or updates the app role after PostgreSQL is healthy; `db-migrate` applies Prisma migrations; `minio-init` creates the private bucket and scoped app account before BE starts. The initialization commands and bucket policy are embedded in `compose.coolify.yml`, avoiding host file bind mounts for one-shot setup jobs.
-3. Create the initial administrator once. Set `SEED_ADMIN_EMAIL` and `SEED_ADMIN_PASSWORD` (at least 16 characters), then run `seed-admin` with the `bootstrap` profile from the Coolify resource's deployment directory. Do not run it on every deploy: the seed updates the admin password to the configured value.
+3. Create the initial administrator once. Set `SEED_ADMIN_EMAIL` and `SEED_ADMIN_PASSWORD` (at least 6 characters), then run `seed-admin` with the `bootstrap` profile from the Coolify resource's deployment directory. Do not run it on every deploy: the seed updates the admin password to the configured value.
 4. Verify the storefront, sign-in, API requests, image upload/read/delete, and Socket.IO over WebSocket. Configure and test regular PostgreSQL and MinIO backups before storing real business data.
 
 Coolify's current documentation supports assigning a Compose service, internal port, and path prefix to each domain route. The expected routes here are `/` to `fe:3000` and `/socket.io` to `be:3000`. [Coolify Domains](https://coolify.io/docs/core/networking/domains), [Docker Compose applications](https://coolify.io/docs/applications/builds/docker-compose).
