@@ -38,6 +38,28 @@ model ChatConversation {
   @@map("chat_conversations")
 }
 
+model ChatKnowledgeEntry {
+  id          String                  @id @default(cuid())
+  entryType   ChatKnowledgeEntryType   @map("entry_type")
+  category    ChatKnowledgeCategory
+  title       String                  @db.VarChar(200)
+  question    String?                 @db.VarChar(500)
+  content     String                  @db.Text
+  keywords    String[]                @default([])
+  status      ChatKnowledgeStatus      @default(DRAFT)
+  priority    Int                     @default(0)
+  publishedAt DateTime?               @map("published_at") @db.Timestamptz(3)
+  createdAt   DateTime                @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime                @updatedAt @map("updated_at") @db.Timestamptz(3)
+  updatedById String?                 @map("updated_by_id")
+  deletedAt   DateTime?               @map("deleted_at") @db.Timestamptz(3)
+
+  @@index([status, category, entryType])
+  @@index([status, priority])
+  @@index([updatedAt])
+  @@map("chat_knowledge_entries")
+}
+
 model ChatTelegramAdminLink {
   id             String   @id @default(cuid())
   userId         String   @unique @map("user_id")

@@ -242,3 +242,25 @@ enum PcBuildPartKey {
   GPU
   COOLER
 }
+
+enum ChatKnowledgeEntryType {
+  FAQ
+  POLICY
+}
+
+enum ChatKnowledgeCategory {
+  PRODUCT
+  ORDER
+  SHIPPING
+  WARRANTY
+  PAYMENT
+  RETURNS
+  TECH
+  GENERAL
+}
+
+enum ChatKnowledgeStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}

@@ -35,6 +35,7 @@ import { PromotionsModule } from './modules/promotions/promotions.module';
 import { PcBuildModule } from './modules/pc-build/pc-build.module';
 import { CustomerHistoryModule } from './modules/customer-history/customer-history.module';
 import { CustomerWishlistModule } from './modules/customer-wishlist/customer-wishlist.module';
+import { KnowledgeBaseModule } from './modules/knowledge-base/knowledge-base.module';
 @Module({
   imports: [
     ConfigModule.forRoot({
@@ -74,6 +75,7 @@ import { CustomerWishlistModule } from './modules/customer-wishlist/customer-wis
     PcBuildModule,
     CustomerHistoryModule,
     CustomerWishlistModule,
+    KnowledgeBaseModule,
   ],
   controllers: [AppController],
   providers: [

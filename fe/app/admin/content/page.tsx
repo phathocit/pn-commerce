@@ -2,13 +2,15 @@
 
 import { Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { FileText, Tags } from "lucide-react";
+import { BookOpenText, FileText, Tags } from "lucide-react";
 import { PostsManager } from "../posts/posts-manager";
 import { PostCategoriesManager } from "../post-categories/post-categories-manager";
+import { ChatKnowledgeManager } from "./chat-knowledge-manager";
 
 const tabs = [
   { id: "posts", label: "Bài viết", icon: FileText },
   { id: "taxonomy", label: "Danh mục bài viết & tag", icon: Tags },
+  { id: "knowledge", label: "FAQ & chính sách", icon: BookOpenText },
 ] as const;
 
 type ContentTab = (typeof tabs)[number]["id"];
@@ -25,7 +27,7 @@ function ContentTabs() {
 
   return (
     <section className="flex h-full min-h-0 w-full flex-col gap-3">
-      <nav aria-label="Quản lý bài viết và phân loại bài viết" className="flex shrink-0 gap-1 overflow-x-auto border-b border-slate-200">
+      <nav aria-label="Quản lý nội dung" className="flex shrink-0 gap-1 overflow-x-auto border-b border-slate-200" role="tablist">
         {tabs.map(({ id, label, icon: Icon }) => (
           <button
             key={id}
@@ -40,7 +42,7 @@ function ContentTabs() {
         ))}
       </nav>
       <div className="min-h-0 flex-1">
-        {activeTab === "posts" ? <PostsManager /> : <PostCategoriesManager />}
+        {activeTab === "posts" ? <PostsManager /> : activeTab === "taxonomy" ? <PostCategoriesManager /> : <ChatKnowledgeManager />}
       </div>
     </section>
   );

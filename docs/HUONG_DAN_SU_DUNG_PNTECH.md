@@ -203,6 +203,10 @@ Tài liệu dành cho khách hàng và nhân viên quản trị. Tên mục ho�
 3. Trước khi xuất bản, kiểm tra nội dung, đường dẫn, ảnh và các liên kết tới sản phẩm. Nếu hệ thống báo thiếu ảnh hoặc trường bắt buộc, bổ sung theo thông báo.
 4. Với bài viết liên quan sản phẩm, kiểm tra liên kết chính/phụ ở sản phẩm tương ứng và mở trang khách để rà soát hiển thị.
 
+5. Trong tab **FAQ & chính sách**, tạo nguồn trả lời cho Chat AI: chọn FAQ hoặc chính sách, nhóm nội dung, nhập tiêu đề, nội dung đã được PNTECH xác nhận và từ khóa giúp tìm kiếm. FAQ có thể thêm câu hỏi khách thường đặt.
+6. Lưu **Bản nháp** khi nội dung chưa được duyệt. Chỉ chọn **Đã xuất bản** khi câu trả lời đã chính xác và được phép dùng làm nguồn Chat AI; trạng thái này hiện chưa tự kết nối nội dung vào chatbot.
+7. Dùng **Lưu trữ** để ngừng dùng một nguồn mà vẫn giữ lại bản ghi. Không đưa thông tin riêng tư của khách, mật khẩu, mã OTP hay dữ liệu thanh toán vào nội dung FAQ/chính sách.
+
 ### 2.9. Đánh giá, khách hàng, tư vấn và hội thoại
 
 - **Đánh giá sản phẩm:** lọc/tìm đánh giá, mở nội dung để xem sản phẩm và người gửi; xử lý hiển thị theo quy trình nội bộ. Chỉ đánh giá đủ điều kiện từ đơn hàng mới được xem là đánh giá mua hàng xác thực.
