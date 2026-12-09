@@ -23,6 +23,8 @@ import {
   X,
   PackageSearch,
   Sparkles,
+  ArrowRightLeft,
+  Check,
 } from "lucide-react";
 import Image from "next/image";
 import { io, type Socket } from "socket.io-client";
@@ -40,12 +42,17 @@ import { ProductAdviceModal } from "./product-advice-modal";
 import { getAdminCustomer } from "@/lib/api/admin-users";
 
 type ConversationList = ChatConversation[];
+type TransferAdmin = { id: string; fullName: string; email: string };
 type MessageList = {
   conversation: { id: string } | null;
   messages: ChatMessage[];
   hasMore: boolean;
 };
 const initials = (name: string) => name.trim().split(/\s+/).filter(Boolean).slice(-2).map((part) => part[0]).join("").toUpperCase() || "KH";
+const compactAdminName = (name: string) => {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  return parts.length > 2 ? `${parts[0]} ${parts[parts.length - 1]}` : name;
+};
 const syncConversationUrl = (id: string | null) => {
   const url = new URL(window.location.href);
   if (id) url.searchParams.set("conversationId", id);
@@ -113,6 +120,11 @@ export default function AdminChatPage() {
   const [connected, setConnected] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [transferDialogOpen, setTransferDialogOpen] = useState(false);
+  const [transferAdmins, setTransferAdmins] = useState<TransferAdmin[]>([]);
+  const [transferTargetId, setTransferTargetId] = useState("");
+  const [transferAdminsLoading, setTransferAdminsLoading] = useState(false);
+  const [transferAction, setTransferAction] = useState<"request" | "accept" | "cancel" | null>(null);
   const [productPreview, setProductPreview] = useState<{ productId: string; variantId: string | null } | null>(null);
   const [customerInfoOpen, setCustomerInfoOpen] = useState(true);
   const [pinnedConversationIds, setPinnedConversationIds] = useState<string[]>([]);
@@ -225,6 +237,7 @@ export default function AdminChatPage() {
   };
 
   const selectConversation = (id: string | null) => {
+    setTransferDialogOpen(false);
     clearImage();
     setCustomerInfoOpen(true);
     setSelectedProductIds([]);
@@ -348,6 +361,69 @@ export default function AdminChatPage() {
       await loadConversations();
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Không cập nhật được trạng thái hội thoại.");
+    }
+  };
+
+  const openTransferDialog = async () => {
+    setTransferTargetId("");
+    setTransferDialogOpen(true);
+    setTransferAdminsLoading(true);
+    setError("");
+    try {
+      const admins = await browserApi<TransferAdmin[]>("/chat/admin/staff", { cache: "no-store" });
+      setTransferAdmins(admins.filter((admin) => admin.id !== currentAdminId));
+    } catch (cause) {
+      setTransferDialogOpen(false);
+      setError(cause instanceof Error ? cause.message : "Không tải được danh sách nhân viên.");
+    } finally {
+      setTransferAdminsLoading(false);
+    }
+  };
+
+  const requestConversationTransfer = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!selected || !transferTargetId || transferAction) return;
+    setTransferAction("request");
+    setError("");
+    try {
+      await browserApi(`/chat/admin/conversations/${selected.id}/transfer`, {
+        method: "POST",
+        body: JSON.stringify({ targetAdminId: transferTargetId }),
+      });
+      setTransferDialogOpen(false);
+      await loadConversations();
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Không gửi được yêu cầu chuyển giao.");
+    } finally {
+      setTransferAction(null);
+    }
+  };
+
+  const acceptConversationTransfer = async () => {
+    if (!selected || transferAction) return;
+    setTransferAction("accept");
+    setError("");
+    try {
+      await browserApi(`/chat/admin/conversations/${selected.id}/transfer/accept`, { method: "POST" });
+      await loadConversations();
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Không nhận được hội thoại chuyển giao.");
+    } finally {
+      setTransferAction(null);
+    }
+  };
+
+  const cancelConversationTransfer = async () => {
+    if (!selected || transferAction) return;
+    setTransferAction("cancel");
+    setError("");
+    try {
+      await browserApi(`/chat/admin/conversations/${selected.id}/transfer`, { method: "DELETE" });
+      await loadConversations();
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Không hủy được yêu cầu chuyển giao.");
+    } finally {
+      setTransferAction(null);
     }
   };
 
@@ -657,7 +733,7 @@ export default function AdminChatPage() {
               </div>
             )}
             {displayedItems.map((item) => (
-              <div ref={openConversationMenuId === item.id ? openConversationMenuRef : null} key={item.id} className={`group relative flex h-[88px] items-center border-b border-slate-100 ${selectedId === item.id ? "bg-blue-50/80" : item.status === "CLOSED" ? "bg-slate-50/70 hover:bg-slate-100" : "bg-white hover:bg-slate-50"}`}>
+              <div ref={openConversationMenuId === item.id ? openConversationMenuRef : null} key={item.id} className={`group relative flex h-[74px] items-center border-b border-slate-100 ${selectedId === item.id ? "bg-blue-50/80" : item.status === "CLOSED" ? "bg-slate-50/70 hover:bg-slate-100" : "bg-white hover:bg-slate-50"}`}>
                 <button
                   onClick={() => { selectConversation(item.id); closeConversationMenu(); }}
                   className={`flex h-full min-w-0 flex-1 cursor-pointer items-center border-l-2 bg-transparent px-3 text-left transition-colors ${selectedId === item.id ? "border-l-vnx-primary" : "border-l-transparent"}`}
@@ -676,8 +752,14 @@ export default function AdminChatPage() {
                       {pinnedConversationIds.includes(item.id) && <span className="shrink-0 rounded-[2px] bg-blue-50 px-1.5 py-0.5 text-[10px] font-bold leading-none text-blue-700">Tiềm năng</span>}
                       {item.unread && <span className="shrink-0 rounded-[2px] bg-blue-100 px-1.5 py-0.5 text-[10px] font-bold leading-none text-blue-700">Chưa đọc</span>}
                     </span>
-                    <span className="mt-1 block min-w-0">
-                      <span className={`block w-full truncate text-xs ${item.unread ? "font-semibold text-slate-800" : "text-slate-500"}`}>{item.messages[0]?.content ?? "Chưa có tin nhắn"}</span>
+                    <span className="mt-1 flex min-w-0 items-center gap-1.5">
+                      <span
+                        title={item.channel === "FACEBOOK" ? "Hội thoại Facebook chưa có phân công admin riêng" : item.assignedAdmin ? `Phụ trách: ${item.assignedAdmin.fullName}${item.pendingAssignee ? ` · Đang chờ chuyển cho ${item.pendingAssignee.fullName}` : ""}` : "Chưa có admin nhận phụ trách"}
+                        className={`max-w-[112px] shrink-0 truncate rounded-[2px] px-1.5 py-0.5 text-[10px] font-semibold leading-none ${item.channel === "FACEBOOK" ? "bg-slate-100 text-slate-600" : item.assignedAdmin ? "bg-[#edf7dc] text-vnx-primary" : "bg-slate-100 text-slate-500"}`}
+                      >
+                        {item.channel === "FACEBOOK" ? "Facebook · chung" : item.assignedAdmin ? compactAdminName(item.assignedAdmin.fullName) : "Chưa nhận"}
+                      </span>
+                      <span className={`min-w-0 flex-1 truncate text-xs ${item.unread ? "font-semibold text-slate-800" : "text-slate-500"}`}>{item.messages[0]?.content ?? "Chưa có tin nhắn"}</span>
                     </span>
                   </span>
                 </button>
@@ -805,6 +887,18 @@ export default function AdminChatPage() {
                       className={`grid h-9 w-9 shrink-0 place-items-center rounded-[2px] border transition-colors ${selected.controlMode === "AI_ACTIVE" ? "cursor-pointer border-violet-200 bg-violet-50 text-violet-700 hover:bg-violet-100" : "cursor-pointer border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100"} disabled:cursor-not-allowed disabled:opacity-40`}
                     ><Sparkles size={16} /></button>;
                   })()}
+                  {selected.channel !== "FACEBOOK" && selected.assignmentStatus === "ASSIGNED" && selected.assignedAdminId === currentAdminId && (
+                    <button
+                      type="button"
+                      onClick={() => void openTransferDialog()}
+                      disabled={selected.status !== "OPEN" || Boolean(selected.pendingAssigneeId) || Boolean(transferAction)}
+                      aria-label="Chuyển giao hội thoại"
+                      title={selected.pendingAssignee ? `Đang chờ ${selected.pendingAssignee.fullName} nhận hội thoại` : "Chuyển giao hội thoại cho admin khác"}
+                      className="flex h-9 shrink-0 cursor-pointer items-center gap-1.5 rounded-[2px] border border-slate-200 bg-white px-2 text-xs font-semibold text-slate-600 transition-colors hover:border-[#a8b7a1] hover:bg-[#edf7dc] hover:text-vnx-primary disabled:cursor-not-allowed disabled:opacity-50"
+                    >
+                      <ArrowRightLeft size={15} />
+                    </button>
+                  )}
                   <button
                     onClick={() => void toggleStatus()}
                     aria-label={selected.status === "OPEN" ? "Đóng hội thoại" : "Mở lại hội thoại"}
@@ -815,6 +909,23 @@ export default function AdminChatPage() {
                   </button>
                 </div>
               </header>
+              {selected.channel !== "FACEBOOK" && selected.pendingAssigneeId && selected.assignedAdminId === currentAdminId && (
+                <div role="status" className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-4 py-2.5 text-sm text-slate-700">
+                  <span>Đang chờ {selected.pendingAssignee?.fullName ?? "admin được chọn"} xác nhận nhận hội thoại.</span>
+                  <button type="button" onClick={() => void cancelConversationTransfer()} disabled={Boolean(transferAction)} className="cursor-pointer rounded-[2px] border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:cursor-wait disabled:opacity-60">
+                    {transferAction === "cancel" ? "Đang hủy…" : "Hủy yêu cầu"}
+                  </button>
+                </div>
+              )}
+              {selected.channel !== "FACEBOOK" && selected.pendingAssigneeId === currentAdminId && selected.assignedAdminId !== currentAdminId && (
+                <div role="status" className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50 px-4 py-2.5 text-sm text-slate-700">
+                  <span>{selected.assignedAdmin?.fullName ?? "Một admin"} muốn chuyển hội thoại này cho bạn.</span>
+                  <button type="button" onClick={() => void acceptConversationTransfer()} disabled={Boolean(transferAction)} className="inline-flex cursor-pointer items-center gap-1.5 rounded-[2px] bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-emerald-800 disabled:cursor-wait disabled:opacity-60">
+                    <Check size={14} />
+                    {transferAction === "accept" ? "Đang nhận…" : "Nhận hội thoại"}
+                  </button>
+                </div>
+              )}
               <div className="min-h-0 flex-1 space-y-3 overflow-y-auto bg-slate-50/80 p-4 sm:p-5">
                 {messagesLoadedFor !== selectedId && <div aria-busy="true" className="space-y-3 py-4"><div className="motion-safe:animate-pulse h-12 w-2/3 rounded-[8px] bg-slate-200" /><div className="motion-safe:animate-pulse ml-auto h-12 w-1/2 rounded-[8px] bg-blue-100" /><div className="motion-safe:animate-pulse h-16 w-3/5 rounded-[8px] bg-slate-200" /></div>}
                 {messagesLoadedFor === selectedId && !messages.length && <div className="grid min-h-48 place-items-center text-center"><div><MessageCircle className="mx-auto h-8 w-8 text-slate-300"/><p className="mt-3 text-sm font-medium text-slate-700">Chưa có tin nhắn</p><p className="mt-1 text-xs text-slate-500">Gửi lời chào để bắt đầu trao đổi.</p></div></div>}
@@ -992,6 +1103,39 @@ export default function AdminChatPage() {
         )}
       </div>
       {productPreview && <ProductAdviceModal productId={productPreview.productId} requestedVariantId={productPreview.variantId} onClose={() => setProductPreview(null)} />}
+      {transferDialogOpen && selected && (
+        <div className="fixed inset-0 z-[100] grid place-items-center bg-slate-950/45 p-4" onMouseDown={(event) => { if (event.target === event.currentTarget && !transferAction) setTransferDialogOpen(false); }}>
+          <section role="dialog" aria-modal="true" aria-labelledby="transfer-dialog-title" className="w-full max-w-md rounded-[4px] border border-slate-200 bg-white p-5 shadow-2xl">
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <h2 id="transfer-dialog-title" className="text-base font-bold text-slate-900">Chuyển giao hội thoại</h2>
+                <p className="mt-1 text-sm text-slate-500">Chọn admin nhận tiếp hội thoại với {selected.guestName || selected.customer.fullName}.</p>
+              </div>
+              <button type="button" aria-label="Đóng" onClick={() => setTransferDialogOpen(false)} disabled={Boolean(transferAction)} className="grid h-8 w-8 shrink-0 cursor-pointer place-items-center rounded-[2px] text-slate-500 hover:bg-slate-100 disabled:cursor-not-allowed"><X size={17} /></button>
+            </div>
+            <form onSubmit={(event) => void requestConversationTransfer(event)} className="mt-5 space-y-4">
+              <label className="block text-sm font-semibold text-slate-700" htmlFor="transfer-target-admin">Admin nhận hội thoại</label>
+              {transferAdminsLoading ? (
+                <div aria-label="Đang tải danh sách admin" className="h-10 animate-pulse rounded-[2px] bg-slate-100" />
+              ) : transferAdmins.length ? (
+                <select id="transfer-target-admin" required value={transferTargetId} onChange={(event) => setTransferTargetId(event.target.value)} className="h-10 w-full rounded-[2px] border border-slate-300 bg-white px-3 text-sm text-slate-800 outline-none focus:border-vnx-primary focus:ring-2 focus:ring-[#dce8ce]">
+                  <option value="" disabled>Chọn admin</option>
+                  {transferAdmins.map((admin) => <option key={admin.id} value={admin.id}>{admin.fullName} · {admin.email}</option>)}
+                </select>
+              ) : (
+                <p className="rounded-[2px] border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm text-slate-700">Không có admin khác đang hoạt động để nhận chuyển giao.</p>
+              )}
+              <p className="text-xs leading-5 text-slate-500">Admin được chọn cần xác nhận nhận hội thoại. Trong lúc chờ, bạn vẫn là người phụ trách.</p>
+              <div className="flex justify-end gap-2 border-t border-slate-100 pt-4">
+                <button type="button" onClick={() => setTransferDialogOpen(false)} disabled={Boolean(transferAction)} className="h-9 cursor-pointer rounded-[2px] border border-slate-300 px-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed">Hủy</button>
+                <button type="submit" disabled={transferAdminsLoading || !transferTargetId || Boolean(transferAction)} className="h-9 cursor-pointer rounded-[2px] bg-vnx-primary px-3.5 text-sm font-semibold text-white hover:bg-vnx-primary-hover disabled:cursor-not-allowed disabled:opacity-50">
+                  {transferAction === "request" ? "Đang gửi…" : "Gửi yêu cầu"}
+                </button>
+              </div>
+            </form>
+          </section>
+        </div>
+      )}
     </div>
   );
 }

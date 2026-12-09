@@ -1,30 +1,30 @@
 ---
-description: "Quy tắc tiêu chuẩn để Fetch Data, Call API và Tối ưu SEO cho dự án Next.js (App Router)"
+description: "PNTECH frontend data fetching and API interaction guidance"
 ---
 
-# Quy tắc Fetch Data và Call API (Next.js App Router)
+# Frontend data fetching and API interaction
 
-Để tối ưu hiệu năng và SEO tốt nhất cho dự án này (`vnxtech-web-source`), bạn PHẢI tuân thủ các quy tắc sau khi thực hiện lấy dữ liệu (Fetch Data) và tương tác API:
+This rule applies to `fe/` and complements `fe/AGENTS.md` and the installed Next.js documentation. The frontend uses NestJS as its domain API; follow the existing helpers and route/proxy conventions.
 
-## 1. Ưu tiên tuyệt đối Server Components (Tối ưu SEO & Tốc độ)
-*   **Quy tắc:** Tất cả việc lấy dữ liệu ĐỌC (GET) mặc định phải được thực hiện trên Server (bên trong `page.tsx`, `layout.tsx` - không có `"use client"`).
-*   **Tại sao:** Google bot sẽ đọc được HTML có sẵn nội dung ngay lập tức. User nhận được trang siêu nhanh vì mọi thứ đã xử lý xong ở server.
-*   **Cách làm:** Sử dụng `async/await fetch()` trực tiếp trong component. Tận dụng `fetch` mặc định của Next.js để có cache tự động (`force-cache`, `revalidate`).
+## Initial rendering and public data
 
-## 2. Dùng Client Components ("use client") một cách tối thiểu
-*   **Quy tắc:** Chỉ đặt `"use client"` cho những component ở mức **"lá" (leaf component)** - tức là các component cực nhỏ đòi hỏi tương tác người dùng (như Nút bấm, Form, Modal, Slider ảnh).
-*   **Tại sao:** Để giữ phần lớn page render ở server, giảm dung lượng JavaScript gửi xuống trình duyệt.
-*   **Ví dụ đúng:** Tách phần Slider ảnh ra thành `product-gallery.tsx` có `"use client"`. Còn `page.tsx` bọc bên ngoài vẫn là Server Component.
+- Prefer a Server Component for the initial read of public pages when server rendering, SEO, or page metadata benefits from it.
+- Use the existing server-side API/cache helpers where available. Select caching and revalidation based on freshness requirements; do not assume every GET should be cached.
+- Dynamic public pages that need page-specific SEO should provide `generateMetadata()` using data that has been validated for that route.
 
-## 3. Quản lý thay đổi dữ liệu (Mutations) bằng Server Actions
-*   **Quy tắc:** Thay vì tạo các API Route (`app/api/...`) truyền thống để xử lý form submit, hãy dùng **Server Actions**.
-*   **Tại sao:** Viết code ngắn gọn hơn, bảo mật hơn, có thể hoạt động ngay cả khi JavaScript trên trình duyệt chưa load xong (Progressive Enhancement), dễ dàng tái xác thực cache (revalidate paths).
+## Interactive and browser-dependent flows
 
-## 4. Tối ưu thẻ Meta và SEO (generateMetadata)
-*   **Quy tắc:** Bất kỳ trang động (dynamic page) nào như `app/[slug]/page.tsx` đều PHẢI có hàm `generateMetadata()`.
-*   **Tại sao:** Để mỗi sản phẩm/bài viết có title, description, open graph và canonical link riêng biệt.
-*   **Thực hành:** Ngoài Metadata, nên chèn thêm JSON-LD (`type="application/ld+json"`) cho Schema Markup (đã áp dụng ở Product Page) để Google hiểu rõ trang sản phẩm.
+- Use Client Components and the existing `browserApi` helpers when the flow needs event handlers, local/browser state, authentication handled in the browser, realtime updates, or data that loads in response to user interaction (for example search, filters, pagination, chat, cart, or PC Builder).
+- Keep client components as focused as practical, but do not move interactive data fetching to the server solely to satisfy a blanket GET rule.
+- Do not expose secrets or server-only credentials to browser code.
 
-## 5. Tối ưu Hình Ảnh và Link
-*   **Quy tắc:** Bắt buộc sử dụng `<Image />` từ `next/image` thay vì thẻ `<img>` thường. Sử dụng `<Link />` từ `next/link` thay vì `<a>`.
-*   **Tại sao:** Tự động nén ảnh, lazy-loading ảnh, giảm CLS (Cumulative Layout Shift) và cho phép chuyển trang mượt mà không tải lại toàn bộ tài nguyên.
+## Mutations and the NestJS boundary
+
+- Send business mutations to the existing NestJS API through the established FE API helpers. Keep business validation and state changes in the NestJS modules/services.
+- Next.js Server Actions are optional UI transport mechanisms, not a default replacement for NestJS endpoints. Use one only when the feature benefits from it and it preserves authentication, authorization, validation, error handling, and the NestJS domain boundary.
+- Treat every mutation entry point as requiring server-side validation and authorization; client-side validation is for user feedback and does not replace backend checks.
+
+## Next.js conventions
+
+- Read the relevant documentation from the installed Next.js version before implementing framework-specific behavior, and heed its deprecation notices.
+- Use `next/image` and `next/link` where appropriate, following the installed version's usage requirements such as image sizing.

@@ -11,12 +11,18 @@
 !/docs/
 !/docs/note/
 !/docs/note/COOLIFY_SECURITY_BASELINE.md
+!/docs/note/AI-SDLC-BMAD-INTEGRATION-RESEARCH.md
 /deploy/
 /AGENT.md
 /AGENTS.md
 **/AGENT.md
 **/AGENTS.md
 **/.agents/
+!/AGENTS.md
+!/fe/AGENTS.md
+!/fe/.agents/
+!/fe/.agents/rules/
+!/fe/.agents/rules/api-fetching-rule.md
 /docker-compose.local.yml
 /docker-compose.yml
 

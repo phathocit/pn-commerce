@@ -705,11 +705,35 @@ export class ChatService {
   }
 
   async notifyAssignedAdminOffline(adminId: string) {
-    const assigned = await this.prisma.chatConversation.findMany({ where: { status: 'OPEN', assignmentStatus: 'ASSIGNED', assignedAdminId: adminId }, select: { id: true, guestName: true, customer: { select: { fullName: true } } }, take: 100 });
-    for (const conversation of assigned) {
-      const dedupeKey = `chat:staff-offline:${conversation.id}:${adminId}:${Math.floor(Date.now() / 60_000)}`;
-      const count = await this.prisma.$transaction((tx) => this.notifications.recordForAdmins(tx, { type: 'CHAT_STAFF_OFFLINE', title: 'Nhân viên chat mất kết nối', body: `${conversation.guestName ?? conversation.customer?.fullName ?? 'Khách'} vẫn được giữ cho nhân viên phụ trách.`, href: `/admin/chat?conversationId=${encodeURIComponent(conversation.id)}`, dedupeKey }));
-      if (count) void this.notifications.publishDedupeKey(dedupeKey);
+    const assignedCount = await this.prisma.chatConversation.count({
+      where: {
+        status: 'OPEN',
+        assignmentStatus: 'ASSIGNED',
+        assignedAdminId: adminId,
+      },
+    });
+    if (!assignedCount) return;
+
+    const redis = this.redis.getClient();
+    const cooldownKey = `chat:staff-offline-notification:${adminId}`;
+    const acquired = await redis.set(cooldownKey, '1', 'EX', 300, 'NX');
+    if (acquired !== 'OK') return;
+
+    try {
+      const dedupeKey = `chat:staff-offline:${adminId}:${Date.now()}:${randomBytes(4).toString('hex')}`;
+      const created = await this.prisma.$transaction((tx) =>
+        this.notifications.recordForAdmins(tx, {
+          type: 'CHAT_STAFF_OFFLINE',
+          title: 'Nhân viên chat mất kết nối',
+          body: `${assignedCount} hội thoại đang được giữ cho nhân viên phụ trách và có thể tiếp tục khi họ kết nối lại.`,
+          href: '/admin/chat',
+          dedupeKey,
+        }),
+      );
+      if (created) void this.notifications.publishDedupeKey(dedupeKey);
+    } catch (error) {
+      await redis.del(cooldownKey).catch(() => 0);
+      throw error;
     }
   }
 
